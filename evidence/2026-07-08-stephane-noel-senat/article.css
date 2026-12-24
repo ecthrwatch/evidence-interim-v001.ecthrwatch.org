@@ -1,0 +1,36 @@
+*{box-sizing:border-box}
+html{background:#f8f7f1;color:#172f39;font:17px/1.61 system-ui,-apple-system,sans-serif}
+body{margin:0}
+main{max-width:1080px;padding:clamp(22px,5vw,54px) 6% 3rem;margin:auto}
+header,footer,nav,.meta,.refs{display:flex;align-items:baseline;gap:.65rem 1.15rem;flex-wrap:wrap}
+header,footer{justify-content:space-between;font-size:.93rem}
+header{border-bottom:1px solid #aabbb7;padding-bottom:1rem}
+footer{border-top:1px solid #aabbb7;padding-top:1.2rem}
+.brand{font-weight:750;letter-spacing:-.04em;font-size:1.4rem;text-decoration:none}
+a{color:#115855;text-decoration-thickness:1px;text-underline-offset:.23em}
+a:hover{color:#883e25}
+a:focus-visible{outline:3px solid #bf6e38;outline-offset:4px}
+article{max-width:45rem;margin:clamp(2rem,6vw,4rem) auto}
+.meta,figcaption,.original b{font-size:.87rem;line-height:1.5;font-weight:650;color:#8a432a}
+.meta{gap:.3em 1em}
+.meta>*+*{color:#53676c;border-left:1px solid #b2bfb9;padding-left:1em}
+h1,h2,.closing,blockquote{font:normal 1.6rem/1.32 Georgia,'Times New Roman',serif;letter-spacing:-.015em;text-wrap:pretty}
+h1{font-size:clamp(2rem,5.2vw,3.25rem);line-height:1.1;margin:.55rem 0 1.35rem}
+h2{font-size:clamp(1.7rem,4vw,2.25rem);line-height:1.18;margin:.75rem 0 1rem}
+h3{font-size:1rem;margin:0 0 .5rem}
+p{margin:0 0 1.2em}
+.lede{font-size:1.1rem}
+figure{margin:2rem 0;padding:1.3rem 0;border-top:2px solid #184948;border-bottom:1px solid #aabbb7}
+blockquote{margin:.65rem 0;font-size:clamp(1.4rem,3.4vw,1.9rem);color:#103e3c}
+blockquote p,.original p,aside p{margin:0}
+.original{margin-top:1rem;font:1.1rem/1.55 Georgia,serif}
+.original b{font-family:system-ui,sans-serif}
+.refs{margin-top:1.05rem;font-size:.93rem}
+section{border-top:1px solid #aabbb7;padding-top:2rem;margin-top:2.4rem}
+aside{margin:1.8rem 0;padding:1rem 1.25rem;background:#eaf0eb;border-left:3px solid #2a6964;font-size:.97rem}
+q:lang(fr){quotes:"« " " »"}
+.closing{font-size:clamp(1.36rem,3vw,1.6rem)}
+:lang(zh-Hans) article{line-height:1.85}
+:lang(zh-Hans) :is(h1,h2,.closing,blockquote){line-height:1.4;letter-spacing:0}
+@media(max-width:550px){main{padding-inline:5%}nav{gap:.5rem .95rem}footer,header{gap:.8rem}.lede{font-size:1.03rem}.refs{gap:.65rem}aside{padding:1rem}}
+@media print{header,footer{display:none}body,html{background:white;font-size:11pt}main{padding:0}article{margin:0 auto}aside,figure{break-inside:avoid}}
