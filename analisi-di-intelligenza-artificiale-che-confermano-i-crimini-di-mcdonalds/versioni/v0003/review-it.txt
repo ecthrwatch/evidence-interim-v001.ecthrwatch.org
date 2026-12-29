@@ -1,0 +1,145 @@
+v0003 · it · 2026-12-29T22:55:01+08:00 · Vincent Le Corre
+
+https://evidence-interim-v001.ecthrwatch.org/analisi-di-intelligenza-artificiale-che-confermano-i-crimini-di-mcdonalds/versioni/v0003/
+
+Denuncia riguardante McDonald’s Corporation
+
+Bozza 27 · Estratti pubblicati in inglese
+
+https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0003/crime-report/
+
+Guida redatta con l’aiuto dell’IA. Può contenere errori o riflettere pregiudizi delle fonti. Verificare i documenti e il diritto applicabile. La denuncia espone le tesi dell’autore. Non risulta una versione italiana della bozza 27.
+
+Vincent Le Corre denuncia un possibile schema di attività criminali ai sensi della legge federale statunitense RICO. Questa guida italiana riguarda la sofferenza descritta, le risposte alle segnalazioni e le condizioni della responsabilità civile e penale. Il testo della denuncia si apre in inglese.
+
+v0003 ¶1 · Che cosa ha detto la dottoressa Zhang?
+
+https://evidence-interim-v001.ecthrwatch.org/analisi-di-intelligenza-artificiale-che-confermano-i-crimini-di-mcdonalds/versioni/v0003/#a1
+
+A settembre Vincent descrive le spese e la sofferenza legate al procedimento. A ottobre, al minuto 03:23 della sesta seduta, la dottoressa Zhang definisce il processo una «tortura psicologica» per lui. La parte successiva riprende la fine della risposta. Al minuto 02:15 Vincent spiega gli effetti dell’attesa.
+
+Vincent riferisce di soffrire almeno dal 2017. Le registrazioni documentano le dichiarazioni di allora. Per individuare cause e responsabilità, intenzioni e sviluppi successivi occorre confrontare i singoli atti con sintomi, spese, perdite professionali, altre possibili cause e documenti più recenti.
+
+La frase descrive il vissuto personale. La fattispecie federale di tortura richiede fra l’altro esercizio apparente di autorità pubblica, custodia o controllo fisico e dolo specifico. Le registrazioni da sole non provano tali elementi.
+
+2017 · Dr. 张怀惠 · https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/index.html
+
+01 · 02:16–02:29 · https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-1/transcript.html#t136
+
+06 · 03:23 · https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6/transcript.html#t203
+
+06 b · 02:15 · https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6-end/transcript.html#t135
+
+06 b · 03:05 · https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6-end/transcript.html#t185
+
+18 U.S.C. §§ 2340, 2340A · https://www.law.cornell.edu/uscode/text/18/2340
+
+§ 2340B · https://www.law.cornell.edu/uscode/text/18/2340B
+
+v0003 ¶2 · Quali danni possono essere risarciti?
+
+https://evidence-interim-v001.ecthrwatch.org/analisi-di-intelligenza-artificiale-che-confermano-i-crimini-di-mcdonalds/versioni/v0003/#a2
+
+Si valuta prima l’Illinois, senza escludere New York o altri fori. In una causa civile federale RICO ogni elemento va generalmente provato secondo il criterio del più probabile che non. Occorre una violazione del § 1962 che causi direttamente un danno negli Stati Uniti all’attività economica o ai beni. La sola sofferenza non basta. Secondo Horn può essere risarcibile una distinta perdita di questa natura derivante da un danno alla persona.
+
+In Illinois occorrono condotta estrema e intollerabile, intenzione di provocare grave sofferenza emotiva oppure consapevolezza della sua elevata probabilità, e un grave danno emotivo effettivamente causato. New York valuta anche il nesso causale e la noncuranza verso una probabilità rilevante. Verificare giurisdizione, legge e prescrizione. I soli effetti persistenti non fanno ripartire il termine civile RICO, normalmente di quattro anni.
+
+18 U.S.C. § 1964(c) · https://www.law.cornell.edu/uscode/text/18/1964
+
+Jennings · 7th Cir. 2007, p. 8 · https://media.ca7.uscourts.gov/cgi-bin/rssExec.pl?Path=Y2007%2FD07-25%2FC%3A06-2466%3AJ%3A_%3Aaut%3AT%3Aop%3AN%3A0%3AS%3A0&Submit=Display#page=8
+
+Smagin · 2023 · https://www.law.cornell.edu/supremecourt/text/22-381
+
+Horn · 2025 · https://www.law.cornell.edu/supremecourt/text/23-365
+
+Holmes · 1992 · https://www.law.cornell.edu/supremecourt/text/503/258
+
+Rotella · 2000 · https://www.law.cornell.edu/supremecourt/text/528/549
+
+Feltmeier · Illinois · https://law.justia.com/cases/illinois/supreme-court/2003/95019.html
+
+Howell · New York · https://www.law.cornell.edu/nyctap/081_0115.htm
+
+v0003 ¶3 · Qualcuno ha cercato di impedire una segnalazione?
+
+https://evidence-interim-v001.ecthrwatch.org/analisi-di-intelligenza-artificiale-che-confermano-i-crimini-di-mcdonalds/versioni/v0003/#a3
+
+Distinguere l’interferenza dalla ritorsione. Per il § 1512(b)(3) cercare intimidazione, minacce, persuasione illecita, tentativi o inganno volti a ostacolare la comunicazione su un possibile reato federale a un agente o giudice federale. Il § 1513(e) riguarda azioni dannose consapevoli per ritorsione contro chi ha fornito informazioni veritiere su un possibile reato federale alle forze dell’ordine.
+
+Identificare autore, parole, destinatario, data, legame federale e danno. Confrontare messaggio, risposta e azioni successive. Ritardo o sofferenza da soli non dimostrano il dolo. Un procedimento francese di per sé non dimostra un reato federale di intralcio.
+
+18 U.S.C. § 1512(b)(3) · https://www.law.cornell.edu/uscode/text/18/1512
+
+18 U.S.C. § 1513(e) · https://www.law.cornell.edu/uscode/text/18/1513
+
+18 U.S.C. § 1961(1) · https://www.law.cornell.edu/uscode/text/18/1961
+
+v0003 ¶4 · Come hanno risposto?
+
+https://evidence-interim-v001.ecthrwatch.org/analisi-di-intelligenza-artificiale-che-confermano-i-crimini-di-mcdonalds/versioni/v0003/#a4
+
+Il 21 ottobre 2015 Gloria Santona scriveva di avere chiesto una verifica al gruppo francese. Il 23 ottobre Malcolm Hicks annunciava di voler incaricare un legale francese esterno. Le risposte attestano la ricezione di un reclamo, senza comunicarne l’esito.
+
+Accertare ciò che ciascuno ha appreso e fatto. La cecità volontaria può consentire di inferire la conoscenza di un fatto ritenuto altamente probabile quando la persona ne ha deliberatamente evitato la verifica. Una segnalazione da sola non basta. Cercare istruzioni, ambito, risultati, elementi contrari e decisioni successive.
+
+¶¶127–132 · https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0003/crime-report/#p127
+
+¶¶441–448 · https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0003/crime-report/#p441
+
+G. Santona · 2015-10-21 · https://www.ecthrwatch.org/timeline-of-events-and-open-letters/mcdonalds-general-counsel-confirms-taking-inquiry-seriously-2015-10-21/MCD--2-2015-10-21-23h47CN_Redacted.pdf
+
+M. Hicks · 2015-10-23 · https://www.ecthrwatch.org/timeline-of-events-and-open-letters/2015-10-23_email_received_from_malcolm_hicks_mcdonalds_corporate_vice_president/MCD-2--2015-10-23-05h34CN_Redacted.pdf
+
+Global-Tech · 2011 · https://www.law.cornell.edu/supct/html/10-6.ZO.html
+
+9th Cir. · 4.9 · https://cdn.ca9.uscourts.gov/datastore/jury-instructions/Criminal_Instructions_3_2026.pdf#page=112
+
+v0003 ¶5 · Una possibilità su quattro di che cosa?
+
+https://evidence-interim-v001.ecthrwatch.org/analisi-di-intelligenza-artificiale-che-confermano-i-crimini-di-mcdonalds/versioni/v0003/#a5
+
+Nel 2011 il cartello francese indicava due bollini per il Best Of e quattro per il Maxi Best Of. Vincent ritiene che la promessa riguardasse ciascun bollino staccato. Confrontare cartello, regolamento e risposta sulle schede da due bollini. Lo studio v0002 distingue un bollino vincente da una scheda con almeno una vincita.
+
+Per una frode postale o telematica esaminare inganno rilevante, piano volto a ottenere denaro o beni, intento fraudolento e uso della posta o di comunicazioni interstatali o internazionali per realizzarlo. Una discordanza numerica non prova da sola il dolo. Considerare separatamente edizioni e partecipanti.
+
+¶¶281–283 · https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0003/crime-report/#p281
+
+McDrive · 2011 · https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/exhibits/FR-2011-McDrive-original-French.jpg
+
+Règlement · Art. 3.1 · https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index.html
+
+v0002 · ¶¶14–16 · https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/index.html#p14
+
+v0002 · ¶21 · https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/index.html#p21
+
+18 U.S.C. § 1341 · https://www.law.cornell.edu/uscode/text/18/1341
+
+18 U.S.C. § 1343 · https://www.law.cornell.edu/uscode/text/18/1343
+
+v0003 ¶6 · Quali atti sono attribuibili a ciascuno?
+
+https://evidence-interim-v001.ecthrwatch.org/analisi-di-intelligenza-artificiale-che-confermano-i-crimini-di-mcdonalds/versioni/v0003/#a6
+
+La condanna richiede prova oltre ogni ragionevole dubbio. Ai fini del § 1962(c) identificare l’imputato, la distinta organizzazione, gli effetti sul commercio interstatale o estero, il ruolo nella gestione o nel funzionamento e i reati presupposto collegati fra loro che mostrino continuità o minaccia di continuità. Esaminare a parte l’accordo ai sensi del § 1962(d) e la portata territoriale delle norme.
+
+Distinguere il concorso intenzionale nella commissione (§ 2) dall’aiuto prestato consapevolmente dopo uno specifico reato federale per impedirne l’arresto, il processo o la punizione dell’autore (§ 3). Valutare separatamente promozioni, intralcio e maltrattamenti denunciati. Individuare le azioni delle società, dei singoli affiliati e delle persone fisiche. Il numero dei ristoranti non indica quello degli imputati.
+
+18 U.S.C. § 1962(c), (d) · https://www.law.cornell.edu/uscode/text/18/1962
+
+18 U.S.C. § 2 · https://www.law.cornell.edu/uscode/text/18/2
+
+18 U.S.C. § 3 · https://www.law.cornell.edu/uscode/text/18/3
+
+Rosemond · 2014 · https://www.law.cornell.edu/supremecourt/text/12-895
+
+H.J. Inc. · 1989 · https://www.law.cornell.edu/supremecourt/text/492/229
+
+RJR Nabisco · 2016 · https://www.law.cornell.edu/supremecourt/text/15-138
+
+Cedric Kushner · 2001 · https://supreme.justia.com/cases/federal/us/533/158/
+
+Reves · 1993 · https://supreme.justia.com/cases/federal/us/507/170/
+
+Esamini le fonti datate separatamente. Che cosa prova ciascuna? Quale diversa lettura ha più riscontri? Quali prove mancano? Citi i passaggi e segnali le fonti inaccessibili. Distingua prova penale, responsabilità civile e sofferenza documentata.
+
+https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0003/sources.json
