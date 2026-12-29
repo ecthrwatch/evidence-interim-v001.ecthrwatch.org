@@ -1,0 +1,27 @@
+*{box-sizing:border-box}html{background:#f8f7f1;color:#172f39;font:17px/1.61 system-ui,-apple-system,sans-serif;scroll-padding-top:1rem}body{margin:0}
+main{max-width:1080px;margin:auto;padding:clamp(20px,4.8vw,56px) 6% 2rem}
+a{color:#115855;text-decoration-thickness:1px;text-underline-offset:.19em}a:hover{color:#883e25}a:focus-visible{outline:3px solid #bc642f;outline-offset:4px}
+header,footer,nav,.record{display:flex;gap:.55rem 1.1rem;align-items:baseline;flex-wrap:wrap;font-size:.92rem}
+header,.record,footer{justify-content:space-between}header{padding-bottom:1.1rem;border-bottom:1px solid #aabbb7}
+.brand{font-size:1.38rem;font-weight:760;letter-spacing:-.04em;text-decoration:none}.record{margin-top:1.6rem;align-items:center;color:#435e62;font-weight:550}
+.pdf{background:#14534e;color:#fff;padding:.53rem .93rem;text-decoration:none;border-radius:4px}.pdf:hover{background:#10383a;color:#fff}
+.editorial{font-size:.88rem;max-width:85ch;margin:1.2rem 0 1.8rem;color:#425d60}
+article{background:#fffefb;border:1px solid #ccd5ce;padding:clamp(18px,4.2vw,58px) clamp(20px,4vw,48px) 3rem;margin:1.3rem 0 2rem}
+.letterhead{text-align:center}.letterhead p,.recipients{font-size:.9rem;line-height:1.36;color:#1e323a}
+h1{font:700 clamp(1.03rem,2.45vw,1.41rem)/1.37 system-ui,sans-serif;letter-spacing:-.022em;text-decoration:underline;text-underline-offset:.12em;margin:1.75rem auto 2.45rem}
+.red,.hot .num{color:#b3271e}
+.recipients{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem 1.85rem;max-width:39rem;margin:auto;overflow-wrap:anywhere}
+p{margin:0}.recipients a{color:inherit}
+nav{margin:2.2rem 0 2.3rem;border-block:1px solid #c9d4cc;justify-content:center;padding:1rem 0;font-size:.82rem}
+.para{display:grid;grid-template-columns:2.8rem minmax(0,1fr);gap:.72rem;margin:0 auto 1.25rem;max-width:43.5rem;line-height:1.64}
+.para:target{background:#fdf1d1;box-shadow:0 0 0 .35rem #fdf1d1}
+.num{font-size:.84rem;letter-spacing:.015em;font-variant-numeric:tabular-nums;text-align:right;text-decoration:none;align-self:start;padding-top:.14rem;font-weight:620}
+.body{overflow-wrap:anywhere}.body u,.quotation em.red{text-underline-offset:.13em;text-decoration:underline}
+.para a:hover{text-decoration:underline}
+ul{padding-left:1.1em;margin:.45rem 0 .2rem}li{margin:.4rem 0}.dashes li::marker{content:"-  "}.sequence{list-style:none;padding:0 0 0 1rem;border-left:2px solid #c1d0c9;font-size:.95em}.sequence li{margin:.06rem 0}
+.equation{padding:.75rem .1rem;text-align:center;line-height:1.55;font:1.13rem/1.55 Georgia,serif;font-variant-numeric:tabular-nums}
+.fraction{vertical-align:middle;display:inline-grid;grid-template-rows:auto auto;margin:0 .22em}.fraction span:first-child{border-bottom:1.25px solid;padding:0 .3rem .08rem}.fraction span:last-child{padding:.08rem .3rem 0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#p56{margin-top:2.4rem;line-height:1.45}footer{border-top:1px solid #aabbb7;padding:1.35rem 0 .5rem}
+@media(max-width:780px){main{padding-inline:4%}article{padding-inline:4%}.recipients{grid-template-columns:1fr}.para{grid-template-columns:2.2rem minmax(0,1fr);gap:.6rem}.equation{font-size:1rem}}
+@media(max-width:530px){html{font-size:16px}article{margin-inline:-4.35%;border-inline:0;padding:1.7rem 5%}.para{display:block}.num{float:left;margin:0 .65rem 0 0;min-width:2.1rem;text-align:left}.letterhead{text-align:left}.letterhead br{display:inline}nav{justify-content:start}.equation{padding-top:.48rem;clear:both;font-size:clamp(.86rem,4.3vw,1.04rem)}.record{font-size:.87rem}.recipients{font-size:.95rem}.fraction{max-width:100%}}
+@media print{html{font:11pt/1.4 Arial,sans-serif;background:white;color:black}main,article{max-width:none;padding:0;border:none;margin:0}header,footer,.record,.editorial,nav{display:none}.letterhead{padding-top:2rem}.recipients{display:block;break-after:page}.recipients p{margin-bottom:1rem}.para{max-width:none;margin:.7rem 0;line-height:1.35}.para:target{box-shadow:none;background:none}li,.equation,#p56{break-inside:avoid}a{color:inherit}.num{font-weight:400}.body{orphans:3;widows:3}}
