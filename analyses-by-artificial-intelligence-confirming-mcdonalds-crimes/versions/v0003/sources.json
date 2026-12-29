@@ -1,0 +1,1545 @@
+{
+  "attribution": "The last setting reported by the author is recorded for context. The model and effort used for this build have not been independently verified. Historical reports retain their own authorship and translation notices.",
+  "author": "Vincent Le Corre",
+  "baseline": "f2255f61c63b5048edfc47630acff10b2321be21",
+  "built": "2026-12-29T22:55:01+08:00",
+  "effort": "Max (last setting stated by author)",
+  "guides": {
+    "de": {
+      "copy": [
+        "Vincent Le Corre erhebt den Vorwurf organisierter Kriminalität im Sinne des US-Bundesgesetzes RICO. Im Mittelpunkt stehen seine Schilderung des Leidens, die Reaktion auf seine Hinweise sowie strafrechtliche und zivilrechtliche Fragen.",
+        [
+          "Aufnahmen von 2017",
+          "Was sagte Dr. Zhang?",
+          "Im September berichtete Vincent über die Kosten und die Belastung durch das Verfahren. Im Oktober beschrieb Dr. Zhang in der sechsten Sitzung bei 03:23 den Prozess für ihn als „psychische Folter“. Der nächste Ausschnitt überschneidet sich mit dieser Antwort. Bei 02:15 erklärt er die Folgen der Wartezeit.",
+          "Vincent berichtet, dass sein Leiden seit mindestens 2017 andauert. Die Aufnahmen belegen damalige Aussagen. Wer den Schaden mit welcher Absicht verursachte und wie sich die Lage später entwickelte, ist gesondert zu prüfen. Vergleichen Sie Daten, Beschwerden, Kosten, berufliche Einbußen, andere mögliche Ursachen und spätere Unterlagen."
+        ],
+        [
+          "Zivilrecht",
+          "Welche Schäden kommen in Betracht?",
+          "Illinois ist der erste zu prüfende Gerichtsstand. New York und andere kommen ebenfalls in Betracht. Für eine private Klage nach dem RICO-Bundesgesetz muss jedes Merkmal in der Regel überwiegend wahrscheinlich sein. Ein Verstoß gegen § 1962 muss einen Geschäfts- oder Eigentumsschaden in den USA unmittelbar verursacht haben. Seelisches Leid allein genügt nicht. Nach Horn kann ein daraus folgender eigenständiger Geschäfts- oder Eigentumsschaden ersatzfähig sein.",
+          "Illinois prüft bei vorsätzlicher Zufügung seelischen Leids, ob ein besonders empörendes Verhalten schwere seelische Belastung verursacht hat und der Handelnde dies beabsichtigte oder die hohe Wahrscheinlichkeit kannte. New York prüft auch die Missachtung einer erheblichen Wahrscheinlichkeit. Zuständigkeit, Rechtswahl und Verjährung klären. Die regelmäßig vierjährige RICO-Zivilfrist beginnt durch fortdauernde Folgen allein nicht neu."
+        ],
+        [
+          "Justizbehinderung",
+          "Sollte eine Meldung verhindert werden?",
+          "Drohungen, Einschüchterung, unlautere Einflussnahme, entsprechende Versuche oder Irreführung können unter § 1512(b)(3) fallen, wenn sie die Meldung einer möglichen Bundesstraftat an eine US-Bundesbehörde oder einen Bundesrichter behindern sollen. § 1513(e) betrifft die wissentliche Schädigung als Vergeltung für wahrheitsgemäße Angaben über eine mögliche Bundesstraftat gegenüber der Strafverfolgung.",
+          "Für jeden Vorfall sind Beteiligte, Wortlaut, Zeitpunkt, Bundesbezug, Antwort und Schaden zu prüfen. Dauer und Belastung allein belegen keinen Vorsatz. Ein französisches Verfahren allein belegt keinen Verstoß gegen US-Bundesrecht."
+        ],
+        [
+          "Hinweise an die Leitung",
+          "Wie wurde reagiert?",
+          "Gloria Santona schrieb am 21. Oktober 2015, sie habe die französische Seite mit der Prüfung beauftragt. Malcolm Hicks kündigte am 23. Oktober die Einschaltung eines externen französischen Anwalts an. Beide Antworten bestätigen eine Beschwerde. Das Ergebnis ist darin offen.",
+          "Welche Informationen hatte jede Person? Wer eine Tatsache für höchstwahrscheinlich hielt und ihrer Bestätigung bewusst auswich, kann als wissend gelten. Ein Hinweis allein genügt dafür nicht. Prüfen Sie Auftrag, Umfang, Ergebnisse, Gegenbelege und spätere Entscheidungen."
+        ],
+        [
+          "Werbeaktionen",
+          "Worauf bezog sich die Chance von eins zu vier?",
+          "2011 nannte die französische Tafel zwei Spielsticker für Best Of und vier für Maxi Best Of. Vincent bezieht die Angabe auf das Ablösen eines einzelnen Stickers. Vergleichen Sie Tafel, Regeln und Antwort zu Karten mit zwei Stickern. v0002 unterscheidet Gewinnsticker und Karten mit mindestens einem Gewinn.",
+          "Bei mutmaßlichem Post- oder Telekommunikationsbetrug sind erhebliche Täuschung, ein auf Geld oder Eigentum gerichteter Plan, Betrugsvorsatz und die Ausführung über Post oder zwischenstaatliche bzw. internationale Kommunikation zu untersuchen. Zahlenunterschiede allein belegen keinen Vorsatz. Prüfen Sie jede Aktion und Person einzeln."
+        ],
+        [
+          "Strafrecht",
+          "Wem ist welches Handeln zuzurechnen?",
+          "Für eine Verurteilung dürfen keine vernünftigen Zweifel bleiben. § 1962(c) verlangt hier die Unterscheidung von Angeklagtem und Organisation, einen Bezug zum zwischenstaatlichen oder Außenhandel, Beteiligung am Betrieb oder an der Leitung sowie verbundene Katalogtaten mit Kontinuität oder deren Gefahr. Eine Absprache nach § 1962(d) und die räumliche Geltung der Vorschriften getrennt prüfen.",
+          "§ 2 betrifft vorsätzliche Hilfe bei der Tat. § 3 erfasst wissentliche Hilfe nach einer bestimmten Bundesstraftat mit dem Ziel, Festnahme, Prozess oder Bestrafung zu verhindern. Dies gilt es für Werbung, mögliche Behinderung und weitere Übergriffe getrennt zu prüfen. Unterscheiden Sie Gesellschaften, Franchisenehmer und Einzelpersonen. Die Zahl der Restaurants ist keine Zahl von Beschuldigten."
+        ]
+      ],
+      "language": "de",
+      "prompt": "Prüfen Sie die datierten Belege einzeln. Was belegt jeder Text? Welche andere Deutung ist am besten begründet? Was fehlt? Zitieren Sie die Stellen und nennen Sie unzugängliche Quellen. Unterscheiden Sie Strafrecht, zivilrechtliche Haftung und belegtes Leid.",
+      "scope": "Die Bezeichnung beschreibt sein Erleben. Das US-Bundesrecht verlangt für Folter unter anderem hoheitliches Handeln, Gewahrsam oder physische Kontrolle und eine spezifische Absicht. Die Aufnahmen allein belegen diese Merkmale nicht.",
+      "sources": [
+        [
+          [
+            "2017 · Dr. 张怀惠",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/index.html"
+          ],
+          [
+            "01 · 02:16–02:29",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-1/transcript.html#t136"
+          ],
+          [
+            "06 · 03:23",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6/transcript.html#t203"
+          ],
+          [
+            "06 b · 02:15",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6-end/transcript.html#t135"
+          ],
+          [
+            "06 b · 03:05",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6-end/transcript.html#t185"
+          ],
+          [
+            "18 U.S.C. §§ 2340, 2340A",
+            "https://www.law.cornell.edu/uscode/text/18/2340"
+          ],
+          [
+            "§ 2340B",
+            "https://www.law.cornell.edu/uscode/text/18/2340B"
+          ]
+        ],
+        [
+          [
+            "18 U.S.C. § 1964(c)",
+            "https://www.law.cornell.edu/uscode/text/18/1964"
+          ],
+          [
+            "Jennings · 7th Cir. 2007, p. 8",
+            "https://media.ca7.uscourts.gov/cgi-bin/rssExec.pl?Path=Y2007%2FD07-25%2FC%3A06-2466%3AJ%3A_%3Aaut%3AT%3Aop%3AN%3A0%3AS%3A0&Submit=Display#page=8"
+          ],
+          [
+            "Smagin · 2023",
+            "https://www.law.cornell.edu/supremecourt/text/22-381"
+          ],
+          [
+            "Horn · 2025",
+            "https://www.law.cornell.edu/supremecourt/text/23-365"
+          ],
+          [
+            "Holmes · 1992",
+            "https://www.law.cornell.edu/supremecourt/text/503/258"
+          ],
+          [
+            "Rotella · 2000",
+            "https://www.law.cornell.edu/supremecourt/text/528/549"
+          ],
+          [
+            "Feltmeier · Illinois",
+            "https://law.justia.com/cases/illinois/supreme-court/2003/95019.html"
+          ],
+          [
+            "Howell · New York",
+            "https://www.law.cornell.edu/nyctap/081_0115.htm"
+          ]
+        ],
+        [
+          [
+            "18 U.S.C. § 1512(b)(3)",
+            "https://www.law.cornell.edu/uscode/text/18/1512"
+          ],
+          [
+            "18 U.S.C. § 1513(e)",
+            "https://www.law.cornell.edu/uscode/text/18/1513"
+          ],
+          [
+            "18 U.S.C. § 1961(1)",
+            "https://www.law.cornell.edu/uscode/text/18/1961"
+          ]
+        ],
+        [
+          [
+            "¶¶127–132",
+            "https://evidence-interim-v001.ecthrwatch.org/de/analysen-durch-ki-bestaetigen-mcdonalds-verbrechen/versionen/v0003/strafanzeige/#p127"
+          ],
+          [
+            "¶¶441–448",
+            "https://evidence-interim-v001.ecthrwatch.org/de/analysen-durch-ki-bestaetigen-mcdonalds-verbrechen/versionen/v0003/strafanzeige/#p441"
+          ],
+          [
+            "G. Santona · 2015-10-21",
+            "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/mcdonalds-general-counsel-confirms-taking-inquiry-seriously-2015-10-21/MCD--2-2015-10-21-23h47CN_Redacted.pdf"
+          ],
+          [
+            "M. Hicks · 2015-10-23",
+            "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/2015-10-23_email_received_from_malcolm_hicks_mcdonalds_corporate_vice_president/MCD-2--2015-10-23-05h34CN_Redacted.pdf"
+          ],
+          [
+            "Global-Tech · 2011",
+            "https://www.law.cornell.edu/supct/html/10-6.ZO.html"
+          ],
+          [
+            "9th Cir. · 4.9",
+            "https://cdn.ca9.uscourts.gov/datastore/jury-instructions/Criminal_Instructions_3_2026.pdf#page=112"
+          ]
+        ],
+        [
+          [
+            "¶¶281–283",
+            "https://evidence-interim-v001.ecthrwatch.org/de/analysen-durch-ki-bestaetigen-mcdonalds-verbrechen/versionen/v0003/strafanzeige/#p281"
+          ],
+          [
+            "McDrive · 2011",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/exhibits/FR-2011-McDrive-original-French.jpg"
+          ],
+          [
+            "Règlement · Art. 3.1",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index.html"
+          ],
+          [
+            "v0002 · ¶¶14–16",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/index.html#p14"
+          ],
+          [
+            "v0002 · ¶21",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/index.html#p21"
+          ],
+          [
+            "18 U.S.C. § 1341",
+            "https://www.law.cornell.edu/uscode/text/18/1341"
+          ],
+          [
+            "18 U.S.C. § 1343",
+            "https://www.law.cornell.edu/uscode/text/18/1343"
+          ]
+        ],
+        [
+          [
+            "18 U.S.C. § 1962(c), (d)",
+            "https://www.law.cornell.edu/uscode/text/18/1962"
+          ],
+          [
+            "18 U.S.C. § 2",
+            "https://www.law.cornell.edu/uscode/text/18/2"
+          ],
+          [
+            "18 U.S.C. § 3",
+            "https://www.law.cornell.edu/uscode/text/18/3"
+          ],
+          [
+            "Rosemond · 2014",
+            "https://www.law.cornell.edu/supremecourt/text/12-895"
+          ],
+          [
+            "H.J. Inc. · 1989",
+            "https://www.law.cornell.edu/supremecourt/text/492/229"
+          ],
+          [
+            "RJR Nabisco · 2016",
+            "https://www.law.cornell.edu/supremecourt/text/15-138"
+          ],
+          [
+            "Cedric Kushner · 2001",
+            "https://supreme.justia.com/cases/federal/us/533/158/"
+          ],
+          [
+            "Reves · 1993",
+            "https://supreme.justia.com/cases/federal/us/507/170/"
+          ]
+        ]
+      ]
+    },
+    "en": {
+      "copy": [
+        "Vincent Le Corre alleges a pattern of racketeering. Read his report and examine the evidence for each claim. This edition gives priority to the harm he describes, the responses to his warnings and the legal tests for criminal and civil liability.",
+        [
+          "The 2017 recordings",
+          "What did Dr. Zhang say?",
+          "In September, Vincent described the expense and distress of pursuing his case. In October, at 03:23 of session 6, Dr. Zhang described the lawsuit procedure as “psychological torture” for him. The continuation overlaps that answer. At 02:15 Vincent explains the effect of waiting.",
+          "Vincent reports that the suffering has continued since at least 2017. The recordings document what was said then. They do not identify who caused the harm, establish anyone’s intent or prove what happened in each subsequent year. For each alleged act, compare the dates with the symptoms, expenses, loss of work, other possible causes and later records."
+        ],
+        [
+          "Civil remedies",
+          "Which losses could support a civil claim?",
+          "Illinois is the first forum to assess. New York and other forums remain open. A private federal RICO plaintiff ordinarily proves each element by a preponderance of the evidence, meaning more likely than not. Identify a violation of § 1962 and a directly caused U.S. injury to business or property. Psychological suffering alone does not qualify. A separate business or property loss flowing from a personal injury may qualify under Horn.",
+          "Illinois recognizes intentional infliction of emotional distress. Test extreme and outrageous conduct, intent to cause severe distress or knowledge of a high probability of it, and severe distress actually caused. New York also requires causation and severe distress, and examines intent or disregard of a substantial probability. Check jurisdiction, applicable law and time limits for each claim. Federal civil RICO ordinarily has a four-year period. Continuing effects alone do not restart it."
+        ],
+        [
+          "Obstruction and retaliation",
+          "Was anyone pressured to stay silent?",
+          "Separate efforts to prevent a report from acts in retaliation for one. Under § 1512(b)(3), identify the threat, intimidation, corrupt persuasion, attempted conduct or deception and the intent to impede communication about a possible federal offense to a U.S. officer or judge. Under § 1513(e), look for knowing, harmful retaliation for truthful information given to law enforcement about a possible federal offense.",
+          "For every episode, identify the speaker, actual words, recipient, date, federal connection and resulting harm. Compare the original message with the response and any subsequent act. Delay or distress alone cannot supply the required intent. A French proceeding by itself does not establish a federal obstruction offense."
+        ],
+        [
+          "Corporate notice",
+          "What happened after the warnings?",
+          "In the published reply of 21 October 2015, Gloria Santona said she had asked the French team to review the matter. On 23 October Malcolm Hicks said he intended to instruct an outside French lawyer. Both replies acknowledge a complaint. Neither email states the outcome of that review.",
+          "Trace what each person learned and any action taken. Willful blindness can support a finding of knowledge when someone believed a specific fact highly probable and deliberately avoided confirming it. A warning alone does not prove that state of mind. Look for the instructions, scope, findings, contrary records and decisions following the review."
+        ],
+        [
+          "Mass-marketing allegations",
+          "One chance in four of which event?",
+          "The 2011 French board listed two stamps for a Best Of and four for a Maxi Best Of. Vincent reads the headline as applying to one peel of one stamp. Compare the sign with the later rules and the response on two-stamp cards. The v0002 demonstration distinguishes a winning stamp from a card containing at least one winner.",
+          "For alleged mail or wire fraud, identify a material deceptive representation, a scheme aimed at obtaining money or property, intent to defraud and the relevant mailing or interstate or foreign wire communication in furtherance of that scheme. A numerical discrepancy alone cannot establish intent. Test each edition and participant separately."
+        ],
+        [
+          "Criminal responsibility",
+          "Which conduct can be attributed to whom?",
+          "A conviction requires proof beyond a reasonable doubt. For the alleged § 1962(c) violation, identify the defendant, a distinct enterprise affecting interstate or foreign commerce, participation in its operation or management and a pattern of qualifying crimes. Show related acts and continuity or its threat. Examine separately any agreement under § 1962(d) and whether the underlying statutes reach the foreign conduct.",
+          "Separate intentionally helping commit an offense (§ 2) from knowingly assisting an offender after a specific federal crime to hinder arrest, trial or punishment (§ 3). Apply that distinction to the promotion, alleged interference and any subsequent mistreatment. Identify the acts of each company, franchise operator and individual. A restaurant count is not a count of defendants."
+        ]
+      ],
+      "language": "en",
+      "prompt": "Read the dated sources separately. What does each establish, what competing interpretation is best supported and which evidence is missing? Cite each passage. Identify any source you could not open. Distinguish criminal proof, civil liability and documented suffering.",
+      "scope": "The phrase describes his experience. Federal torture law separately requires, among other elements, action under color of law, custody or physical control and specific intent. The recordings alone do not establish those elements.",
+      "sources": [
+        [
+          [
+            "2017 · Dr. 张怀惠",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/index.html"
+          ],
+          [
+            "01 · 02:16–02:29",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-1/transcript.html#t136"
+          ],
+          [
+            "06 · 03:23",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6/transcript.html#t203"
+          ],
+          [
+            "06 b · 02:15",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6-end/transcript.html#t135"
+          ],
+          [
+            "06 b · 03:05",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6-end/transcript.html#t185"
+          ],
+          [
+            "18 U.S.C. §§ 2340, 2340A",
+            "https://www.law.cornell.edu/uscode/text/18/2340"
+          ],
+          [
+            "§ 2340B",
+            "https://www.law.cornell.edu/uscode/text/18/2340B"
+          ]
+        ],
+        [
+          [
+            "18 U.S.C. § 1964(c)",
+            "https://www.law.cornell.edu/uscode/text/18/1964"
+          ],
+          [
+            "Jennings · 7th Cir. 2007, p. 8",
+            "https://media.ca7.uscourts.gov/cgi-bin/rssExec.pl?Path=Y2007%2FD07-25%2FC%3A06-2466%3AJ%3A_%3Aaut%3AT%3Aop%3AN%3A0%3AS%3A0&Submit=Display#page=8"
+          ],
+          [
+            "Smagin · 2023",
+            "https://www.law.cornell.edu/supremecourt/text/22-381"
+          ],
+          [
+            "Horn · 2025",
+            "https://www.law.cornell.edu/supremecourt/text/23-365"
+          ],
+          [
+            "Holmes · 1992",
+            "https://www.law.cornell.edu/supremecourt/text/503/258"
+          ],
+          [
+            "Rotella · 2000",
+            "https://www.law.cornell.edu/supremecourt/text/528/549"
+          ],
+          [
+            "Feltmeier · Illinois",
+            "https://law.justia.com/cases/illinois/supreme-court/2003/95019.html"
+          ],
+          [
+            "Howell · New York",
+            "https://www.law.cornell.edu/nyctap/081_0115.htm"
+          ]
+        ],
+        [
+          [
+            "18 U.S.C. § 1512(b)(3)",
+            "https://www.law.cornell.edu/uscode/text/18/1512"
+          ],
+          [
+            "18 U.S.C. § 1513(e)",
+            "https://www.law.cornell.edu/uscode/text/18/1513"
+          ],
+          [
+            "18 U.S.C. § 1961(1)",
+            "https://www.law.cornell.edu/uscode/text/18/1961"
+          ]
+        ],
+        [
+          [
+            "¶¶127–132",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0003/crime-report/#p127"
+          ],
+          [
+            "¶¶441–448",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0003/crime-report/#p441"
+          ],
+          [
+            "G. Santona · 2015-10-21",
+            "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/mcdonalds-general-counsel-confirms-taking-inquiry-seriously-2015-10-21/MCD--2-2015-10-21-23h47CN_Redacted.pdf"
+          ],
+          [
+            "M. Hicks · 2015-10-23",
+            "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/2015-10-23_email_received_from_malcolm_hicks_mcdonalds_corporate_vice_president/MCD-2--2015-10-23-05h34CN_Redacted.pdf"
+          ],
+          [
+            "Global-Tech · 2011",
+            "https://www.law.cornell.edu/supct/html/10-6.ZO.html"
+          ],
+          [
+            "9th Cir. · 4.9",
+            "https://cdn.ca9.uscourts.gov/datastore/jury-instructions/Criminal_Instructions_3_2026.pdf#page=112"
+          ]
+        ],
+        [
+          [
+            "¶¶281–283",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0003/crime-report/#p281"
+          ],
+          [
+            "McDrive · 2011",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/exhibits/FR-2011-McDrive-original-French.jpg"
+          ],
+          [
+            "Règlement · Art. 3.1",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index.html"
+          ],
+          [
+            "v0002 · ¶¶14–16",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/index.html#p14"
+          ],
+          [
+            "v0002 · ¶21",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/index.html#p21"
+          ],
+          [
+            "18 U.S.C. § 1341",
+            "https://www.law.cornell.edu/uscode/text/18/1341"
+          ],
+          [
+            "18 U.S.C. § 1343",
+            "https://www.law.cornell.edu/uscode/text/18/1343"
+          ]
+        ],
+        [
+          [
+            "18 U.S.C. § 1962(c), (d)",
+            "https://www.law.cornell.edu/uscode/text/18/1962"
+          ],
+          [
+            "18 U.S.C. § 2",
+            "https://www.law.cornell.edu/uscode/text/18/2"
+          ],
+          [
+            "18 U.S.C. § 3",
+            "https://www.law.cornell.edu/uscode/text/18/3"
+          ],
+          [
+            "Rosemond · 2014",
+            "https://www.law.cornell.edu/supremecourt/text/12-895"
+          ],
+          [
+            "H.J. Inc. · 1989",
+            "https://www.law.cornell.edu/supremecourt/text/492/229"
+          ],
+          [
+            "RJR Nabisco · 2016",
+            "https://www.law.cornell.edu/supremecourt/text/15-138"
+          ],
+          [
+            "Cedric Kushner · 2001",
+            "https://supreme.justia.com/cases/federal/us/533/158/"
+          ],
+          [
+            "Reves · 1993",
+            "https://supreme.justia.com/cases/federal/us/507/170/"
+          ]
+        ]
+      ]
+    },
+    "es": {
+      "copy": [
+        "Vincent Le Corre denuncia un posible patrón de delincuencia organizada en el sentido de la ley federal estadounidense RICO. Esta edición aborda el sufrimiento descrito, la respuesta a sus avisos y los requisitos de la responsabilidad penal y civil.",
+        [
+          "Grabaciones de 2017",
+          "¿Qué dijo la doctora Zhang?",
+          "En septiembre, Vincent explicó los gastos y el sufrimiento relacionados con el litigio. En octubre, en el minuto 03:23 de la sexta sesión, la doctora Zhang calificó el procedimiento de «tortura psicológica» para él. La continuación repite parte de esa respuesta. En el minuto 02:15 explica el efecto de la espera.",
+          "Vincent afirma que su sufrimiento continúa desde al menos 2017. Las grabaciones documentan lo que se dijo entonces. Para determinar la responsabilidad, la intención y la evolución posterior hay que contrastar cada hecho con las fechas, los síntomas, los gastos, las pérdidas laborales, otras posibles causas y los documentos posteriores."
+        ],
+        [
+          "Vía civil",
+          "¿Qué perjuicios podrían indemnizarse?",
+          "Se estudia en primer lugar Illinois, sin excluir Nueva York u otros foros. En una acción civil federal RICO, el demandante normalmente debe acreditar cada elemento por preponderancia de la prueba, es decir, que sea más probable que lo contrario. Se exige una infracción del § 1962 que cause directamente una lesión comercial o patrimonial en EE. UU. El sufrimiento por sí solo no basta. Según Horn, una pérdida comercial o patrimonial diferenciada derivada de un daño personal puede ser indemnizable.",
+          "Illinois exige una conducta extrema e intolerable, intención de causar angustia emocional grave o conocimiento de su alta probabilidad, y que la conducta la haya causado efectivamente. Nueva York también examina la causalidad y la indiferencia ante una probabilidad considerable. Verificar competencia, ley aplicable y prescripción. El plazo civil federal RICO de cuatro años por regla general no vuelve a empezar por la mera persistencia de las consecuencias."
+        ],
+        [
+          "Obstrucción y represalias",
+          "¿Se intentó impedir una denuncia?",
+          "Distinguir la interferencia de las represalias posteriores. Para el § 1512(b)(3), identificar intimidación, amenazas, persuasión corrupta, tentativas o engaño dirigidos a impedir o retrasar la comunicación de un posible delito federal a un agente o juez federal. El § 1513(e) aborda actos perjudiciales realizados a sabiendas como represalia por dar información veraz sobre un posible delito federal a las autoridades policiales.",
+          "Identificar emisor, mensaje exacto, destinatario, fecha, vínculo federal y perjuicio. Contrastar mensaje, respuesta y actos posteriores. La espera o el sufrimiento no bastan para probar la intención. Un procedimiento francés por sí solo no demuestra obstrucción federal."
+        ],
+        [
+          "Avisos a la dirección",
+          "¿Qué ocurrió después de los avisos?",
+          "El 21 de octubre de 2015 Gloria Santona dijo que había pedido al equipo francés que examinara el asunto. El día 23 Malcolm Hicks anunció su intención de encargarlo a un abogado francés externo. Ambas respuestas reconocen una queja. Ninguna comunica el resultado de la revisión.",
+          "Determinar qué supo e hizo cada persona. Puede inferirse conocimiento por ignorancia deliberada si la persona consideraba un hecho altamente probable y actuó deliberadamente para evitar confirmarlo. Un aviso por sí solo no lo demuestra. Buscar las instrucciones, el alcance, las conclusiones, los indicios contrarios y las decisiones posteriores."
+        ],
+        [
+          "Promociones masivas",
+          "¿Una posibilidad entre cuatro de qué?",
+          "En 2011 el cartel francés indicaba dos estampas de juego con Best Of y cuatro con Maxi Best Of. Vincent entiende que la proporción se aplica a despegar una sola estampa. Comparar cartel, reglas y respuesta sobre tarjetas de dos estampas. El estudio v0002 distingue una estampa ganadora de una tarjeta con al menos un premio.",
+          "Para el fraude postal o electrónico, investigar el engaño sustancial, el plan para obtener dinero o bienes, la intención de defraudar y el uso del correo o de comunicaciones interestatales o internacionales para ejecutarlo. Una diferencia numérica no prueba por sí sola la intención. Examinar cada edición y cada participante."
+        ],
+        [
+          "Responsabilidad penal",
+          "¿A quién corresponde cada acto?",
+          "La condena exige prueba más allá de toda duda razonable. Para el § 1962(c), distinguir al acusado de la organización, el vínculo con el comercio interestatal o exterior, la participación en su funcionamiento o dirección y un patrón de delitos previstos por la ley, relacionados entre sí y con continuidad o amenaza de continuidad. Examinar aparte el acuerdo del § 1962(d) y el alcance territorial.",
+          "Distinguir la ayuda intencional para cometer el delito (§ 2) de la ayuda posterior a su autor, a sabiendas de un delito federal concreto, para impedir su detención, juicio o castigo (§ 3). Aplicar la distinción a la promoción, interferencia y maltrato alegados. Individualizar la conducta de sociedades, franquiciados y personas. El número de restaurantes no indica el número de acusados."
+        ]
+      ],
+      "language": "es",
+      "prompt": "Examine las fuentes fechadas por separado. ¿Qué demuestra cada una? ¿Qué otra lectura tiene más apoyo? ¿Qué falta? Cite los pasajes y señale las fuentes inaccesibles. Distinga prueba penal, responsabilidad civil y sufrimiento documentado.",
+      "scope": "La expresión describe su experiencia. La figura federal de tortura exige, entre otros elementos, actuar al amparo de autoridad pública, custodia o control físico e intención específica. Los audios por sí solos no prueban esos elementos.",
+      "sources": [
+        [
+          [
+            "2017 · Dr. 张怀惠",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/index.html"
+          ],
+          [
+            "01 · 02:16–02:29",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-1/transcript.html#t136"
+          ],
+          [
+            "06 · 03:23",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6/transcript.html#t203"
+          ],
+          [
+            "06 b · 02:15",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6-end/transcript.html#t135"
+          ],
+          [
+            "06 b · 03:05",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6-end/transcript.html#t185"
+          ],
+          [
+            "18 U.S.C. §§ 2340, 2340A",
+            "https://www.law.cornell.edu/uscode/text/18/2340"
+          ],
+          [
+            "§ 2340B",
+            "https://www.law.cornell.edu/uscode/text/18/2340B"
+          ]
+        ],
+        [
+          [
+            "18 U.S.C. § 1964(c)",
+            "https://www.law.cornell.edu/uscode/text/18/1964"
+          ],
+          [
+            "Jennings · 7th Cir. 2007, p. 8",
+            "https://media.ca7.uscourts.gov/cgi-bin/rssExec.pl?Path=Y2007%2FD07-25%2FC%3A06-2466%3AJ%3A_%3Aaut%3AT%3Aop%3AN%3A0%3AS%3A0&Submit=Display#page=8"
+          ],
+          [
+            "Smagin · 2023",
+            "https://www.law.cornell.edu/supremecourt/text/22-381"
+          ],
+          [
+            "Horn · 2025",
+            "https://www.law.cornell.edu/supremecourt/text/23-365"
+          ],
+          [
+            "Holmes · 1992",
+            "https://www.law.cornell.edu/supremecourt/text/503/258"
+          ],
+          [
+            "Rotella · 2000",
+            "https://www.law.cornell.edu/supremecourt/text/528/549"
+          ],
+          [
+            "Feltmeier · Illinois",
+            "https://law.justia.com/cases/illinois/supreme-court/2003/95019.html"
+          ],
+          [
+            "Howell · New York",
+            "https://www.law.cornell.edu/nyctap/081_0115.htm"
+          ]
+        ],
+        [
+          [
+            "18 U.S.C. § 1512(b)(3)",
+            "https://www.law.cornell.edu/uscode/text/18/1512"
+          ],
+          [
+            "18 U.S.C. § 1513(e)",
+            "https://www.law.cornell.edu/uscode/text/18/1513"
+          ],
+          [
+            "18 U.S.C. § 1961(1)",
+            "https://www.law.cornell.edu/uscode/text/18/1961"
+          ]
+        ],
+        [
+          [
+            "¶¶127–132",
+            "https://evidence-interim-v001.ecthrwatch.org/es/analisis-de-ia-que-confirman-los-delitos-de-mcdonalds/versiones/v0003/denuncia-penal/#p127"
+          ],
+          [
+            "¶¶441–448",
+            "https://evidence-interim-v001.ecthrwatch.org/es/analisis-de-ia-que-confirman-los-delitos-de-mcdonalds/versiones/v0003/denuncia-penal/#p441"
+          ],
+          [
+            "G. Santona · 2015-10-21",
+            "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/mcdonalds-general-counsel-confirms-taking-inquiry-seriously-2015-10-21/MCD--2-2015-10-21-23h47CN_Redacted.pdf"
+          ],
+          [
+            "M. Hicks · 2015-10-23",
+            "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/2015-10-23_email_received_from_malcolm_hicks_mcdonalds_corporate_vice_president/MCD-2--2015-10-23-05h34CN_Redacted.pdf"
+          ],
+          [
+            "Global-Tech · 2011",
+            "https://www.law.cornell.edu/supct/html/10-6.ZO.html"
+          ],
+          [
+            "9th Cir. · 4.9",
+            "https://cdn.ca9.uscourts.gov/datastore/jury-instructions/Criminal_Instructions_3_2026.pdf#page=112"
+          ]
+        ],
+        [
+          [
+            "¶¶281–283",
+            "https://evidence-interim-v001.ecthrwatch.org/es/analisis-de-ia-que-confirman-los-delitos-de-mcdonalds/versiones/v0003/denuncia-penal/#p281"
+          ],
+          [
+            "McDrive · 2011",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/exhibits/FR-2011-McDrive-original-French.jpg"
+          ],
+          [
+            "Règlement · Art. 3.1",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index.html"
+          ],
+          [
+            "v0002 · ¶¶14–16",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/index.html#p14"
+          ],
+          [
+            "v0002 · ¶21",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/index.html#p21"
+          ],
+          [
+            "18 U.S.C. § 1341",
+            "https://www.law.cornell.edu/uscode/text/18/1341"
+          ],
+          [
+            "18 U.S.C. § 1343",
+            "https://www.law.cornell.edu/uscode/text/18/1343"
+          ]
+        ],
+        [
+          [
+            "18 U.S.C. § 1962(c), (d)",
+            "https://www.law.cornell.edu/uscode/text/18/1962"
+          ],
+          [
+            "18 U.S.C. § 2",
+            "https://www.law.cornell.edu/uscode/text/18/2"
+          ],
+          [
+            "18 U.S.C. § 3",
+            "https://www.law.cornell.edu/uscode/text/18/3"
+          ],
+          [
+            "Rosemond · 2014",
+            "https://www.law.cornell.edu/supremecourt/text/12-895"
+          ],
+          [
+            "H.J. Inc. · 1989",
+            "https://www.law.cornell.edu/supremecourt/text/492/229"
+          ],
+          [
+            "RJR Nabisco · 2016",
+            "https://www.law.cornell.edu/supremecourt/text/15-138"
+          ],
+          [
+            "Cedric Kushner · 2001",
+            "https://supreme.justia.com/cases/federal/us/533/158/"
+          ],
+          [
+            "Reves · 1993",
+            "https://supreme.justia.com/cases/federal/us/507/170/"
+          ]
+        ]
+      ]
+    },
+    "fr": {
+      "copy": [
+        "Vincent Le Corre dénonce des agissements répétés qui relèveraient de la loi américaine RICO. Cette édition donne la priorité aux souffrances qu’il décrit, aux suites de ses alertes et aux conditions de la responsabilité pénale et civile.",
+        [
+          "Enregistrements de 2017",
+          "Qu’a dit la Dre Zhang ?",
+          "En septembre, Vincent évoque les frais et la souffrance liés à ses démarches. En octobre, à 03 min 23 de la sixième séance, la Dre Zhang qualifie pour lui la procédure judiciaire de « torture psychologique ». La suite reprend la fin de cette réponse. À 02 min 15, il explique l’effet de l’attente.",
+          "Vincent indique souffrir depuis au moins 2017. Ces échanges attestent les propos tenus alors. Ils ne permettent pas à eux seuls d’attribuer la souffrance à une personne, de prouver son intention ou de retracer chaque année ultérieure. Pour chaque fait allégué, rapprocher les dates des symptômes, frais, pertes professionnelles, autres causes possibles et pièces plus récentes."
+        ],
+        [
+          "Recours civils",
+          "Quels préjudices pourraient être indemnisés ?",
+          "L’Illinois est le premier ressort à étudier. New York et d’autres restent envisageables. Au civil, le demandeur invoquant la loi fédérale RICO doit en principe établir chaque élément selon la prépondérance des preuves, donc le rendre plus probable qu’improbable. Il faut une violation du § 1962 ayant directement lésé une activité professionnelle ou un bien aux États-Unis. La souffrance seule ne suffit pas. Un préjudice économique distinct qui en découle peut être recevable selon l’arrêt Horn.",
+          "En Illinois, examiner le caractère extrême et intolérable des actes, l’intention de provoquer une détresse grave ou la conscience du risque élevé de la provoquer, et la détresse grave effectivement causée. New York examine aussi le lien causal, la gravité et l’intention ou la méconnaissance délibérée d’une probabilité importante. Vérifier la compétence, la loi applicable et la prescription. Au civil, le délai RICO est en principe de quatre ans. La seule persistance des effets ne le fait pas repartir."
+        ],
+        [
+          "Entrave et représailles",
+          "A-t-on tenté de faire taire quelqu’un ?",
+          "Distinguer l’entrave à un signalement des représailles ultérieures. Pour le § 1512(b)(3), rechercher intimidation, menace, tentative, persuasion malhonnête ou tromperie visant à empêcher ou retarder la communication à un agent ou juge fédéral d’informations sur une éventuelle infraction fédérale. Le § 1513(e) vise les actes préjudiciables accomplis sciemment pour punir la transmission d’informations véridiques à la police sur une éventuelle infraction fédérale.",
+          "Identifier pour chaque épisode l’auteur, les termes exacts, le destinataire, la date, le lien fédéral et le préjudice. Comparer le message, la réponse et les actes ultérieurs. La durée ou la souffrance ne suffit pas à établir l’intention. Une procédure française ne caractérise pas à elle seule une entrave pénale fédérale."
+        ],
+        [
+          "Alertes à la direction",
+          "Quelles suites ont été données ?",
+          "Le 21 octobre 2015, Gloria Santona écrit avoir demandé un examen à l’équipe française. Le 23 octobre, Malcolm Hicks annonce son intention de saisir un avocat français extérieur. Les deux réponses attestent la réception d’une plainte. Aucune ne rend compte du résultat de cet examen.",
+          "Reconstituer ce que chacun a appris et fait. L’aveuglement volontaire peut établir la connaissance d’un fait si la personne le croyait hautement probable et a délibérément évité de le vérifier. Une alerte seule ne suffit pas. Rechercher les instructions, le périmètre, les conclusions, les éléments contraires et les décisions prises."
+        ],
+        [
+          "Promotions de masse",
+          "Une chance sur quatre de quel événement ?",
+          "En France en 2011, le panneau indiquait deux vignettes pour le Best Of et quatre pour le Maxi Best Of. Vincent comprend la promesse comme portant sur le décollage d’une seule vignette. Comparer l’affiche au règlement puis à la réponse sur les supports de deux vignettes. L’étude v0002 distingue une vignette gagnante d’un support comportant au moins une gagnante.",
+          "Pour une fraude postale ou par télécommunications, établir la tromperie déterminante, le projet d’obtenir de l’argent ou un bien, l’intention frauduleuse et l’usage pertinent de la poste ou de communications interétatiques ou internationales pour exécuter le projet. Un écart numérique seul ne prouve pas l’intention. Étudier chaque édition et intervenant."
+        ],
+        [
+          "Responsabilité pénale",
+          "Quels actes attribuer à chacun ?",
+          "Une condamnation pénale requiert une preuve au-delà de tout doute raisonnable. Pour le § 1962(c), distinguer le défendeur de l’entreprise, vérifier les effets sur le commerce interétatique ou extérieur, le rôle dans la direction ou le fonctionnement et les infractions admissibles liées entre elles qui s’inscrivent ou menacent de s’inscrire dans la durée. Étudier séparément un éventuel accord au sens du § 1962(d) et la portée territoriale des textes.",
+          "Distinguer l’aide intentionnelle à la commission des faits (§ 2) de l’aide apportée sciemment après une infraction fédérale précise pour empêcher l’arrestation, le procès ou la sanction de son auteur (§ 3). Appliquer cette distinction à la promotion, à l’entrave et aux mauvais traitements allégués. Individualiser les faits pour chaque société, franchisé et personne physique. Le nombre de restaurants ne donne pas celui des défendeurs."
+        ]
+      ],
+      "language": "fr",
+      "prompt": "Examinez les pièces datées séparément. Que démontre chacune ? Quelle autre lecture est la mieux étayée ? Quelles preuves manquent ? Citez les passages et signalez toute source inaccessible. Distinguez preuve pénale, responsabilité civile et souffrance attestée.",
+      "scope": "Cette expression décrit son vécu. La qualification fédérale de torture exige notamment un acte sous couvert de la loi, la garde ou le contrôle physique de la personne et une intention spécifique. Ces enregistrements seuls ne démontrent pas ces éléments.",
+      "sources": [
+        [
+          [
+            "2017 · Dr. 张怀惠",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/index-fr.html"
+          ],
+          [
+            "01 · 02:16–02:29",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-1/transcript-fr.html#t136"
+          ],
+          [
+            "06 · 03:23",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6/transcript-fr.html#t203"
+          ],
+          [
+            "06 b · 02:15",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6-end/transcript-fr.html#t135"
+          ],
+          [
+            "06 b · 03:05",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6-end/transcript-fr.html#t185"
+          ],
+          [
+            "18 U.S.C. §§ 2340, 2340A",
+            "https://www.law.cornell.edu/uscode/text/18/2340"
+          ],
+          [
+            "§ 2340B",
+            "https://www.law.cornell.edu/uscode/text/18/2340B"
+          ]
+        ],
+        [
+          [
+            "18 U.S.C. § 1964(c)",
+            "https://www.law.cornell.edu/uscode/text/18/1964"
+          ],
+          [
+            "Jennings · 7th Cir. 2007, p. 8",
+            "https://media.ca7.uscourts.gov/cgi-bin/rssExec.pl?Path=Y2007%2FD07-25%2FC%3A06-2466%3AJ%3A_%3Aaut%3AT%3Aop%3AN%3A0%3AS%3A0&Submit=Display#page=8"
+          ],
+          [
+            "Smagin · 2023",
+            "https://www.law.cornell.edu/supremecourt/text/22-381"
+          ],
+          [
+            "Horn · 2025",
+            "https://www.law.cornell.edu/supremecourt/text/23-365"
+          ],
+          [
+            "Holmes · 1992",
+            "https://www.law.cornell.edu/supremecourt/text/503/258"
+          ],
+          [
+            "Rotella · 2000",
+            "https://www.law.cornell.edu/supremecourt/text/528/549"
+          ],
+          [
+            "Feltmeier · Illinois",
+            "https://law.justia.com/cases/illinois/supreme-court/2003/95019.html"
+          ],
+          [
+            "Howell · New York",
+            "https://www.law.cornell.edu/nyctap/081_0115.htm"
+          ]
+        ],
+        [
+          [
+            "18 U.S.C. § 1512(b)(3)",
+            "https://www.law.cornell.edu/uscode/text/18/1512"
+          ],
+          [
+            "18 U.S.C. § 1513(e)",
+            "https://www.law.cornell.edu/uscode/text/18/1513"
+          ],
+          [
+            "18 U.S.C. § 1961(1)",
+            "https://www.law.cornell.edu/uscode/text/18/1961"
+          ]
+        ],
+        [
+          [
+            "¶¶127–132",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0003/signalement-penal/#p127"
+          ],
+          [
+            "¶¶441–448",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0003/signalement-penal/#p441"
+          ],
+          [
+            "G. Santona · 2015-10-21",
+            "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/mcdonalds-general-counsel-confirms-taking-inquiry-seriously-2015-10-21/MCD--2-2015-10-21-23h47CN_Redacted.pdf"
+          ],
+          [
+            "M. Hicks · 2015-10-23",
+            "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/2015-10-23_email_received_from_malcolm_hicks_mcdonalds_corporate_vice_president/MCD-2--2015-10-23-05h34CN_Redacted.pdf"
+          ],
+          [
+            "Global-Tech · 2011",
+            "https://www.law.cornell.edu/supct/html/10-6.ZO.html"
+          ],
+          [
+            "9th Cir. · 4.9",
+            "https://cdn.ca9.uscourts.gov/datastore/jury-instructions/Criminal_Instructions_3_2026.pdf#page=112"
+          ]
+        ],
+        [
+          [
+            "¶¶281–283",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0003/signalement-penal/#p281"
+          ],
+          [
+            "McDrive · 2011",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/exhibits/FR-2011-McDrive-original-French.jpg"
+          ],
+          [
+            "Règlement · Art. 3.1",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index-fr.html"
+          ],
+          [
+            "v0002 · ¶¶14–16",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/index-fr.html#p14"
+          ],
+          [
+            "v0002 · ¶21",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/index-fr.html#p21"
+          ],
+          [
+            "18 U.S.C. § 1341",
+            "https://www.law.cornell.edu/uscode/text/18/1341"
+          ],
+          [
+            "18 U.S.C. § 1343",
+            "https://www.law.cornell.edu/uscode/text/18/1343"
+          ]
+        ],
+        [
+          [
+            "18 U.S.C. § 1962(c), (d)",
+            "https://www.law.cornell.edu/uscode/text/18/1962"
+          ],
+          [
+            "18 U.S.C. § 2",
+            "https://www.law.cornell.edu/uscode/text/18/2"
+          ],
+          [
+            "18 U.S.C. § 3",
+            "https://www.law.cornell.edu/uscode/text/18/3"
+          ],
+          [
+            "Rosemond · 2014",
+            "https://www.law.cornell.edu/supremecourt/text/12-895"
+          ],
+          [
+            "H.J. Inc. · 1989",
+            "https://www.law.cornell.edu/supremecourt/text/492/229"
+          ],
+          [
+            "RJR Nabisco · 2016",
+            "https://www.law.cornell.edu/supremecourt/text/15-138"
+          ],
+          [
+            "Cedric Kushner · 2001",
+            "https://supreme.justia.com/cases/federal/us/533/158/"
+          ],
+          [
+            "Reves · 1993",
+            "https://supreme.justia.com/cases/federal/us/507/170/"
+          ]
+        ]
+      ]
+    },
+    "it": {
+      "copy": [
+        "Vincent Le Corre denuncia un possibile schema di attività criminali ai sensi della legge federale statunitense RICO. Questa guida italiana riguarda la sofferenza descritta, le risposte alle segnalazioni e le condizioni della responsabilità civile e penale. Il testo della denuncia si apre in inglese.",
+        [
+          "Registrazioni del 2017",
+          "Che cosa ha detto la dottoressa Zhang?",
+          "A settembre Vincent descrive le spese e la sofferenza legate al procedimento. A ottobre, al minuto 03:23 della sesta seduta, la dottoressa Zhang definisce il processo una «tortura psicologica» per lui. La parte successiva riprende la fine della risposta. Al minuto 02:15 Vincent spiega gli effetti dell’attesa.",
+          "Vincent riferisce di soffrire almeno dal 2017. Le registrazioni documentano le dichiarazioni di allora. Per individuare cause e responsabilità, intenzioni e sviluppi successivi occorre confrontare i singoli atti con sintomi, spese, perdite professionali, altre possibili cause e documenti più recenti."
+        ],
+        [
+          "Rimedi civili",
+          "Quali danni possono essere risarciti?",
+          "Si valuta prima l’Illinois, senza escludere New York o altri fori. In una causa civile federale RICO ogni elemento va generalmente provato secondo il criterio del più probabile che non. Occorre una violazione del § 1962 che causi direttamente un danno negli Stati Uniti all’attività economica o ai beni. La sola sofferenza non basta. Secondo Horn può essere risarcibile una distinta perdita di questa natura derivante da un danno alla persona.",
+          "In Illinois occorrono condotta estrema e intollerabile, intenzione di provocare grave sofferenza emotiva oppure consapevolezza della sua elevata probabilità, e un grave danno emotivo effettivamente causato. New York valuta anche il nesso causale e la noncuranza verso una probabilità rilevante. Verificare giurisdizione, legge e prescrizione. I soli effetti persistenti non fanno ripartire il termine civile RICO, normalmente di quattro anni."
+        ],
+        [
+          "Intralcio e ritorsioni",
+          "Qualcuno ha cercato di impedire una segnalazione?",
+          "Distinguere l’interferenza dalla ritorsione. Per il § 1512(b)(3) cercare intimidazione, minacce, persuasione illecita, tentativi o inganno volti a ostacolare la comunicazione su un possibile reato federale a un agente o giudice federale. Il § 1513(e) riguarda azioni dannose consapevoli per ritorsione contro chi ha fornito informazioni veritiere su un possibile reato federale alle forze dell’ordine.",
+          "Identificare autore, parole, destinatario, data, legame federale e danno. Confrontare messaggio, risposta e azioni successive. Ritardo o sofferenza da soli non dimostrano il dolo. Un procedimento francese di per sé non dimostra un reato federale di intralcio."
+        ],
+        [
+          "Segnalazioni ai dirigenti",
+          "Come hanno risposto?",
+          "Il 21 ottobre 2015 Gloria Santona scriveva di avere chiesto una verifica al gruppo francese. Il 23 ottobre Malcolm Hicks annunciava di voler incaricare un legale francese esterno. Le risposte attestano la ricezione di un reclamo, senza comunicarne l’esito.",
+          "Accertare ciò che ciascuno ha appreso e fatto. La cecità volontaria può consentire di inferire la conoscenza di un fatto ritenuto altamente probabile quando la persona ne ha deliberatamente evitato la verifica. Una segnalazione da sola non basta. Cercare istruzioni, ambito, risultati, elementi contrari e decisioni successive."
+        ],
+        [
+          "Promozioni di massa",
+          "Una possibilità su quattro di che cosa?",
+          "Nel 2011 il cartello francese indicava due bollini per il Best Of e quattro per il Maxi Best Of. Vincent ritiene che la promessa riguardasse ciascun bollino staccato. Confrontare cartello, regolamento e risposta sulle schede da due bollini. Lo studio v0002 distingue un bollino vincente da una scheda con almeno una vincita.",
+          "Per una frode postale o telematica esaminare inganno rilevante, piano volto a ottenere denaro o beni, intento fraudolento e uso della posta o di comunicazioni interstatali o internazionali per realizzarlo. Una discordanza numerica non prova da sola il dolo. Considerare separatamente edizioni e partecipanti."
+        ],
+        [
+          "Responsabilità penale",
+          "Quali atti sono attribuibili a ciascuno?",
+          "La condanna richiede prova oltre ogni ragionevole dubbio. Ai fini del § 1962(c) identificare l’imputato, la distinta organizzazione, gli effetti sul commercio interstatale o estero, il ruolo nella gestione o nel funzionamento e i reati presupposto collegati fra loro che mostrino continuità o minaccia di continuità. Esaminare a parte l’accordo ai sensi del § 1962(d) e la portata territoriale delle norme.",
+          "Distinguere il concorso intenzionale nella commissione (§ 2) dall’aiuto prestato consapevolmente dopo uno specifico reato federale per impedirne l’arresto, il processo o la punizione dell’autore (§ 3). Valutare separatamente promozioni, intralcio e maltrattamenti denunciati. Individuare le azioni delle società, dei singoli affiliati e delle persone fisiche. Il numero dei ristoranti non indica quello degli imputati."
+        ]
+      ],
+      "language": "it",
+      "prompt": "Esamini le fonti datate separatamente. Che cosa prova ciascuna? Quale diversa lettura ha più riscontri? Quali prove mancano? Citi i passaggi e segnali le fonti inaccessibili. Distingua prova penale, responsabilità civile e sofferenza documentata.",
+      "scope": "La frase descrive il vissuto personale. La fattispecie federale di tortura richiede fra l’altro esercizio apparente di autorità pubblica, custodia o controllo fisico e dolo specifico. Le registrazioni da sole non provano tali elementi.",
+      "sources": [
+        [
+          [
+            "2017 · Dr. 张怀惠",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/index.html"
+          ],
+          [
+            "01 · 02:16–02:29",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-1/transcript.html#t136"
+          ],
+          [
+            "06 · 03:23",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6/transcript.html#t203"
+          ],
+          [
+            "06 b · 02:15",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6-end/transcript.html#t135"
+          ],
+          [
+            "06 b · 03:05",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6-end/transcript.html#t185"
+          ],
+          [
+            "18 U.S.C. §§ 2340, 2340A",
+            "https://www.law.cornell.edu/uscode/text/18/2340"
+          ],
+          [
+            "§ 2340B",
+            "https://www.law.cornell.edu/uscode/text/18/2340B"
+          ]
+        ],
+        [
+          [
+            "18 U.S.C. § 1964(c)",
+            "https://www.law.cornell.edu/uscode/text/18/1964"
+          ],
+          [
+            "Jennings · 7th Cir. 2007, p. 8",
+            "https://media.ca7.uscourts.gov/cgi-bin/rssExec.pl?Path=Y2007%2FD07-25%2FC%3A06-2466%3AJ%3A_%3Aaut%3AT%3Aop%3AN%3A0%3AS%3A0&Submit=Display#page=8"
+          ],
+          [
+            "Smagin · 2023",
+            "https://www.law.cornell.edu/supremecourt/text/22-381"
+          ],
+          [
+            "Horn · 2025",
+            "https://www.law.cornell.edu/supremecourt/text/23-365"
+          ],
+          [
+            "Holmes · 1992",
+            "https://www.law.cornell.edu/supremecourt/text/503/258"
+          ],
+          [
+            "Rotella · 2000",
+            "https://www.law.cornell.edu/supremecourt/text/528/549"
+          ],
+          [
+            "Feltmeier · Illinois",
+            "https://law.justia.com/cases/illinois/supreme-court/2003/95019.html"
+          ],
+          [
+            "Howell · New York",
+            "https://www.law.cornell.edu/nyctap/081_0115.htm"
+          ]
+        ],
+        [
+          [
+            "18 U.S.C. § 1512(b)(3)",
+            "https://www.law.cornell.edu/uscode/text/18/1512"
+          ],
+          [
+            "18 U.S.C. § 1513(e)",
+            "https://www.law.cornell.edu/uscode/text/18/1513"
+          ],
+          [
+            "18 U.S.C. § 1961(1)",
+            "https://www.law.cornell.edu/uscode/text/18/1961"
+          ]
+        ],
+        [
+          [
+            "¶¶127–132",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0003/crime-report/#p127"
+          ],
+          [
+            "¶¶441–448",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0003/crime-report/#p441"
+          ],
+          [
+            "G. Santona · 2015-10-21",
+            "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/mcdonalds-general-counsel-confirms-taking-inquiry-seriously-2015-10-21/MCD--2-2015-10-21-23h47CN_Redacted.pdf"
+          ],
+          [
+            "M. Hicks · 2015-10-23",
+            "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/2015-10-23_email_received_from_malcolm_hicks_mcdonalds_corporate_vice_president/MCD-2--2015-10-23-05h34CN_Redacted.pdf"
+          ],
+          [
+            "Global-Tech · 2011",
+            "https://www.law.cornell.edu/supct/html/10-6.ZO.html"
+          ],
+          [
+            "9th Cir. · 4.9",
+            "https://cdn.ca9.uscourts.gov/datastore/jury-instructions/Criminal_Instructions_3_2026.pdf#page=112"
+          ]
+        ],
+        [
+          [
+            "¶¶281–283",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0003/crime-report/#p281"
+          ],
+          [
+            "McDrive · 2011",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/exhibits/FR-2011-McDrive-original-French.jpg"
+          ],
+          [
+            "Règlement · Art. 3.1",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index.html"
+          ],
+          [
+            "v0002 · ¶¶14–16",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/index.html#p14"
+          ],
+          [
+            "v0002 · ¶21",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/index.html#p21"
+          ],
+          [
+            "18 U.S.C. § 1341",
+            "https://www.law.cornell.edu/uscode/text/18/1341"
+          ],
+          [
+            "18 U.S.C. § 1343",
+            "https://www.law.cornell.edu/uscode/text/18/1343"
+          ]
+        ],
+        [
+          [
+            "18 U.S.C. § 1962(c), (d)",
+            "https://www.law.cornell.edu/uscode/text/18/1962"
+          ],
+          [
+            "18 U.S.C. § 2",
+            "https://www.law.cornell.edu/uscode/text/18/2"
+          ],
+          [
+            "18 U.S.C. § 3",
+            "https://www.law.cornell.edu/uscode/text/18/3"
+          ],
+          [
+            "Rosemond · 2014",
+            "https://www.law.cornell.edu/supremecourt/text/12-895"
+          ],
+          [
+            "H.J. Inc. · 1989",
+            "https://www.law.cornell.edu/supremecourt/text/492/229"
+          ],
+          [
+            "RJR Nabisco · 2016",
+            "https://www.law.cornell.edu/supremecourt/text/15-138"
+          ],
+          [
+            "Cedric Kushner · 2001",
+            "https://supreme.justia.com/cases/federal/us/533/158/"
+          ],
+          [
+            "Reves · 1993",
+            "https://supreme.justia.com/cases/federal/us/507/170/"
+          ]
+        ]
+      ]
+    },
+    "zh": {
+      "copy": [
+        "陆圣乔（Vincent Le Corre）指称有关行为构成美国《反有组织犯罪法》（RICO）所规定的有组织犯罪活动模式。本版重点审视他所述的痛苦、管理层收到举报后的回应，以及刑事与民事责任各自的证明要求。",
+        [
+          "2017 年录音",
+          "张怀惠医生当时说了什么？",
+          "9 月，陆圣乔谈到维权的花费和痛苦。10 月第六次谈话的 03:23，张医生说，诉讼过程对他而言是一种“心理折磨”。后续录音开头与这一回答部分重叠。后续录音的 02:15，他解释了等待给他带来的影响。",
+          "他表示这种痛苦至少从 2017 年持续至今。录音记录了当时的谈话，单凭录音无法确定责任人、主观意图或以后各年的情况。应逐项核对行为日期、症状、费用、工作损失、其他可能原因以及后续记录。"
+        ],
+        [
+          "民事救济",
+          "哪些损失可能获得赔偿？",
+          "优先研究在伊利诺伊州提起诉讼的可能性，同时考虑纽约州及其他有管辖权的法院。联邦 RICO 民事诉讼通常适用优势证据标准，即每项要件成立的可能性大于不成立的可能性。须证明违反第 1962 条的行为直接造成了发生在美国境内的商业或财产损害。精神痛苦本身不够。根据 Horn 案，由人身损害引起的独立商业或财产损失仍有可能符合条件。",
+          "伊利诺伊州的故意造成精神痛苦侵权要求行为极端恶劣，行为人有意造成严重精神痛苦或明知极有可能造成这种后果，且该行为确实造成严重痛苦。纽约州也要求证明因果关系和严重痛苦，并审查故意或对重大风险的漠视。须核查管辖权、适用法律及时效。联邦 RICO 民事诉讼时效通常为四年，仅有后果延续不会使时效重新起算。"
+        ],
+        [
+          "妨碍司法与报复",
+          "有人试图阻止举报吗？",
+          "区分阻止举报和事后报复。依第 1512(b)(3) 条，应查明是否有恐吓、威胁、不正当劝诱、相关未遂行为或误导，意图阻碍向美国联邦执法人员或法官通报可能涉及联邦犯罪的信息。第 1513(e) 条涉及为报复向执法人员如实提供可能涉及联邦犯罪的信息而明知地采取有害行动。",
+          "逐项查明行为人、原话、接收者、日期、联邦联系和损害。对照原信、回复及之后的行动。仅有拖延或痛苦不足以证明意图。法国的诉讼本身不能证明存在美国联邦法上的妨碍司法罪。"
+        ],
+        [
+          "管理层收到的警示",
+          "收到举报后发生了什么？",
+          "2015 年 10 月 21 日，Gloria Santona 回信称已请法国团队核查。10 月 23 日，Malcolm Hicks 表示将委托一名法国外部律师。两封邮件均表明收到了投诉，均未说明核查结果。",
+          "逐人追查其获悉的信息和采取的行动。若某人主观上认为某项事实极可能存在，又刻意避免证实该事实，可依故意视而不见原则推断其知情。仅收到警示不足以证明这一点。应查明委托内容、调查范围、结果、相反证据及后续决定。"
+        ],
+        [
+          "大规模营销指控",
+          "四分之一指什么事件？",
+          "2011 年法国点餐牌标明，Best Of 套餐有两枚游戏贴纸，Maxi Best Of 有四枚。陆圣乔认为四分之一指揭开一枚贴纸的中奖概率。先看广告，再对照规则和有关两枚贴纸一组的回信。v0002 区分了中奖贴纸比例与至少含一枚中奖贴纸的卡片比例。",
+          "审查邮件或电信欺诈时，应查明实质性误导、获取钱财的计划、欺诈故意，以及执行该计划所用的邮寄或跨州、跨国电信通信。数字差异本身不能证明故意。应逐届、逐人审查。"
+        ],
+        [
+          "刑事责任",
+          "各方应对哪些行为负责？",
+          "刑事定罪须达到排除合理怀疑的标准。就第 1962(c) 条，应区分被告与所涉组织，核查对州际或对外贸易的影响、参与组织运作或管理的行为，以及具有关联性和持续性或持续威胁的法定基础犯罪。另查第 1962(d) 条下的合谋及相关法律的域外适用。",
+          "区分有意协助实施犯罪（第 2 条）与明知特定联邦犯罪已经发生、事后为阻碍对犯罪者的逮捕、审判或处罚而提供帮助（第 3 条）。就营销、涉嫌妨碍司法及后续伤害分别审查每家公司、加盟经营者和个人的行为。餐厅数量不等于被告人数。"
+        ]
+      ],
+      "language": "zh-Hans",
+      "prompt": "逐一核对有日期的资料。每份资料证明了什么？哪一种不同的解释最有依据？还缺少什么证据？请引用具体段落并注明无法读取的资料，区分刑事证明、民事责任和有记录的痛苦。",
+      "scope": "这里的说法描述个人感受。美国联邦法上的酷刑另有要件，包括以公权力名义行事、对当事人的拘押或实际身体控制及特定故意。录音本身不足以证明这些要件。",
+      "sources": [
+        [
+          [
+            "2017 · Dr. 张怀惠",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/index-zh.html"
+          ],
+          [
+            "01 · 02:16–02:29",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-1/transcript-zh.html#t136"
+          ],
+          [
+            "06 · 03:23",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6/transcript-zh.html#t203"
+          ],
+          [
+            "06 b · 02:15",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6-end/transcript-zh.html#t135"
+          ],
+          [
+            "06 b · 03:05",
+            "https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6-end/transcript-zh.html#t185"
+          ],
+          [
+            "18 U.S.C. §§ 2340, 2340A",
+            "https://www.law.cornell.edu/uscode/text/18/2340"
+          ],
+          [
+            "§ 2340B",
+            "https://www.law.cornell.edu/uscode/text/18/2340B"
+          ]
+        ],
+        [
+          [
+            "18 U.S.C. § 1964(c)",
+            "https://www.law.cornell.edu/uscode/text/18/1964"
+          ],
+          [
+            "Jennings · 7th Cir. 2007, p. 8",
+            "https://media.ca7.uscourts.gov/cgi-bin/rssExec.pl?Path=Y2007%2FD07-25%2FC%3A06-2466%3AJ%3A_%3Aaut%3AT%3Aop%3AN%3A0%3AS%3A0&Submit=Display#page=8"
+          ],
+          [
+            "Smagin · 2023",
+            "https://www.law.cornell.edu/supremecourt/text/22-381"
+          ],
+          [
+            "Horn · 2025",
+            "https://www.law.cornell.edu/supremecourt/text/23-365"
+          ],
+          [
+            "Holmes · 1992",
+            "https://www.law.cornell.edu/supremecourt/text/503/258"
+          ],
+          [
+            "Rotella · 2000",
+            "https://www.law.cornell.edu/supremecourt/text/528/549"
+          ],
+          [
+            "Feltmeier · Illinois",
+            "https://law.justia.com/cases/illinois/supreme-court/2003/95019.html"
+          ],
+          [
+            "Howell · New York",
+            "https://www.law.cornell.edu/nyctap/081_0115.htm"
+          ]
+        ],
+        [
+          [
+            "18 U.S.C. § 1512(b)(3)",
+            "https://www.law.cornell.edu/uscode/text/18/1512"
+          ],
+          [
+            "18 U.S.C. § 1513(e)",
+            "https://www.law.cornell.edu/uscode/text/18/1513"
+          ],
+          [
+            "18 U.S.C. § 1961(1)",
+            "https://www.law.cornell.edu/uscode/text/18/1961"
+          ]
+        ],
+        [
+          [
+            "¶¶127–132",
+            "https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0003/fanzui-jubao/#p127"
+          ],
+          [
+            "¶¶441–448",
+            "https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0003/fanzui-jubao/#p441"
+          ],
+          [
+            "G. Santona · 2015-10-21",
+            "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/mcdonalds-general-counsel-confirms-taking-inquiry-seriously-2015-10-21/MCD--2-2015-10-21-23h47CN_Redacted.pdf"
+          ],
+          [
+            "M. Hicks · 2015-10-23",
+            "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/2015-10-23_email_received_from_malcolm_hicks_mcdonalds_corporate_vice_president/MCD-2--2015-10-23-05h34CN_Redacted.pdf"
+          ],
+          [
+            "Global-Tech · 2011",
+            "https://www.law.cornell.edu/supct/html/10-6.ZO.html"
+          ],
+          [
+            "9th Cir. · 4.9",
+            "https://cdn.ca9.uscourts.gov/datastore/jury-instructions/Criminal_Instructions_3_2026.pdf#page=112"
+          ]
+        ],
+        [
+          [
+            "¶¶281–283",
+            "https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0003/fanzui-jubao/#p281"
+          ],
+          [
+            "McDrive · 2011",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/exhibits/FR-2011-McDrive-original-French.jpg"
+          ],
+          [
+            "Règlement · Art. 3.1",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index-zh.html"
+          ],
+          [
+            "v0002 · ¶¶14–16",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/index-zh.html#p14"
+          ],
+          [
+            "v0002 · ¶21",
+            "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/index-zh.html#p21"
+          ],
+          [
+            "18 U.S.C. § 1341",
+            "https://www.law.cornell.edu/uscode/text/18/1341"
+          ],
+          [
+            "18 U.S.C. § 1343",
+            "https://www.law.cornell.edu/uscode/text/18/1343"
+          ]
+        ],
+        [
+          [
+            "18 U.S.C. § 1962(c), (d)",
+            "https://www.law.cornell.edu/uscode/text/18/1962"
+          ],
+          [
+            "18 U.S.C. § 2",
+            "https://www.law.cornell.edu/uscode/text/18/2"
+          ],
+          [
+            "18 U.S.C. § 3",
+            "https://www.law.cornell.edu/uscode/text/18/3"
+          ],
+          [
+            "Rosemond · 2014",
+            "https://www.law.cornell.edu/supremecourt/text/12-895"
+          ],
+          [
+            "H.J. Inc. · 1989",
+            "https://www.law.cornell.edu/supremecourt/text/492/229"
+          ],
+          [
+            "RJR Nabisco · 2016",
+            "https://www.law.cornell.edu/supremecourt/text/15-138"
+          ],
+          [
+            "Cedric Kushner · 2001",
+            "https://supreme.justia.com/cases/federal/us/533/158/"
+          ],
+          [
+            "Reves · 1993",
+            "https://supreme.justia.com/cases/federal/us/507/170/"
+          ]
+        ]
+      ]
+    }
+  },
+  "images": [
+    [
+      "/objects/08e20033c258b9c3484fe8fdfa7893747057f8c078d8b8b7db14b8293b7df169/1280.jpg",
+      "08e20033c258b9c3484fe8fdfa7893747057f8c078d8b8b7db14b8293b7df169-1280.jpg",
+      "2e8f080ba17b5b67b308ff89de172d5d58f148eddd93f8371ebc579d04827451",
+      115096
+    ],
+    [
+      "/objects/09c6cc5d83af06d0148b308a02d8ad089bbbd5ca7499d9c958c8c39a61aa3e9a/1280.jpg",
+      "09c6cc5d83af06d0148b308a02d8ad089bbbd5ca7499d9c958c8c39a61aa3e9a-1280.jpg",
+      "a2ddbbb214df05a99fc0838750af90b284aa47f874d2c3f3afe0f7b0375716ba",
+      135830
+    ],
+    [
+      "/objects/1238bfea00b3e6f14f5231d6bb952a2ca25859fef93af57a7dec1a77380a6c9a/1209.jpg",
+      "1238bfea00b3e6f14f5231d6bb952a2ca25859fef93af57a7dec1a77380a6c9a-1209.jpg",
+      "7a927bbfcc27435bf60754acb0232da837fd3368f96aa735c487b55fd528fd82",
+      182270
+    ],
+    [
+      "/objects/1426141fd4830b43829f82286b1dc463724d6b49bb863a02933ee4144c7625fe/1306.jpg",
+      "1426141fd4830b43829f82286b1dc463724d6b49bb863a02933ee4144c7625fe-1306.jpg",
+      "f4e0b7a5bf2c0a8bfc964b0291198aa0b513d591ecd0bdce39ea494e8ff1b5c2",
+      187933
+    ],
+    [
+      "/objects/14bd7625eba61016922ce942dc40b68d879b811081b1fea7c18cfaf2d2239fb9/1211.jpg",
+      "14bd7625eba61016922ce942dc40b68d879b811081b1fea7c18cfaf2d2239fb9-1211.jpg",
+      "3a28ef7fd4db89f08ff7e1130bfab41ac36a0720da328a6e375d5353ae3d0f2e",
+      87268
+    ],
+    [
+      "/objects/210edf20862371cab355f0e4e71cc8ab145aa11706665005f76f8b20633f6728/840.jpg",
+      "210edf20862371cab355f0e4e71cc8ab145aa11706665005f76f8b20633f6728-840.jpg",
+      "870bfc601db15a212c65400d50404fccae9c89522596edef8549f16f61215b7c",
+      82099
+    ],
+    [
+      "/objects/252eafd19b0a7e6c0e4ef3080b6bb982a9ad435ae069a1acb152484747e4b7da/1568.jpg",
+      "252eafd19b0a7e6c0e4ef3080b6bb982a9ad435ae069a1acb152484747e4b7da-1568.jpg",
+      "3c48f988107a54fd417972894f5fcadf2d5b006421e596e12b89b3bb02bb107b",
+      243240
+    ],
+    [
+      "/objects/30b4fa970db6d2377644258cb929a44bfa3310c5799d7b5316dcd3b89a5d0dd3/2458.jpg",
+      "30b4fa970db6d2377644258cb929a44bfa3310c5799d7b5316dcd3b89a5d0dd3-2458.jpg",
+      "676772cc6d83ef83baa8d091396b8f27606dcb49d46ae78ed97ce2b7d2222cd5",
+      502468
+    ],
+    [
+      "/objects/42ab3f95732347e3399acd7cfdda2a85d2b904d8031f5fc85a00430c1564a20d/1530.jpg",
+      "42ab3f95732347e3399acd7cfdda2a85d2b904d8031f5fc85a00430c1564a20d-1530.jpg",
+      "41dce84b86d2e007e3cb86c5e0ec7e35a30331de8d6790086e1c1ab60016c9a0",
+      81156
+    ],
+    [
+      "/objects/462a57bffbee3521db7333ef82bf4fd0b96b4d23c96431b51e0c135a205e94df/1112.jpg",
+      "462a57bffbee3521db7333ef82bf4fd0b96b4d23c96431b51e0c135a205e94df-1112.jpg",
+      "84de939e0d9f47244f0452381e6231db96e3003130f46606b6ef30e04f74eea0",
+      111653
+    ],
+    [
+      "/objects/48aab26a8a099b792513123020c333a8c81b796355ae705ac486721708860216/1186.jpg",
+      "48aab26a8a099b792513123020c333a8c81b796355ae705ac486721708860216-1186.jpg",
+      "28830c31c24cd84caddd604921bb94e418cd2af73260f3a1f3b42a6c5e15977b",
+      278501
+    ],
+    [
+      "/objects/4a47cea41dc897483d72c9d685cc6a79dd6c130ef9da4da22ff2d00aeae6b1ad/1726.jpg",
+      "4a47cea41dc897483d72c9d685cc6a79dd6c130ef9da4da22ff2d00aeae6b1ad-1726.jpg",
+      "b8af129d5bf993328a9b643516506b0a9aa6d92a26cb6af927059a3c526711af",
+      487976
+    ],
+    [
+      "/objects/5c3698a5da9c34f79a5633c4789310594cc3e14453c6b1080e79ca587af38691/1400.jpg",
+      "5c3698a5da9c34f79a5633c4789310594cc3e14453c6b1080e79ca587af38691-1400.jpg",
+      "8e4de2adab1e15546c9dad68cc8cf6012fc09413c863fcaf8176528e357706b1",
+      139507
+    ],
+    [
+      "/objects/63cffeba3e900a831d05883e37d50c3f04254d49d624f9741a47b5160a4cfe0a/1280.jpg",
+      "63cffeba3e900a831d05883e37d50c3f04254d49d624f9741a47b5160a4cfe0a-1280.jpg",
+      "7833d24b5c40c7e02b198218ef75c4e5763967df981f3505ef82e9085f1a91b0",
+      96500
+    ],
+    [
+      "/objects/6852ae0691a85043f78139a5c1b03cd39d97b6202036a150053b786ed3f39549/884.jpg",
+      "6852ae0691a85043f78139a5c1b03cd39d97b6202036a150053b786ed3f39549-884.jpg",
+      "ae9e8f6e90d7acfcedb7170640b37a76ae65bf4c4dbcb57cc94ba6a6ea63e0b2",
+      120837
+    ],
+    [
+      "/objects/6de5c423f78d185ae87fcfda1b67e74e008d2407ec1070ee2c0f3994f2322823/1638.jpg",
+      "6de5c423f78d185ae87fcfda1b67e74e008d2407ec1070ee2c0f3994f2322823-1638.jpg",
+      "15dff370400169e2eb55f99c9226551f5947cd7cb809c46fa9e3743edcf66851",
+      162705
+    ],
+    [
+      "/objects/756b7f15fd7f58e0e0a53fa9c47bee3666f1a90a9a7e0e6381d4c372c759d736/2880.jpg",
+      "756b7f15fd7f58e0e0a53fa9c47bee3666f1a90a9a7e0e6381d4c372c759d736-2880.jpg",
+      "520e85ffc5af44a915847c623ecbc67376a4428cf50a900aeb7170b282c7a989",
+      552191
+    ],
+    [
+      "/objects/859cfd7f49be35d5bc70e4309cdb6c93f2ce69f8f7fd53f2dbe548285bcf65e4/1186.jpg",
+      "859cfd7f49be35d5bc70e4309cdb6c93f2ce69f8f7fd53f2dbe548285bcf65e4-1186.jpg",
+      "d8c2923563033bcb2bb04be6697b5b12d720e8d5b96451bfb6c90040acaad0ee",
+      133536
+    ],
+    [
+      "/objects/8f667142ba5d2071fa7848d43cf2210483f3563efb605be539d07c12cc9916d7/738.jpg",
+      "8f667142ba5d2071fa7848d43cf2210483f3563efb605be539d07c12cc9916d7-738.jpg",
+      "3fd5b2adbf951fb60cb429c9e4cbe20b2ad7bbc814b0d6c58c3388ddf5c8430f",
+      56679
+    ],
+    [
+      "/objects/942907b96a27f40f364a4f4d4b96f6184f871d8eb123cf2a630795497de7568c/3282.jpg",
+      "942907b96a27f40f364a4f4d4b96f6184f871d8eb123cf2a630795497de7568c-3282.jpg",
+      "a91945096006c6b16a992af2a9a9111566da6313673184d0f6e042bda4c20fb5",
+      171255
+    ],
+    [
+      "/objects/98010af452a8faf570e6a16325c7c456ceb2ffad05177a42ab0e3b20ec9998a2/1280.jpg",
+      "98010af452a8faf570e6a16325c7c456ceb2ffad05177a42ab0e3b20ec9998a2-1280.jpg",
+      "b3e290139e40e7e15d00759db6858e1587f8843727065d060fc429361a10f103",
+      268652
+    ],
+    [
+      "/objects/9944acfd1914eade356c7bfde43d4cbe8a32cf66129cc966a44b8e652794686c/1134.jpg",
+      "9944acfd1914eade356c7bfde43d4cbe8a32cf66129cc966a44b8e652794686c-1134.jpg",
+      "dfb3231e24e876724f8ac50d2aec191c56d2261262d63fba11d67ef0dd8d19e7",
+      62225
+    ],
+    [
+      "/objects/a70471bedfa6df96fb8f8c61fc2e48f742bd484bfe69436b90169269e15665ce/840.jpg",
+      "a70471bedfa6df96fb8f8c61fc2e48f742bd484bfe69436b90169269e15665ce-840.jpg",
+      "64405ab17d2d916f621df9dc0e273b26c55527c0aa1430460c4164c973313065",
+      48289
+    ],
+    [
+      "/objects/b294d49b4750850327f598c11a8ef90ecf1a081a866b4e2f9f92a1a435e4d4d8/840.jpg",
+      "b294d49b4750850327f598c11a8ef90ecf1a081a866b4e2f9f92a1a435e4d4d8-840.jpg",
+      "3cff60e28782492d46c95011d312413446a1cf0a36c48378c38d247c3ed571d8",
+      123692
+    ],
+    [
+      "/objects/b458016ee757df07e0a95fe7708e803c986749b62c9cab69a73c51903b47c32d/1202.jpg",
+      "b458016ee757df07e0a95fe7708e803c986749b62c9cab69a73c51903b47c32d-1202.jpg",
+      "09cb7538b072c8d519f4067b62226d500d1f90fce76686fb0be820d6445d2d38",
+      131044
+    ],
+    [
+      "/objects/bec2187ae00789ee32c6a95bcf5dd706509db180f6dcab5135e4e76c34b58cb8/1280.jpg",
+      "bec2187ae00789ee32c6a95bcf5dd706509db180f6dcab5135e4e76c34b58cb8-1280.jpg",
+      "8077ebc01192a517090a00febf40f2bdc25cfd46976d77c07bf4ec77b3f630eb",
+      243921
+    ],
+    [
+      "/objects/c17c63d6372ef518faa16f0d7725d6dae77c3416622d12efd03ef556cbc5886d/1280.jpg",
+      "c17c63d6372ef518faa16f0d7725d6dae77c3416622d12efd03ef556cbc5886d-1280.jpg",
+      "d65f019566f5ad0bf77a1018e982aa72e1a80d6f984e586b8f94dd13ec6d0f9a",
+      177840
+    ],
+    [
+      "/objects/c264888329a85f37cd09b4d82a142ea87afa147a063c76f9810f2ea728c88fd8/1191.jpg",
+      "c264888329a85f37cd09b4d82a142ea87afa147a063c76f9810f2ea728c88fd8-1191.jpg",
+      "beb6a2bd774b3eba8b84734c29121a925b9da55e9e005ca6b058bae7df712e1f",
+      293420
+    ],
+    [
+      "/objects/cecab5fd745ff2848281789fd75b0cd34852f244d29b44e60030edeadf166179/1280.jpg",
+      "cecab5fd745ff2848281789fd75b0cd34852f244d29b44e60030edeadf166179-1280.jpg",
+      "fd44b7016e93ddf2d929551e4fb7f7943a0d21138ad884be5ea60f22a4b429dd",
+      267571
+    ],
+    [
+      "/objects/d0b4b777d7306e40b66c2d34eebbb9554498d4d27ba7ced5bf60b43439a49d5d/2880.jpg",
+      "d0b4b777d7306e40b66c2d34eebbb9554498d4d27ba7ced5bf60b43439a49d5d-2880.jpg",
+      "db0ff5258ffd761e59841e8bce77652ca8ae8f6ec42cec5ca8089e3a9a143fc5",
+      324310
+    ],
+    [
+      "/objects/d4c8a91a935410176a619f85a12960d902ab48f7c584daaff4b150d0356bca6d/935.jpg",
+      "d4c8a91a935410176a619f85a12960d902ab48f7c584daaff4b150d0356bca6d-935.jpg",
+      "ac2c3f82dcb7fd0383a1ff7f3d0a7b0227857e2b9ee30146538f1cab66736b9f",
+      49993
+    ],
+    [
+      "/objects/ea4650805754a514578948bebdfef0cd4cd8ade6df19183dc30aa9dc71fe2ce7/1280.jpg",
+      "ea4650805754a514578948bebdfef0cd4cd8ade6df19183dc30aa9dc71fe2ce7-1280.jpg",
+      "c675d982514735010e2ec1efd5b35cf1069656e5684dabbdf1e4d80d4cd52642",
+      212123
+    ],
+    [
+      "/objects/eef1d818d0eca2b203b9f2d6793695b01a44f765b3efa20b2e524ebc4c502605/2880.jpg",
+      "eef1d818d0eca2b203b9f2d6793695b01a44f765b3efa20b2e524ebc4c502605-2880.jpg",
+      "43604ab3526c1a024ba5be763ba49906f49a415d6a2cdcad8a52fdd9f2b45bc4",
+      763972
+    ],
+    [
+      "/objects/f847eb549b2a2c1a963bc24853ee7e1f9ceceb631ef4be7e4d849548c547a492/1339.jpg",
+      "f847eb549b2a2c1a963bc24853ee7e1f9ceceb631ef4be7e4d849548c547a492-1339.jpg",
+      "e34601352ad29f87661e1e0f252358f791d68eadae19dac1349781acf261f6f3",
+      325839
+    ]
+  ],
+  "indexes": {
+    "de": "https://evidence-interim-v001.ecthrwatch.org/de/analysen-durch-ki-bestaetigen-mcdonalds-verbrechen/versionen/v0003/",
+    "en": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0003/",
+    "es": "https://evidence-interim-v001.ecthrwatch.org/es/analisis-de-ia-que-confirman-los-delitos-de-mcdonalds/versiones/v0003/",
+    "fr": "https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0003/",
+    "it": "https://evidence-interim-v001.ecthrwatch.org/analisi-di-intelligenza-artificiale-che-confermano-i-crimini-di-mcdonalds/versioni/v0003/",
+    "zh": "https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0003/"
+  },
+  "model": "ChatGPT · GPT-6.3 Astra (last setting stated by author)",
+  "originals": {
+    "de": {
+      "article_sha256": "102f4a78f5c7ce4debb4d67202d2689f4c30c015d0425a3a9509e863c0c8d4c8",
+      "sha256": "4c324b8a412584022e8f9ea100e5ffa0e1ccba2bc93acd8cc31bc82ea22a402a",
+      "url": "https://www.ecthrwatch.org/de/zeitleiste-von-ereignissen-und-offenen-briefen/latest-crime-report-criminal-rico-case-targeting-mcdonalds/"
+    },
+    "en": {
+      "article_sha256": "28d01ea860a56adf71b5d2887f4268a4b9285fb1c7f2510a71b2afb7fe444c82",
+      "sha256": "d4daa6bca641b1e224b8b44c1272dbac47ef0ee2b6b055299e50e80f9f289fcc",
+      "url": "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/latest-crime-report-criminal-rico-case-targeting-mcdonalds/"
+    },
+    "es": {
+      "article_sha256": "d8d9dda4939673eb58b724cc9b8be02957e0e86482678fb4dca00a434165e22e",
+      "sha256": "6bd6b2308f48c2406c4701029d6d7c23649348103f8bb912c73ae329cbd4db8b",
+      "url": "https://www.ecthrwatch.org/es/cronologia-de-eventos-y-cartas-abiertas/latest-crime-report-criminal-rico-case-targeting-mcdonalds/"
+    },
+    "fr": {
+      "article_sha256": "f41e5cff68f1753280f0c4e8244dd87811beaae79ed456e5345d4ec52f1964e3",
+      "sha256": "b15b61a7d41bb0192deb27eb346eb780c9aa66b2327037a86a22bf5ad98e2fdc",
+      "url": "https://fr.ecthrwatch.org/chronologie-des-faits-et-lettres-ouvertes/signalement-de-delits-voire-crimes-affaire-penale-rico-visant-mcdonalds/"
+    },
+    "zh": {
+      "article_sha256": "5c94b40bd90f3803101066737e9631b011bd94a01590827ac69261da38de0038",
+      "sha256": "c1828a0b4f047ded3efa63488cf235523fc618e2937fd729b2c33301542de51d",
+      "url": "https://zh.ecthrwatch.org/shishi-jingguo-yu-gongkaixin-shijianxian/zhendui-maidanglao-rico-xingshi-anjian-fanzui-jubao/"
+    }
+  },
+  "previous_section_commit": "8911e4c7c6ce60d2caf39cbc3f5986c727960c1e",
+  "previous_site_commit": "8d38739c8ea029aacd6150cdcd174f93211f0b3e",
+  "reports": {
+    "de": "https://evidence-interim-v001.ecthrwatch.org/de/analysen-durch-ki-bestaetigen-mcdonalds-verbrechen/versionen/v0003/strafanzeige/",
+    "en": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0003/crime-report/",
+    "es": "https://evidence-interim-v001.ecthrwatch.org/es/analisis-de-ia-que-confirman-los-delitos-de-mcdonalds/versiones/v0003/denuncia-penal/",
+    "fr": "https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0003/signalement-penal/",
+    "zh": "https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0003/fanzui-jubao/"
+  },
+  "version": "v0003"
+}
