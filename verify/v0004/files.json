@@ -1,0 +1,75 @@
+{
+  "edition": "v0004",
+  "studies": "v0002",
+  "source_commit": "3903c99807ad75dd7ae08f5952efa80403ee20f3",
+  "files": {
+    "verify/v0004/en.txt": {
+      "language": "en",
+      "url": "https://evidence-interim-v001.ecthrwatch.org/verify/v0004/en.txt",
+      "size_bytes": 45745,
+      "sha256": "7bcc03d419444ed95781a8b158402eccc3868fe068ce8c9f24c35a1678e0647b",
+      "sources": [
+        {
+          "url": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0004/review-en.txt",
+          "offset_bytes": 1194,
+          "size_bytes": 13759,
+          "sha256": "6bf044dc4a23e9a12c3598c3e62a5abfb99f7e5c17c0a3e49408a1a73f588bb3"
+        },
+        {
+          "url": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/review-en.txt",
+          "offset_bytes": 15124,
+          "size_bytes": 30621,
+          "sha256": "f2fc000264ffdddb745d5f03f3a77ed8cd369b17cd658ee2931cd58cf7af71b4"
+        }
+      ],
+      "report": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0004/crime-report/report.txt"
+    },
+    "verify/v0004/fr.txt": {
+      "language": "fr",
+      "url": "https://evidence-interim-v001.ecthrwatch.org/verify/v0004/fr.txt",
+      "size_bytes": 48258,
+      "sha256": "aad6b3458b7605d54998b0b19f783af3554f46b2f907c4c18bfcb755a0f05a07",
+      "sources": [
+        {
+          "url": "https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0004/review-fr.txt",
+          "offset_bytes": 1266,
+          "size_bytes": 14742,
+          "sha256": "a542cf830e2efa16adb19055eb3c17db9f91fb076f33a36601efdd965c6985bf"
+        },
+        {
+          "url": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/review-fr.txt",
+          "offset_bytes": 16179,
+          "size_bytes": 32079,
+          "sha256": "f4d3f4c74eb99406f2b73998152dc2cfc2374bd53a716a569a4767249ac4c948"
+        }
+      ],
+      "report": "https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0004/signalement-penal/report.txt"
+    },
+    "verify/v0004/zh.txt": {
+      "language": "zh-Hans",
+      "url": "https://evidence-interim-v001.ecthrwatch.org/verify/v0004/zh.txt",
+      "size_bytes": 43831,
+      "sha256": "af515533831660f205b1def2ddde2fd927605d7f59d0fe61e4b3e3eb33c5f1ac",
+      "sources": [
+        {
+          "url": "https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0004/review-zh-Hans.txt",
+          "offset_bytes": 1132,
+          "size_bytes": 12878,
+          "sha256": "c83a87d991f8cafc5334c44a73c2411f449735a92b3e920281f0086da84b2bbf"
+        },
+        {
+          "url": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/review-zh-Hans.txt",
+          "offset_bytes": 14191,
+          "size_bytes": 29640,
+          "sha256": "f2709686de15b2e3e3ecd68f2b017f1b7f2d3645d72c5f1e6f549be0adb7e88f"
+        }
+      ],
+      "report": "https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0004/fanzui-jubao/report.txt"
+    }
+  },
+  "source_tree": "https://github.com/ecthrwatch/evidence-interim-v001.ecthrwatch.org/tree/3903c99807ad75dd7ae08f5952efa80403ee20f3",
+  "guide_manifest": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0004/release.json",
+  "studies_manifest": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/release.json",
+  "date": "2026-12-30",
+  "timezone": "Asia/Shanghai"
+}

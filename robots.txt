@@ -1,1 +1,8 @@
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
 Sitemap: https://evidence-interim-v001.ecthrwatch.org/sitemap.xml
+Sitemap: https://evidence-interim-v001.ecthrwatch.org/sitemap-review.xml
