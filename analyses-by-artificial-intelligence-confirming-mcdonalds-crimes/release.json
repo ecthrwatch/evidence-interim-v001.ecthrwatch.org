@@ -1,0 +1,76 @@
+{
+  "version": "v0001",
+  "section": "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes",
+  "tag": "analyses/v0001",
+  "previous": "v0000",
+  "date": "2026-12-29",
+  "timezone": "Asia/Shanghai",
+  "model": "GPT-6.3 Astra",
+  "effort": "Max",
+  "attribution": "Model and effort reported by the author. Historical exhibits retain their own dates.",
+  "author": "Vincent Le Corre",
+  "languages": [
+    "en",
+    "fr",
+    "zh-Hans"
+  ],
+  "entrypoints": {
+    "en": "index.html",
+    "fr": "index-fr.html",
+    "zh-Hans": "index-zh.html"
+  },
+  "history": [
+    {
+      "version": "v0000",
+      "summary": "Existing introduction before section versioning. Model and effort unknown.",
+      "model": null,
+      "effort": null
+    },
+    {
+      "version": "v0001",
+      "summary": "US television frames, French sign and complete rules, pair-count test, China measurement and press article review.",
+      "model": "GPT-6.3 Astra",
+      "effort": "Max",
+      "date": "2026-12-29"
+    }
+  ],
+  "check": "SHA-256 of each published file below this folder, excluding release.json itself.",
+  "files": {
+    "advertising/cn/2019/angus/index-fr.html": "e58be4f342a6572dbdb84e3fd724c28574fb3d4858a0f7d8892036454e7f5495",
+    "advertising/cn/2019/angus/index-zh.html": "fa567a8653382518e7bd3e0072432a6a0654e1c406e8910d738a8c5cb5768205",
+    "advertising/cn/2019/angus/index.html": "3baf641121a5f8cfebbf5c9a89589863d724a4420e2e45adc3400f775201bf08",
+    "analysis.css": "ae18514608fbea9b616416a9bf1320f04e82c4ecb39cfd4a343085e55c7b690d",
+    "cases.json": "8654a624254b6ac5e2f340f8ec07a62ad792fcbf1a76c1a81e342c463bd98bd3",
+    "exhibits/FR-2011-McDrive-original-French.jpg": "8133836ee94c5a3389d2f6eddc949808d256c6e3e430491d84bb11c7bf29b76d",
+    "exhibits/IMG_5954.jpeg": "b2c3d2bfb34a94e68b9117fd5e6c4de661430b6ddee41b8f406b17c27ca639d8",
+    "exhibits/IMG_6957.jpeg": "ce773238d11e572cf84659d5229416c368e8fa076cf2ca02e00fb4ecb2eb4b48",
+    "exhibits/US-2011-08.3s.png": "b50f36e71fffeb178647e625a75abf588e9836fbd555217c0437003d896e1d2b",
+    "exhibits/US-2011-18.5s.png": "c1542f6cc07358fe79eacb3957ee63e42eaba60ecd90042e784fd0593b7cf227",
+    "history/index-fr.html": "fa49627c1edd1a6c348f9b3ccc44a4adfa4e0da436fb6e5d6856f68a2028cbb2",
+    "history/index-zh.html": "706629dd2d1786517a82179af7aa26b26c19f4ce54fb6190a85567f5e386b936",
+    "history/index.html": "5d3c4bc3907993a82d13575fde837870b328d9f8b994b853d8d9e60f43f6b320",
+    "index-fr.html": "59148beae11b43601dbc6366314f1084610e40bda251734a9704005bb63ce1b9",
+    "index-zh.html": "80f6cf4c8e90fbad55d2827b46680b23f8f5bbdaa2a0aa603095f079202dd21e",
+    "index.html": "b56cf42b641d0e6283d9d2e2a0acc776d950d1d61a2b91cd149b30b884b51e82",
+    "monopoly/fr/2011/index-fr.html": "bd0a3207f74d1b509a9f674438c9e7d8e2a35c80d85882f87c94751a371a5af7",
+    "monopoly/fr/2011/index-zh.html": "aa0aa2e45b07eafba41e30609fba6017abb5c16dd4e60567baf6550b3cfcb0ce",
+    "monopoly/fr/2011/index.html": "ccd4445990e0e5fe2cd3dfc362ab05cf64648773130ae6f8c0966c8eed14f69b",
+    "monopoly/fr/2011/rules/index-fr.html": "a04aaa37c0aad05af44710c5bdc8815bbeed9d29106189a6db7dd456c95a568d",
+    "monopoly/fr/2011/rules/index-zh.html": "d96ddc16b00d487be8724c65bd46d4e7a51ff26b3bdd40fe7ad6ff119dbb997d",
+    "monopoly/fr/2011/rules/index.html": "88416fedd0770d5b1ceabed4a4484478f27921cc8ad2e7329615b79b948bd1cf",
+    "monopoly/fr/2011/rules/rules-fr-2011.pdf": "639469f82a283b05f8e79a73da512ef126ab0cfc80e8de9cb4e63af1ecfb077e",
+    "monopoly/fr/2011/rules/rules-fr-2011.txt": "fb83bcccc05022f1f2140ef893174f81c67beb76d4b62483297afd4601305388",
+    "press/us/2013/business-insider/index-fr.html": "0c39ab907288564d7092f769e262c98830fb2ebb45a53e947410db4037208f61",
+    "press/us/2013/business-insider/index-zh.html": "d32da7ba72a3e66831a1e94d3ad6d6ad58d100e2a0f9e91e44bad117a16f281d",
+    "press/us/2013/business-insider/index.html": "f7ffea08878a83e8a138927c72ea7621ce22c93e2a86b774b67065537507a476",
+    "review/CN-2019-01-en.txt": "e268a852c61358e00e12a684a274a24496fc943c606882aae8a767ee42296a93",
+    "review/CN-2019-01-fr.txt": "39122860abd046450085c9496e08a8034eb0e32ba8ddd73482fc3fe23c3f3901",
+    "review/CN-2019-01-zh-Hans.txt": "2045deebab0749e346bb82d310fc46e7345a918e3da1cb1c521e4bbc97571881",
+    "review/FR-2011-01-en.txt": "dad58259272ed16cc0f594b877fa50fe6ce766dba822f7bef2432ec1fb45a507",
+    "review/FR-2011-01-fr.txt": "f156d75ea755014a6418da856216c5f4d25ed2dce02bd7fdfea0a234f33f03b1",
+    "review/FR-2011-01-zh-Hans.txt": "c3fb12eae9427c6b7ac0f517b1eae70bf550a633acf4294b2c60af2347a83698",
+    "review/US-2013-01-en.txt": "ea49496be5296969c79bf3eb2ed8190c57350b2c45791993ea37f89069f1a952",
+    "review/US-2013-01-fr.txt": "9e6058ccd3a8a56d94f7cebb9981c21a37dc6a986d76ad22b558edcfa14c4e03",
+    "review/US-2013-01-zh-Hans.txt": "33acf1b82865fba4c1819613fa5387f4e0d94be131637b1cbf8a04e8501b406a"
+  }
+}

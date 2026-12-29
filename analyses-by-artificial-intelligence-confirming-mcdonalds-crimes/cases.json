@@ -1,0 +1,254 @@
+{
+  "section_version": "v0001",
+  "language_codes": [
+    "en",
+    "fr",
+    "zh-Hans"
+  ],
+  "html_entrypoints": {
+    "en": "index.html",
+    "fr": "index-fr.html",
+    "zh-Hans": "index-zh.html"
+  },
+  "editions": [
+    {
+      "id": "MON-AU-2022",
+      "market": "AU",
+      "year": 2022,
+      "locator": "IV.H",
+      "source": "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/latest-crime-report-criminal-rico-case-targeting-mcdonalds/#mcdonalds-australia-monopoly-1-in-4-fraud-year-2022",
+      "coverage": "report-lead",
+      "analysis": null
+    },
+    {
+      "id": "MON-FR-2011",
+      "market": "FR",
+      "year": 2011,
+      "locator": "IV.E, IV.N",
+      "source": "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/latest-crime-report-criminal-rico-case-targeting-mcdonalds/images/example1-mcdonalds-drive-thru-4-4.jpg",
+      "coverage": "display-analysis",
+      "analysis": "monopoly/fr/2011"
+    },
+    {
+      "id": "MON-FR-2012",
+      "market": "FR",
+      "year": 2012,
+      "locator": "IV.O",
+      "source": "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/latest-crime-report-criminal-rico-case-targeting-mcdonalds/#mcdonalds-france-collect-to-win-fraud-year-2012",
+      "coverage": "report-lead",
+      "analysis": null
+    },
+    {
+      "id": "MON-FR-2015",
+      "market": "FR",
+      "year": 2015,
+      "locator": "IV.P",
+      "source": "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/latest-crime-report-criminal-rico-case-targeting-mcdonalds/#mcdonalds-france-collect-to-win-fraud-year-2015",
+      "coverage": "report-lead",
+      "analysis": null
+    },
+    {
+      "id": "MON-FR-2016",
+      "market": "FR",
+      "year": 2016,
+      "locator": "IV.R",
+      "source": "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/latest-crime-report-criminal-rico-case-targeting-mcdonalds/#mcdonalds-france-monopoly-fraud-2016",
+      "coverage": "report-lead",
+      "analysis": null
+    },
+    {
+      "id": "MON-FR-2017",
+      "market": "FR",
+      "year": 2017,
+      "locator": "IV.U",
+      "source": "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/latest-crime-report-criminal-rico-case-targeting-mcdonalds/#mcdonalds-france-monopoly-fraud-2017",
+      "coverage": "report-lead",
+      "analysis": null
+    },
+    {
+      "id": "MON-US-1987",
+      "market": "US",
+      "year": 1987,
+      "locator": "IV.Y",
+      "source": "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/latest-crime-report-criminal-rico-case-targeting-mcdonalds/#mcdonalds-usa-collect-to-win-fraud-1987",
+      "coverage": "report-lead",
+      "analysis": null
+    },
+    {
+      "id": "MON-US-2010",
+      "market": "US",
+      "year": 2010,
+      "locator": "2010-10-05",
+      "source": "https://www.globenewswire.com/news-release/2010/10/05/991353/0/en/One-in-Four-1-Game-Pieces-Wins-With-2010-MONOPOLY-R-Game-at-McDonald-s-R.html",
+      "coverage": "launch-release",
+      "analysis": null
+    },
+    {
+      "id": "MON-US-2011",
+      "market": "US",
+      "year": 2011,
+      "locator": "IV.F",
+      "source": "https://www.prnewswire.com/news-releases/peeling-lucky-monopoly-returns-to-mcdonalds-with-125-million-winning-game-pieces-130559578.html",
+      "coverage": "launch-release",
+      "analysis": null
+    },
+    {
+      "id": "MON-US-2012",
+      "market": "US",
+      "year": 2012,
+      "locator": "IV.G",
+      "source": "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/latest-crime-report-criminal-rico-case-targeting-mcdonalds/#mcdonalds-usa-monopoly-first-1-in-4-fraud-year-2012",
+      "coverage": "report-lead",
+      "analysis": null
+    },
+    {
+      "id": "MON-US-2013",
+      "market": "US",
+      "year": 2013,
+      "locator": "2013-07",
+      "source": "https://www.ecthrwatch.org/evidence/business-insider-erroneous-article-2013-07-17/evidence-McDonalds-criminal-RICO-case-2013-07-17-business-insider-article.pdf",
+      "coverage": "press-only",
+      "analysis": "press/us/2013/business-insider"
+    }
+  ],
+  "scope": "Partial source index. Entries are not legal findings.",
+  "studies": [
+    {
+      "id": "MON-US-2011-TV-01",
+      "path": "#us-2011",
+      "sources": [
+        "https://archive20210730.francoismolins.fr/content/sections/exemple1-September-24-2011-Lebron-James-McDonalds-Monopoly-Commercial.mp4",
+        "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/latest-crime-report-criminal-rico-case-targeting-mcdonalds/#mcdonalds_monopoly_usa_2011_lebron_james_1_in_4"
+      ],
+      "observation": {
+        "timestamps_seconds": [
+          8.3,
+          18.5
+        ],
+        "game_pieces": 2,
+        "stamps_per_piece": 2,
+        "qualification": "Odds based on 2 Game Pieces (each has 2 Game Stamps)."
+      },
+      "derived": "2 * 2 = 4 stamps in the stated group",
+      "status": "US odds calculation deferred"
+    },
+    {
+      "id": "MON-FR-2011-SIGN-01",
+      "path": "monopoly/fr/2011",
+      "sources": [
+        "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/latest-crime-report-criminal-rico-case-targeting-mcdonalds/images/example1-mcdonalds-drive-thru-4-4.jpg",
+        "https://www.ecthrwatch.org/list-of-evidence/official-rules/mcdonalds-france/monopoly/2011/McDonalds-France-Monopoly-2011-Constat-d-Huissier-in-French.pdf#page=29",
+        "https://www.ecthrwatch.org/list-of-evidence/official-rules/mcdonalds-france/monopoly/2011/McDonalds-France-Monopoly-2011-Constat-d-Huissier-in-French.pdf#page=30",
+        "https://archive20210730.francoismolins.fr/content/sections/chronologie-2012-06-23_reponse_mcdonalds_france_Redacted.pdf#page=2"
+      ],
+      "headline": "1 CHANCE SUR 4 DE GAGNER TOUT DE SUITE*",
+      "offers": [
+        {
+          "name": "Menu Best Of",
+          "unit": "vignette",
+          "count": 2
+        },
+        {
+          "name": "Menu Maxi Best Of",
+          "unit": "vignette",
+          "count": 4
+        },
+        {
+          "name": "McFlurry",
+          "unit": "vignette",
+          "count": 2
+        },
+        {
+          "name": "Café",
+          "unit": "vignette",
+          "count": 2
+        }
+      ],
+      "reading": "The author reads 1/4 per individual stamp. The text of the asterisk is outside the image.",
+      "rule": "Article 3.1. One valid stamp bearing GAIN and the prize symbol suffices.",
+      "rules_path": "monopoly/fr/2011/rules",
+      "law": [
+        "https://www.legifrance.gouv.fr/codes/id/LEGIARTI000006292187/",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31993L0013",
+        "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000019293636/2011-05-19",
+        "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32005L0029"
+      ],
+      "event": "Instant win on one uniformly selected eligible stamp before peeling",
+      "variables": {
+        "N": "eligible stamps in play",
+        "W": "instant-winning stamps",
+        "M": "two-stamp cards",
+        "a": "cards with exactly one instant win",
+        "b": "cards with two instant wins",
+        "q": "fraction of cards with at least one instant win",
+        "p": "fraction of winning stamps"
+      },
+      "assumptions": [
+        "same population of intact two-stamp cards",
+        "the corporate statement q = 1/4 is taken literally only for the conditional test"
+      ],
+      "formulas": [
+        "N = 2*M",
+        "W = a + 2*b",
+        "p = W / N",
+        "q = (a+b)/M",
+        "q - p = a/(2*M)"
+      ],
+      "checks": [
+        "With exact q = 1/4, any verified mixed card from that pool disproves p = 1/4.",
+        "A rounded q requires counts.",
+        "Check print records for the zero, one and two winner counts, including no-purchase entries."
+      ],
+      "verified_population_counts": null,
+      "actual_per_stamp_probability": null
+    },
+    {
+      "id": "ADV-CN-2019-01",
+      "path": "advertising/cn/2019/angus",
+      "sources": [
+        "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/example-of-fraud-committed-by-mcdonalds-in-china-part-1/",
+        "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/example-of-fraud-committed-by-mcdonalds-in-china-part-2/",
+        "https://www.ecthrwatch.org/timeline-of-events-and-open-letters/example-of-fraud-committed-by-mcdonalds-in-china-part-3/",
+        "https://www.sohu.com/a/308327403_473394",
+        "https://www.sohu.com/a/309226844_411869"
+      ],
+      "statement": "Average before cooking in two articles",
+      "measurement": "Single served patty at one point",
+      "advertised_mm": 16,
+      "observed_mm": 10.28,
+      "comparison_only_mm": 4.57,
+      "difference_mm": 5.72,
+      "checks": [
+        "Check what was legible before ordering.",
+        "Measure the same patties before and after cooking with a specified protocol."
+      ]
+    },
+    {
+      "id": "PRESS-US-2013-01",
+      "path": "press/us/2013/business-insider",
+      "sources": [
+        "https://www.ecthrwatch.org/evidence/business-insider-erroneous-article-2013-07-17/evidence-McDonalds-criminal-RICO-case-2013-07-17-business-insider-article.pdf#page=2",
+        "https://evidence-interim-v001.ecthrwatch.org/evidence/2024-11-27-business-insider/#p18",
+        "https://evidence-interim-v001.ecthrwatch.org/evidence/2024-11-27-business-insider/#p9"
+      ],
+      "pieces_approx": 602490060,
+      "food_prizes": 135540995,
+      "instant_prizes": 15838729,
+      "stamps_per_piece": 2,
+      "assumptions": [
+        "No overlap",
+        "One distinct instant-winning stamp per counted prize",
+        "Same pool",
+        "Uniform selection of one stamp before any outcome"
+      ],
+      "calculation": "(135540995+15838729)/(2*602490060)",
+      "conditional_percent_rounded": 12.56284,
+      "check": "Obtain original category definitions and count of pieces with two winning stamps.",
+      "letter_illustration": {
+        "assumptions": "144 independent Bernoulli trials with p = 1/500",
+        "at_least_one": "1-(499/500)^144",
+        "percent_rounded": 25.04546
+      }
+    }
+  ]
+}
