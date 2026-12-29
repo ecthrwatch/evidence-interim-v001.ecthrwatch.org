@@ -1,0 +1,181 @@
+v0004 · fr · 2026-12-30T00:11:24+08:00 · Vincent Le Corre
+
+https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0004/
+
+Git ac9ce055feda6002c634dd58e2916df8e3cdfabb
+
+Signalement pénal visant McDonald’s Corporation
+
+Brouillon nº 27 · Extraits publiés
+
+https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0004/signalement-penal/
+
+Ce guide a été préparé avec l’aide de l’IA. Elle peut se tromper et reproduire les biais de ses sources. Vérifiez les pièces et le droit applicable. Le signalement expose les allégations de son auteur.
+
+Vincent Le Corre dénonce des agissements répétés impliquant McDonald’s qui relèveraient de la loi américaine RICO. Deux enregistrements éclairent son récit. En 2017, il décrit les effets de la procédure sur sa vie. En 2021, une policière française tient des propos qu’il qualifie de menace.
+
+v0004 ¶1A · La Dre Zhang et les effets de la procédure
+
+https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0004/#a1
+
+En octobre 2017, la Dre Zhang a employé les mots « torture psychologique » pour décrire les effets de la procédure sur Vincent. En septembre, il avait évoqué les dépenses et la souffrance liées à ses démarches.
+
+Vincent dit que ses souffrances persistent depuis au moins 2017. Dans la suite de la sixième séance, il parle de l’attente d’une procédure qui n’avait toujours pas commencé. Les premières secondes reprennent la fin du premier enregistrement de cette séance. Il s’agit du même échange.
+
+Cette expression décrit son vécu. La qualification fédérale de torture exige notamment un acte sous couvert de la loi, la garde ou le contrôle physique de la personne et une intention spécifique. Ces enregistrements seuls ne démontrent pas ces éléments.
+
+2017 · Dr. 张怀惠 · https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/index-fr.html
+
+01 · 02:16–02:29 · https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-1/transcript-fr.html#t136
+
+06 · 03:23 · https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6/transcript-fr.html#t203
+
+06 b · 02:15 · https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6-end/transcript-fr.html#t135
+
+06 b · 03:05 · https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6-end/transcript-fr.html#t185
+
+18 U.S.C. §§ 2340, 2340A · https://www.law.cornell.edu/uscode/text/18/2340
+
+§ 2340B · https://www.law.cornell.edu/uscode/text/18/2340B
+
+v0004 ¶1B · Les propos de la policière que Vincent qualifie de menace
+
+https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0004/#police-call
+
+Le 3 septembre 2021, la policière Annie Dénommé a dit à Vincent Le Corre qu’elle déposerait plainte contre lui s’il inondait sa boîte mail au point de la bloquer. Il qualifie cette mise en garde de menace.
+
+Annie Dénommé · 12:18–12:28 · Version originale française
+
+« J’ose espérer que vous n’allez pas faire la même chose avec ma boîte mail, auquel cas, je déposerai plainte également contre vous, M. Le Corre. »
+
+Vincent a répondu « Mais pourquoi ? Sur quelle base ? » Annie Dénommé lui avait imputé un blocage de la messagerie de la commandante Valérie Bussone. Vincent dément en être la cause. À 13:02, la policière a évoqué la possibilité d’un bug. L’appel seul ne permet d’établir ni la réalité du blocage ni sa cause.
+
+Plus tard, à propos des faits dénoncés par Vincent, Annie Dénommé lui a dit « Vos griefs contre McDonald’s ne concernent que vous. » La mise en garde précédente portait sur sa messagerie. Reste à déterminer si la policière cherchait à le dissuader de signaler des faits.
+
+Voir la vidéo · 12:07 · https://evidence-interim-v001.ecthrwatch.org/evidence/20210903_phone_conversation_with_french_police/video.html#t727720
+
+Écouter la mise en garde · 12:18 · https://evidence-interim-v001.ecthrwatch.org/evidence/20210903_phone_conversation_with_french_police/video.html#t738120
+
+Transcription · 12:23 · https://evidence-interim-v001.ecthrwatch.org/evidence/20210903_phone_conversation_with_french_police/transcript.html#t743760
+
+Démenti de Vincent · https://evidence-interim-v001.ecthrwatch.org/evidence/20210903_phone_conversation_with_french_police/index.html#n4
+
+Éventuel bug · 13:02 · https://evidence-interim-v001.ecthrwatch.org/evidence/20210903_phone_conversation_with_french_police/transcript.html#t782080
+
+Éventuel bug · 13:16 · https://evidence-interim-v001.ecthrwatch.org/evidence/20210903_phone_conversation_with_french_police/transcript.html#t796160
+
+Réponse de la policière · 15:05 · https://evidence-interim-v001.ecthrwatch.org/evidence/20210903_phone_conversation_with_french_police/video.html#t905000
+
+Transcription · 15:16 · https://evidence-interim-v001.ecthrwatch.org/evidence/20210903_phone_conversation_with_french_police/transcript.html#t916600
+
+Version originale française · 12:18 · https://evidence-interim-v001.ecthrwatch.org/evidence/20210903_phone_conversation_with_french_police/transcript.html#t738120
+
+v0004 ¶2 · Quels préjudices pourraient être indemnisés ?
+
+https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0004/#a2
+
+L’Illinois est le premier ressort à étudier. New York et d’autres restent envisageables. Au civil, le demandeur invoquant la loi fédérale RICO doit en principe établir chaque élément selon la prépondérance des preuves, donc le rendre plus probable qu’improbable. Il faut une violation du § 1962 ayant directement lésé une activité professionnelle ou un bien aux États-Unis. La souffrance seule ne suffit pas. Un préjudice économique distinct qui en découle peut être recevable selon l’arrêt Horn.
+
+En Illinois, examiner le caractère extrême et intolérable des actes, l’intention de provoquer une détresse grave ou la conscience du risque élevé de la provoquer, et la détresse grave effectivement causée. New York examine aussi le lien causal, la gravité et l’intention ou la méconnaissance délibérée d’une probabilité importante. Vérifier la compétence, la loi applicable et la prescription. Au civil, le délai RICO est en principe de quatre ans. La seule persistance des effets ne le fait pas repartir.
+
+18 U.S.C. § 1964(c) · https://www.law.cornell.edu/uscode/text/18/1964
+
+Jennings · 7th Cir. 2007, p. 8 · https://media.ca7.uscourts.gov/cgi-bin/rssExec.pl?Path=Y2007%2FD07-25%2FC%3A06-2466%3AJ%3A_%3Aaut%3AT%3Aop%3AN%3A0%3AS%3A0&Submit=Display#page=8
+
+Smagin · 2023 · https://www.law.cornell.edu/supremecourt/text/22-381
+
+Horn · 2025 · https://www.law.cornell.edu/supremecourt/text/23-365
+
+Holmes · 1992 · https://www.law.cornell.edu/supremecourt/text/503/258
+
+Rotella · 2000 · https://www.law.cornell.edu/supremecourt/text/528/549
+
+Feltmeier · Illinois · https://law.justia.com/cases/illinois/supreme-court/2003/95019.html
+
+Howell · New York · https://www.law.cornell.edu/nyctap/081_0115.htm
+
+v0004 ¶3 · A-t-on tenté de faire taire quelqu’un ?
+
+https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0004/#a3
+
+Distinguer l’entrave à un signalement des représailles ultérieures. Pour le § 1512(b)(3), rechercher intimidation, menace, tentative, persuasion malhonnête ou tromperie visant à empêcher ou retarder la communication à un agent ou juge fédéral d’informations sur une éventuelle infraction fédérale. Le § 1513(e) vise les actes préjudiciables accomplis sciemment pour punir la transmission d’informations véridiques à la police sur une éventuelle infraction fédérale.
+
+Identifier pour chaque épisode l’auteur, les termes exacts, le destinataire, la date, le lien fédéral et le préjudice. Comparer le message, la réponse et les actes ultérieurs. La durée ou la souffrance ne suffit pas à établir l’intention. Une procédure française ne caractérise pas à elle seule une entrave pénale fédérale.
+
+L’appel avec la police française · https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0004/#police-call
+
+18 U.S.C. § 1512(b)(3) · https://www.law.cornell.edu/uscode/text/18/1512
+
+18 U.S.C. § 1513(e) · https://www.law.cornell.edu/uscode/text/18/1513
+
+18 U.S.C. § 1961(1) · https://www.law.cornell.edu/uscode/text/18/1961
+
+v0004 ¶4 · Quelles suites ont été données ?
+
+https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0004/#a4
+
+Le 21 octobre 2015, Gloria Santona écrit avoir demandé un examen à l’équipe française. Le 23 octobre, Malcolm Hicks annonce son intention de saisir un avocat français extérieur. Les deux réponses attestent la réception d’une plainte. Aucune ne rend compte du résultat de cet examen.
+
+Reconstituer ce que chacun a appris et fait. L’aveuglement volontaire peut établir la connaissance d’un fait si la personne le croyait hautement probable et a délibérément évité de le vérifier. Une alerte seule ne suffit pas. Rechercher les instructions, le périmètre, les conclusions, les éléments contraires et les décisions prises.
+
+¶¶127–132 · https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0004/signalement-penal/#p127
+
+¶¶441–448 · https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0004/signalement-penal/#p441
+
+G. Santona · 2015-10-21 · https://www.ecthrwatch.org/timeline-of-events-and-open-letters/mcdonalds-general-counsel-confirms-taking-inquiry-seriously-2015-10-21/MCD--2-2015-10-21-23h47CN_Redacted.pdf
+
+M. Hicks · 2015-10-23 · https://www.ecthrwatch.org/timeline-of-events-and-open-letters/2015-10-23_email_received_from_malcolm_hicks_mcdonalds_corporate_vice_president/MCD-2--2015-10-23-05h34CN_Redacted.pdf
+
+Global-Tech · 2011 · https://www.law.cornell.edu/supct/html/10-6.ZO.html
+
+9th Cir. · 4.9 · https://cdn.ca9.uscourts.gov/datastore/jury-instructions/Criminal_Instructions_3_2026.pdf#page=112
+
+v0004 ¶5 · Une chance sur quatre de quel événement ?
+
+https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0004/#a5
+
+En France en 2011, le panneau indiquait deux vignettes pour le Best Of et quatre pour le Maxi Best Of. Vincent comprend la promesse comme portant sur le décollage d’une seule vignette. Comparer l’affiche au règlement puis à la réponse sur les supports de deux vignettes. L’étude v0002 distingue une vignette gagnante d’un support comportant au moins une gagnante.
+
+Pour une fraude postale ou par télécommunications, établir la tromperie déterminante, le projet d’obtenir de l’argent ou un bien, l’intention frauduleuse et l’usage pertinent de la poste ou de communications interétatiques ou internationales pour exécuter le projet. Un écart numérique seul ne prouve pas l’intention. Étudier chaque édition et intervenant.
+
+¶¶281–283 · https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0004/signalement-penal/#p281
+
+McDrive · 2011 · https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/exhibits/FR-2011-McDrive-original-French.jpg
+
+Règlement · Art. 3.1 · https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index-fr.html
+
+v0002 · ¶¶14–16 · https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/index-fr.html#p14
+
+v0002 · ¶21 · https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/index-fr.html#p21
+
+18 U.S.C. § 1341 · https://www.law.cornell.edu/uscode/text/18/1341
+
+18 U.S.C. § 1343 · https://www.law.cornell.edu/uscode/text/18/1343
+
+v0004 ¶6 · Quels actes attribuer à chacun ?
+
+https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0004/#a6
+
+Une condamnation pénale requiert une preuve au-delà de tout doute raisonnable. Pour le § 1962(c), distinguer le défendeur de l’entreprise, vérifier les effets sur le commerce interétatique ou extérieur, le rôle dans la direction ou le fonctionnement et les infractions admissibles liées entre elles qui s’inscrivent ou menacent de s’inscrire dans la durée. Étudier séparément un éventuel accord au sens du § 1962(d) et la portée territoriale des textes.
+
+Distinguer l’aide intentionnelle à la commission des faits (§ 2) de l’aide apportée sciemment après une infraction fédérale précise pour empêcher l’arrestation, le procès ou la sanction de son auteur (§ 3). Appliquer cette distinction à la promotion, à l’entrave et aux mauvais traitements allégués. Individualiser les faits pour chaque société, franchisé et personne physique. Le nombre de restaurants ne donne pas celui des défendeurs.
+
+18 U.S.C. § 1962(c), (d) · https://www.law.cornell.edu/uscode/text/18/1962
+
+18 U.S.C. § 2 · https://www.law.cornell.edu/uscode/text/18/2
+
+18 U.S.C. § 3 · https://www.law.cornell.edu/uscode/text/18/3
+
+Rosemond · 2014 · https://www.law.cornell.edu/supremecourt/text/12-895
+
+H.J. Inc. · 1989 · https://www.law.cornell.edu/supremecourt/text/492/229
+
+RJR Nabisco · 2016 · https://www.law.cornell.edu/supremecourt/text/15-138
+
+Cedric Kushner · 2001 · https://supreme.justia.com/cases/federal/us/533/158/
+
+Reves · 1993 · https://supreme.justia.com/cases/federal/us/507/170/
+
+Examinez les pièces datées séparément. Que démontre chacune ? Quelle autre lecture est la mieux étayée ? Quelles preuves manquent ? Citez les passages et signalez toute source inaccessible. Distinguez preuve pénale, responsabilité civile et souffrance attestée.
+
+https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0004/sources.json
