@@ -1,0 +1,58 @@
+# Do the rules give the chance of an instant win on one stamp?
+
+**McDonald’s Monopoly Original · France 2011 · Mathematics**
+
+30 December 2026 · AI-assisted summary of the [shared questions and answers](https://chatgpt.com/share/6b34e441-3b2c-83ea-8af2-096eb2b18300)
+
+**No.** The original rules identify instant winners and list the prizes. They leave the total number of eligible stamps undetermined. Even if the number of winning stamps is fixed, the same rules allow two different probabilities.
+
+## One stamp, one attempt
+
+Before any result is known, select one individual game stamp uniformly at random from all eligible stamps actually put into play in metropolitan France and Monaco. Each game piece contains two stamps. One peel settles one attempt. Under Article 3.1 a valid stamp bearing the word GAIN and the corresponding instant-prize symbol wins.
+
+Let $K$ count those winning stamps, and let $N$ count every eligible stamp in the same population exactly once. With all stamps equally likely,
+
+$$
+p = \frac{K}{N}.
+$$
+
+Articles 4.1 and 4.3 offer $2{,}416 + 17{,}752{,}588 = 17{,}755{,}004$ instant prizes. For this comparison, **assume** exactly one qualifying winning stamp entered play per offered instant prize. This fixes $K$ in both examples. The list of prizes alone does not establish the historical value of $K$.
+
+## Two possible inventories under the same rules
+
+In both examples all stamps are valid. Every planned piece is printed, put into play and received. The three categories in the table are disjoint by construction.
+
+| Individual game stamps | A | B |
+|---|---:|---:|
+| Instant winners $K$ | 17,755,004 | 17,755,004 |
+| Collection stamps | 6,647 | 6,649 |
+| Chance stamps | 17,761,651 | 17,761,651 |
+| **Total $N$** | **35,523,302** | **35,523,304** |
+
+**A.** Supply one complete set for each of the 2,416 collection prizes. Grouping the sets by the number of stamps required gives
+
+$$
+2(1+1{,}000)+3(5+10+50+200+250+500)+4(400)=6{,}647.
+$$
+
+Pair each instant winner and each collection stamp with a separate Chance stamp carrying a unique, single-use code. That makes $17{,}761{,}651$ complete game pieces.
+
+**B.** Keep those pairs and plan one additional game piece for one additional qualifying 40 cl fountain drink. Its two collection stamps, 201M and 203M, do not win instantly. Completing a brown set still requires 202M. Completing a light-blue set still requires 204M and 205M. The maximum numbers of disjoint complete sets consequently stay at $\min(1{,}001,1{,}000)=1{,}000$ and $\min(501,500,500)=500$. All other sets, prize quantities, Chance codes and draws are unchanged.
+
+## Exact comparison
+
+$$
+p_A = \frac{17{,}755{,}004}{35{,}523{,}302}
+>
+\frac{17{,}755{,}004}{35{,}523{,}304} = p_B.
+$$
+
+The same positive number of winners among two more stamps gives a smaller probability. If the rules determined one exact value, both examples would give the same fraction. They do not.
+
+Neither example estimates the historical rate. Establishing the actual rate and assessing what the “1 in 4” advertisement promised are separate questions.
+
+## Check the evidence
+
+- [French rules of 14 September 2011, printed pp. 29–46 of the judicial officer’s report](https://www.ecthrwatch.org/list-of-evidence/official-rules/mcdonalds-france/monopoly/2011/McDonalds-France-Monopoly-2011-Constat-d-Huissier-in-French.pdf#page=29). See Articles 1–3 for pieces and eligibility, Article 4 for the prize lists, and Articles 5 and 7 for award limits and contingencies.
+- [Original question-and-answer sequence, including Questions 6A, 6B and 7](https://chatgpt.com/share/6b34e441-3b2c-83ea-8af2-096eb2b18300).
+- [ECTHRwatch reading page](https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/monopoly/fr/2011/instant-win-probability/).
