@@ -1,0 +1,453 @@
+{
+  "source_page": "https://www.ecthrwatch.org/list-of-evidence/official-rules/mcdonalds-france/monopoly/2011/",
+  "artifacts": {
+    "McDonalds-France-Monopoly-2011-Constat-d-Huissier-in-French.pdf": {
+      "url": "https://www.ecthrwatch.org/list-of-evidence/official-rules/mcdonalds-france/monopoly/2011/McDonalds-France-Monopoly-2011-Constat-d-Huissier-in-French.pdf",
+      "bytes": 8566172,
+      "sha256": "db7588d713be00376f6d5a6d82e4cd934b67baf0f8e3c2d0e062358ba2b9c608",
+      "checked": "2026-12-30T13:25:41+08:00"
+    },
+    "McDonalds-France-Monopoly-2011-Official-Rules-in-French.txt": {
+      "url": "https://www.ecthrwatch.org/list-of-evidence/official-rules/mcdonalds-france/monopoly/2011/McDonalds-France-Monopoly-2011-Official-Rules-in-French.txt",
+      "bytes": 58024,
+      "sha256": "fb83bcccc05022f1f2140ef893174f81c67beb76d4b62483297afd4601305388",
+      "checked": "2026-12-30T13:25:39+08:00"
+    }
+  },
+  "pages": 59,
+  "rules_pages": [
+    29,
+    46
+  ],
+  "articles": 12,
+  "scope": "The rules alone. The rest of the judicial officer’s record is outside the TXT.",
+  "match": true,
+  "normalization": [
+    "Decode the TXT as UTF-8 with BOM. Extract the PDF with pdftotext -enc UTF-8 -layout.",
+    "Keep pages 29 to 46, strip the repeated first and last lines including the page number on each page.",
+    "In this PDF, 48 extracted ! characters correspond to U+2028 in the TXT. Verify all 48 positions before treating them as spaces.",
+    "Rejoin lui-même on page 33 and ci-dessus on page 37 at the hyphenated line breaks. Keep both hyphens.",
+    "Collapse whitespace runs to single spaces and trim. Keep case, accents, numbers, symbols and punctuation.",
+    "Compare the full strings and each page span directly. Positions are zero-based Unicode code points in the normalized text."
+  ],
+  "normalized_length": 54991,
+  "normalized_sha256_utf8": "d987e0e93435077fd89ce87f43cac5e6351695c539c026117d0253f9019a4388",
+  "sections": {
+    "cover": [
+      29
+    ],
+    "1": [
+      29
+    ],
+    "2": [
+      29,
+      30
+    ],
+    "3": [
+      30
+    ],
+    "3.1": [
+      30
+    ],
+    "3.2": [
+      30,
+      31
+    ],
+    "3.3": [
+      31,
+      32,
+      33
+    ],
+    "4": [
+      33
+    ],
+    "4.1": [
+      33,
+      34,
+      35
+    ],
+    "4.2": [
+      35
+    ],
+    "4.3": [
+      35,
+      36,
+      37
+    ],
+    "5": [
+      37,
+      38
+    ],
+    "5.1": [
+      38
+    ],
+    "5.1.1": [
+      38,
+      39
+    ],
+    "5.2": [
+      39,
+      40
+    ],
+    "5.3": [
+      40
+    ],
+    "5.4": [
+      40,
+      41
+    ],
+    "6": [
+      41
+    ],
+    "7": [
+      41,
+      42
+    ],
+    "8": [
+      42
+    ],
+    "9": [
+      42
+    ],
+    "10": [
+      42
+    ],
+    "10.1": [
+      42
+    ],
+    "10.2": [
+      42,
+      43
+    ],
+    "10.3": [
+      43,
+      44
+    ],
+    "11": [
+      44,
+      45
+    ],
+    "12": [
+      45,
+      46
+    ]
+  },
+  "page_comparison": [
+    {
+      "pdf_page": 29,
+      "start": 0,
+      "end_exclusive": 2687,
+      "characters": 2687,
+      "sha256_utf8": "446a4f22181b31fbb03d7d880de82bdcef6b4f5472d5afa5c64401ab196dd41c",
+      "separator_marks": 1,
+      "rejoined_words": [],
+      "sections": [
+        "cover",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "pdf_page": 30,
+      "start": 2688,
+      "end_exclusive": 5584,
+      "characters": 2896,
+      "sha256_utf8": "3dcb3d716e98b982e8294f2a3d89ca44dd4d75b65a9517a332fe501923c1cf37",
+      "separator_marks": 1,
+      "rejoined_words": [],
+      "sections": [
+        "2",
+        "3",
+        "3.1",
+        "3.2"
+      ]
+    },
+    {
+      "pdf_page": 31,
+      "start": 5585,
+      "end_exclusive": 8843,
+      "characters": 3258,
+      "sha256_utf8": "b03ad8fee0ca606b4b545c4c80a84e79e011064b3cf02f27aa044c13585dfae7",
+      "separator_marks": 1,
+      "rejoined_words": [],
+      "sections": [
+        "3.2",
+        "3.3"
+      ]
+    },
+    {
+      "pdf_page": 32,
+      "start": 8844,
+      "end_exclusive": 12424,
+      "characters": 3580,
+      "sha256_utf8": "85cfe584b8fdf04d10494a6fbab39f2b793ca7b4477722e79df1f74573feb801",
+      "separator_marks": 1,
+      "rejoined_words": [],
+      "sections": [
+        "3.3"
+      ]
+    },
+    {
+      "pdf_page": 33,
+      "start": 12425,
+      "end_exclusive": 15782,
+      "characters": 3357,
+      "sha256_utf8": "90d4ccc58c54638fbbd57e33a4de283d1da9e267b8f11ff0da786e5e1650e9b1",
+      "separator_marks": 5,
+      "rejoined_words": [
+        "lui-même"
+      ],
+      "sections": [
+        "3.3",
+        "4",
+        "4.1"
+      ]
+    },
+    {
+      "pdf_page": 34,
+      "start": 15783,
+      "end_exclusive": 18930,
+      "characters": 3147,
+      "sha256_utf8": "e1bf0038975acc195c2b4640a09ab31ffce2fd5b0cc3d962eff46efef1226ab5",
+      "separator_marks": 5,
+      "rejoined_words": [],
+      "sections": [
+        "4.1"
+      ]
+    },
+    {
+      "pdf_page": 35,
+      "start": 18931,
+      "end_exclusive": 21972,
+      "characters": 3041,
+      "sha256_utf8": "99ca974cf36bce606ae8b4dc0ffc3ad7fd8d252ac319835008d865491691261b",
+      "separator_marks": 6,
+      "rejoined_words": [],
+      "sections": [
+        "4.1",
+        "4.2",
+        "4.3"
+      ]
+    },
+    {
+      "pdf_page": 36,
+      "start": 21973,
+      "end_exclusive": 24962,
+      "characters": 2989,
+      "sha256_utf8": "d4f86623180c1e45be46bdf5bab2a6d6af223f5f5a639d8ba7af7d42c47a5e51",
+      "separator_marks": 7,
+      "rejoined_words": [],
+      "sections": [
+        "4.3"
+      ]
+    },
+    {
+      "pdf_page": 37,
+      "start": 24963,
+      "end_exclusive": 28039,
+      "characters": 3076,
+      "sha256_utf8": "97a4e5b10cd985287d417668eb26fa5f8252845e94b885f64b81d2702cb2a616",
+      "separator_marks": 2,
+      "rejoined_words": [
+        "ci-dessus"
+      ],
+      "sections": [
+        "4.3",
+        "5"
+      ]
+    },
+    {
+      "pdf_page": 38,
+      "start": 28040,
+      "end_exclusive": 31168,
+      "characters": 3128,
+      "sha256_utf8": "27b18bb6cd160ad88e429801bb80915ef5d01f906682b2dadc8144f1537c94df",
+      "separator_marks": 1,
+      "rejoined_words": [],
+      "sections": [
+        "5",
+        "5.1",
+        "5.1.1"
+      ]
+    },
+    {
+      "pdf_page": 39,
+      "start": 31169,
+      "end_exclusive": 34645,
+      "characters": 3476,
+      "sha256_utf8": "273eb4d1e73955d3faa3258b0126dcb28fb19b396e281701f9762d59e9af04c0",
+      "separator_marks": 2,
+      "rejoined_words": [],
+      "sections": [
+        "5.1.1",
+        "5.2"
+      ]
+    },
+    {
+      "pdf_page": 40,
+      "start": 34646,
+      "end_exclusive": 37900,
+      "characters": 3254,
+      "sha256_utf8": "f82a3f9095a6a374567e5be1aba51e41501f691161aca523cabb62d7ea58f65c",
+      "separator_marks": 4,
+      "rejoined_words": [],
+      "sections": [
+        "5.2",
+        "5.3",
+        "5.4"
+      ]
+    },
+    {
+      "pdf_page": 41,
+      "start": 37901,
+      "end_exclusive": 41027,
+      "characters": 3126,
+      "sha256_utf8": "6dd37023814f48efb570a16a1520045339bc92c8fc611acf1d4b4da9c6688ad4",
+      "separator_marks": 4,
+      "rejoined_words": [],
+      "sections": [
+        "5.4",
+        "6",
+        "7"
+      ]
+    },
+    {
+      "pdf_page": 42,
+      "start": 41028,
+      "end_exclusive": 43620,
+      "characters": 2592,
+      "sha256_utf8": "98a3b04f790641a3483b9ed7304d1eb46c7ab2950884778fa5314d3f49e03e26",
+      "separator_marks": 4,
+      "rejoined_words": [],
+      "sections": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "10.1",
+        "10.2"
+      ]
+    },
+    {
+      "pdf_page": 43,
+      "start": 43621,
+      "end_exclusive": 46507,
+      "characters": 2886,
+      "sha256_utf8": "65f784f5a4aa1cebc48bd05d55a8493317f9fcd559077e200a5d8aa429be10d0",
+      "separator_marks": 1,
+      "rejoined_words": [],
+      "sections": [
+        "10.2",
+        "10.3"
+      ]
+    },
+    {
+      "pdf_page": 44,
+      "start": 46508,
+      "end_exclusive": 49656,
+      "characters": 3148,
+      "sha256_utf8": "7cbbe99662b7bed3b7c3a76623f796f739ab7ff76ea3bd11fe3f0c65dfeb76d5",
+      "separator_marks": 0,
+      "rejoined_words": [],
+      "sections": [
+        "10.3",
+        "11"
+      ]
+    },
+    {
+      "pdf_page": 45,
+      "start": 49657,
+      "end_exclusive": 52942,
+      "characters": 3285,
+      "sha256_utf8": "c8a3370310acb23e482557f914f91b4ec8245be0b8db479ec50f69258c451d7c",
+      "separator_marks": 1,
+      "rejoined_words": [],
+      "sections": [
+        "11",
+        "12"
+      ]
+    },
+    {
+      "pdf_page": 46,
+      "start": 52943,
+      "end_exclusive": 54991,
+      "characters": 2048,
+      "sha256_utf8": "8b772678fcfcd6f1fc454a63ea04539fe333a538eb07cb2d1f4808688448cb9b",
+      "separator_marks": 2,
+      "rejoined_words": [],
+      "sections": [
+        "12"
+      ]
+    }
+  ],
+  "revision": "FR-2011-R01",
+  "git_release": "https://github.com/ecthrwatch/evidence-interim-v001.ecthrwatch.org/tree/evidence-fr-2011-r01",
+  "readers": {
+    "en": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/list-of-evidence/official-rules/mcdonalds-france/monopoly/2011/",
+    "fr": "https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/liste-des-preuves/reglements-officiels/mcdonalds-france/monopoly/2011/",
+    "zh-Hans": "https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/zhengju-liebiao/guanfang-guize/faguo-maidanglao/monopoly/2011/",
+    "de": "https://evidence-interim-v001.ecthrwatch.org/de/analysen-durch-ki-bestaetigen-mcdonalds-verbrechen/liste-der-beweise/offizielle-teilnahmebedingungen/mcdonalds-frankreich/monopoly/2011/",
+    "es": "https://evidence-interim-v001.ecthrwatch.org/es/analisis-de-ia-que-confirman-los-delitos-de-mcdonalds/lista-de-pruebas/bases-oficiales/mcdonalds-francia/monopoly/2011/",
+    "it": "https://evidence-interim-v001.ecthrwatch.org/analisi-di-intelligenza-artificiale-che-confermano-i-crimini-di-mcdonalds/elenco-delle-prove/regolamenti-ufficiali/mcdonalds-francia/monopoly/2011/"
+  },
+  "archived_rules_pdf": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/rules-fr-2011.pdf",
+  "translation_review": {
+    "model": "ChatGPT 6.3 Astra",
+    "effort": "Max",
+    "setting_source": "Reported by the author for this session",
+    "date": "2026-12-30",
+    "timezone": "Asia/Shanghai",
+    "scope": "Review of existing English text, selected cross-checks on previous translations, and a Chinese supplement. The earlier translations are credited to Claude. The setting above applies to the current review only.",
+    "translations": {
+      "en": {
+        "source_url": "https://www.ecthrwatch.org/list-of-evidence/official-rules/mcdonalds-france/monopoly/2011/",
+        "original_section_sha256": "5aea8e47ea4685045905b67de26095485008829d38e28cd2ff3dd42d995aef1b",
+        "property_codes_in_order": 26,
+        "unmatched_numeric_values_by_section": {},
+        "numeric_runs_in_french_order_after_removing_explanatory_glosses": 589,
+        "revision": "No substantive error identified. Translation retained.",
+        "translator": "Claude",
+        "translation_date": null
+      },
+      "zh": {
+        "source_url": "https://zh.ecthrwatch.org/zhengju-liebiao/guanfang-guize/mcdonalds-france/monopoly/2011/",
+        "original_section_sha256": "75796ce21ca04b06461297e239a67a12dd807869fda7a0403fde26753c53fa04",
+        "property_codes_in_order": 26,
+        "unmatched_numeric_values_by_section": {
+          "2": {
+            "11": 2
+          },
+          "4.1": {
+            "11": 4
+          },
+          "4.3": {
+            "11": 1
+          }
+        },
+        "addition": {
+          "date": "2026-12-30T13:33:09+08:00",
+          "timezone": "Asia/Shanghai",
+          "model": "ChatGPT 6.3 Astra",
+          "effort": "Max",
+          "setting_source": "Reported by the author for this session",
+          "section": "Article 12, last paragraph",
+          "page": 46,
+          "lang": "zh-Hans",
+          "source": "Toute contestation ou réclamation relative à ce jeu devra être formulée par écrit et adressée à JEU McDONALD’S MONOPOLY ORIGINAL - CEDEX 3079 - 99307 PARIS CONCOURS et ne pourra être prise en considération au-delà d’un délai d’un mois à partir de la clôture du jeu, soit au-delà du 15 décembre 2011.",
+          "text": "凡与本游戏有关的异议或申诉，均须以书面形式寄至 JEU McDONALD’S MONOPOLY ORIGINAL - CEDEX 3079 - 99307 PARIS CONCOURS。自游戏结束之日起超过一个月，即 2011 年 12 月 15 日之后，任何此类异议或申诉均不予受理。"
+        },
+        "date_format": "Seven occurrences of the two-digit year 11 in French dates are written as 2011 in Chinese.",
+        "translator": "Claude",
+        "translation_date": null
+      },
+      "it": {
+        "source_url": "https://it.ecthrwatch.org/elenco-delle-prove/regolamenti-ufficiali/mcdonalds-france/monopoly/2011/",
+        "original_section_sha256": "513d04aac30533f4746d8feb1434331cacb85ccc59fef3afc289c4d86e6b7fcb",
+        "property_codes_in_order": 26,
+        "unmatched_numeric_values_by_section": {},
+        "translator": "Claude",
+        "translation_date": null
+      }
+    }
+  }
+}
