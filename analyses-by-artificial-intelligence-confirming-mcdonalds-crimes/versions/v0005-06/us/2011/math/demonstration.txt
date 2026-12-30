@@ -1,0 +1,39 @@
+# US-2011-MATH-001 · v001 · What does the number four count?
+
+30 December 2026 · Beijing UTC+08:00 · Exact message time unavailable.
+
+GPT-6.3 Astra · Extra High. Last setting reported by Vincent Le Corre for the presentation work. Runtime settings have not been independently verified.
+
+Two pieces contain four stamps. That count alone cannot establish the chance of winning on one peel.
+
+## 1. Count the stamps in the qualification
+
+The qualification transcribed in ¶315 specifies two game pieces. Each piece contains two distinct game stamps. Multiplication gives the size of the group.
+
+2 game pieces × 2 stamps per piece = 4 stamps
+
+This establishes how many stamps the line describes. It leaves the number of winning stamps in that group unspecified.
+
+## 2. Define a single attempt
+
+For the instant-win calculation, one attempt means peeling one game stamp. The event is that this stamp reveals an instant win. Before any outcome is known, let N be the total number of eligible stamps in the relevant pool and W the number of those stamps that win instantly.
+
+P(instant win on one uniformly selected stamp) = W / N
+
+This is exact when each of the N stamps has the same chance of being selected. The commercial does not supply W and N, or establish uniform selection. A claim about winning a prize also needs to be checked against the prize categories it covers.
+
+## 3. Check the inference in ¶¶321–325
+
+The report puts four in the denominator and solves for the number of winners, x.
+
+x / 4 = 1 / 4  ⇒  x = 1
+
+The algebra is correct. To interpret x as the number of winning stamps in a particular group of four, the four stamps must be the equally likely alternatives for the single draw whose probability is stated. The qualification supplies the group size. It does not establish that premise.
+
+Even a verified one-in-four rate across a whole production run would give the share of winning stamps in that run. A guarantee of one winner in every group of four would require separate evidence about how the stamps were arranged and distributed.
+
+## 4. What a reviewer can reproduce
+
+Read the qualification, multiply the two counts, then identify the source for each number used in the probability calculation. The first step is reproducible from this exhibit. The single-stamp rate remains undetermined until the applicable event, population and winning-stamp count are established.
+
+[Commercial](https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/assets/05/US-2011.mp4) · [Frame](https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/assets/05/US-2011-08.3s.png) · [Report ¶321](https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p321) · [Prior study](https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/index.html#p4) · [Analysis](https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/math/)

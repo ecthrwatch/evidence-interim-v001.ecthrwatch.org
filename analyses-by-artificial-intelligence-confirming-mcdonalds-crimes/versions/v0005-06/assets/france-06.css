@@ -1,0 +1,20 @@
+.v05 .france06 {margin-top:2rem;border-top:1px solid var(--rule)}
+.france06 .kicker05 {padding-top:.22rem}
+.v05 .pending06 {margin:0;padding:1.15rem 0 .05rem;break-inside:avoid}
+.v05 .pending06 + .pending06 {border-top:1px solid var(--rule);margin-top:1.4rem;padding-top:1.4rem}
+.v05 .pending06 h3 {font:normal 1.5rem/1.23 var(--display);letter-spacing:-.01em;margin:0;text-wrap:balance}
+.pending06 .status {white-space:nowrap}
+.pending06 .finding {font-size:1.125rem;margin:.48rem 0 .7rem;line-height:1.52}
+.pending06:target {box-shadow:inset 2px 0 var(--metal);padding-left:1.1rem}
+@media screen and (max-width:40rem) {
+  .v05 .france06 {margin-top:1.5rem}
+  .france06 .kicker05 {padding-top:0}
+  .pending06 .review-head {display:flex;flex-direction:column;gap:.37rem}
+  .pending06 .finding {font-size:1.09rem}
+  .v05 .pending06 h3 {font-size:1.39rem}
+}
+@media print {
+  .v05 .france06 {break-before:page}
+  .v05 .more05 {break-before:auto}
+  .pending06 .finding {font-size:11pt}
+}

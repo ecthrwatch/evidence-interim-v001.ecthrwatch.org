@@ -1,0 +1,33 @@
+{
+  "archive": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/release.json",
+  "attribution": "Last author-reported presentation setting. Runtime model and effort unverified.",
+  "author": "Vincent Le Corre",
+  "built": "2026-12-30T09:52:53+08:00",
+  "effort": "Extra High",
+  "files": {
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/assets/05/US-2011-05.0s.png": "9f80c52e058010ec5f1a986069c22c196cab42d725f667a9b021f6941dc6e9d0",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/assets/05/US-2011-08.3s.png": "b50f36e71fffeb178647e625a75abf588e9836fbd555217c0437003d896e1d2b",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/assets/05/US-2011-18.5s.png": "c1542f6cc07358fe79eacb3957ee63e42eaba60ecd90042e784fd0593b7cf227",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/assets/05/US-2011.mp4": "2dfe83ddfb8045547d76b5b297c0deb1fbc6dae07cd47c7b85ecc2ff46f0f7d4",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/assets/05/question.txt": "bb123c0dee19b6b1e00ce32ddcefbf77608df59a75d554bf3987064ba5f5abcc",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/assets/05/review-template.json": "d7dc00fb2403d3e75beefa809d4a178a678c9e7f9ccfcffea5e2cc600ec3e44e",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/assets/brief-02.css": "776b1edbf3add199d597d030305ba302d8ced5e83fc65396e0907a77f8aa5046",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/assets/brief-02.js": "a67f1d7b3db5d938686481fef4c8b42c2b9334f49e7ce5eebc0e8e602c2c3696",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/assets/desk-05.css": "e2b7eef32df628023a384924953e4dd69f231af50693ce657b642ad6871caee2",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/assets/desk-05.js": "9af9f677804aff7c60b99924283966f039731e70d7522096af0123d33f86fe0a",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/assets/france-06.css": "f9b58118c2a9aba8de7caebbff1a1487bda09ed97c4146ab6e7fb5d5f96446e9",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/assets/index-03.css": "2fda8ebb4c0f4f6a7347843140599feb61a8d95f47c6a1e4f8aa01f92df8a159",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/assets/index-04.css": "b3675602d8b74cadbcc1227361c0859b5fdde9b2a95d1c8a7edad13cd18c7844",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/assets/packet.js": "cdfeab6bf1c79661816f04b96294fa433cd119b34c0c64fae9b6d9edac43d35a",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/assets/reading.css": "2e636d20690444566b331f33277f40d017be9a7e9b04ea13699e1595f109d945",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/assets/reading.js": "87d674aef43c076ca990a694b9f95ea5a093b77a2c9b8e9916ba1e6374a5cd57",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/reviews.json": "a3252eb3c4a4ea6d023f948b81f62c28469d0ba611d75c43a76a7f3e68cc0206",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/math/demonstration.txt": "4f95d5ff0e6e7200f26c15a4a7b570fe1502a020dee96fe34e995a9a96c230e9"
+  },
+  "model": "GPT-6.3 Astra",
+  "packet_sha256": "3c138b678de8c30b70d48cad339e65bb003179586300bf2ab1c8f2b0af6f52cc",
+  "previous": "v0004",
+  "previous_site_commit": "ba584eff2be04068d3c76ce9d51b262589a47123",
+  "prior_report": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0004/release.json",
+  "version": "v0005-06"
+}

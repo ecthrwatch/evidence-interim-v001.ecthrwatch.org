@@ -1,0 +1,103 @@
+/* Step 04 keeps the single primary report separate from individual findings. */
+.revision04 .controls {gap:1.3rem}
+.revision04 #theme {padding-left:1.35rem;gap:1.15rem;font-size:.845rem}
+.revision04 #theme::before {display:block;left:0}
+.revision04 .languages {color:var(--navy);font-size:.9rem}
+.revision04 .languages summary {padding-inline:.25rem}
+.revision04 .languages div {min-width:9rem;padding:.6rem 1.1rem;box-shadow:0 8px 17px #152c4212}
+.revision04 .languages a {padding:.5em .1em}
+.revision04 .languages a[aria-current] {font-weight:600}
+.revision04 .languages a[aria-current]::after {content:"✓";padding-left:.65rem}
+.revision04 .languages a:hover {text-decoration:underline}
+.revision04 .brand:hover {color:var(--accent)}
+.revision04 main {padding:clamp(2.3rem,5.7vh,4rem) 0 2.25rem}
+.revision04 .opening {margin-bottom:clamp(2.2rem,5.2vh,4.25rem)}
+.revision04 .opening p {font-size:clamp(1.12rem,1.55vw,1.29rem)}
+.revision04 .engraving {width:87%;max-width:10rem}
+.revision04 h1 {font-size:clamp(2.9rem,5vw,4rem);margin-bottom:.24em}
+.revision04 .eyebrow {font-size:.7rem}
+.revision04 .section-label {font:600 .73rem/1.55 var(--ui);text-transform:uppercase;letter-spacing:.14em;color:var(--accent);padding-top:.42rem;text-align:center;text-wrap:balance}
+.revision04 nav li {padding:clamp(1.55rem,3.9vh,2.5rem) 0}
+.revision04 .record h2 {font-size:clamp(1.65rem,2.5vw,2.12rem);line-height:1.21;letter-spacing:-.011em}
+.revision04 .record a {text-wrap:pretty}
+.revision04 .facts {margin-top:.9rem}
+.analyses {display:grid;grid-template-columns:minmax(8rem,18%) minmax(0,1fr);column-gap:clamp(2rem,5vw,4.6rem);margin-top:1.75rem}
+.revision04 .analyses h2 {padding-top:.22rem}
+.results {min-width:0}
+.review {border-bottom:1px solid var(--rule)}
+.review>summary {position:relative;display:block;padding:1.3rem 2.8rem 1.32rem 0}
+.review:first-child>summary {padding-top:0}
+.review>summary::after {content:"+";position:absolute;right:.35rem;top:1.16rem;color:var(--accent);font:normal 1.63rem/1 var(--display)}
+.review:first-child>summary::after {top:-.15rem}
+.review[open]>summary::after {content:"−"}
+.review-head {display:flex;align-items:baseline;flex-wrap:wrap;gap:.25rem 1rem;justify-content:space-between;color:var(--navy);font:600 .88rem/1.48 var(--ui)}
+.status {font:500 .84rem/1.5 var(--ui);color:var(--accent)}
+.status::before {content:"";display:inline-block;width:.42em;height:.42em;margin-right:.48em;border:1px solid;border-radius:50%;vertical-align:.1em}
+.review[data-status="conditional-estimate"] .status {color:var(--green)}
+.review[data-status="conditional-estimate"] .status::before {background:currentColor}
+.finding {display:block;margin:.45rem 0 0;font:normal clamp(1.11rem,1.55vw,1.29rem)/1.46 var(--body);color:var(--ink);text-wrap:pretty}
+.review>summary:hover .subject,.review>summary:focus-visible .subject {color:var(--link);text-decoration:underline;text-underline-offset:.25em}
+.review[open]>summary {padding-bottom:1.05rem}
+.evidence {border-left:2px solid var(--metal);padding:0 1.3rem;margin:0 0 1.6rem;font:normal 1.065rem/1.55 var(--body);overflow-wrap:anywhere}
+.evidence p {margin:.8rem 0}
+.evidence .provenance {margin:0;color:var(--soft);font:normal .84rem/1.55 var(--ui)}
+.provenance strong {color:var(--navy);font-weight:600}
+.evidence .transcript {color:var(--navy);font-style:italic;margin-bottom:.3rem}
+.evidence .math-line {margin:.1rem 0 .8rem}
+.calculation {font:normal .86rem/1.5 var(--ui);margin:1rem 0}
+.calculation div {display:flex;flex-wrap:wrap;gap:.22rem .9rem;justify-content:space-between;border-top:1px solid var(--rule);padding:.55rem 0}
+.calculation dt {color:var(--soft)}
+.calculation dd {margin:0;font:normal 1rem/1.4 var(--body);font-variant-numeric:lining-nums tabular-nums}
+.support {display:flex;align-items:baseline;gap:.55rem 1rem;flex-wrap:wrap;font:normal .85rem/1.5 var(--ui)}
+.support span {font-weight:600;color:var(--navy)}
+.note04 {font:normal .865rem/1.55 var(--ui);color:var(--soft);margin:1rem 0 0;text-wrap:pretty}
+.revision04 footer {border-top:1px solid var(--rule)}
+:lang(zh) .revision04 .opening p,:lang(zh) .finding,:lang(zh) .evidence {line-height:1.72}
+:lang(zh) .revision04 .record h2 {line-height:1.45}
+:lang(de) .revision04 .record h2 {hyphens:auto}
+@media screen and (max-width:52rem) {
+  .analyses {grid-template-columns:6.75rem minmax(0,1fr);gap:1.8rem}
+  .revision04 h1 {font-size:clamp(2.3rem,6vw,3rem)}
+  .revision04 .section-label {font-size:.66rem;letter-spacing:.08em;overflow-wrap:anywhere}
+  .review-head {gap:.2rem .55rem}
+  .review>summary {padding-right:2rem}
+}
+@media screen and (max-width:40rem) {
+  .revision04 .bar {flex-wrap:wrap;gap:.3rem .75rem;padding:.8rem 0 .55rem}
+  .revision04 .controls {flex:1 1 100%;display:flex;justify-content:space-between;gap:.25rem 1rem;flex-wrap:wrap}
+  .revision04 .languages {font-size:.83rem}
+  .revision04 .languages summary {padding:0}
+  .revision04 #theme {font-size:.79rem;padding:0;gap:.88rem}
+  .revision04 #theme::before {display:none}
+  .revision04 main {padding:2rem 0}
+  .revision04 .opening {margin-bottom:1.8rem}
+  .revision04 h1 {font-size:clamp(2rem,9.5vw,2.8rem)}
+  .revision04 .opening p {font-size:1.08rem}
+  .revision04 .record h2 {font-size:clamp(1.36rem,6.4vw,1.75rem)}
+  .revision04 .section-label {text-align:left;letter-spacing:.13em;margin:0 0 .9rem;padding:0;font-size:.7rem}
+  .revision04 nav li {padding:1.45rem 0}
+  .revision04 .record a svg {top:1.27rem;width:1.62rem}
+  .analyses {display:block;margin-top:1.5rem}
+  .revision04 .analyses h2 {padding:0;margin-bottom:1.35rem}
+  .review-head {display:grid;gap:.2rem}
+  .review>summary {padding-right:0}
+  .review .subject {padding-right:1.6rem;font-size:.85rem}
+  .review .status {font-size:.8rem}
+  .review>summary::after {right:0}
+  .evidence {padding:0 0 0 .92rem;font-size:1.02rem}
+  .finding {font-size:1.085rem}
+  .calculation dd {font-size:.95rem}
+  .revision04 footer {padding:.9rem 0}
+}
+@media print {
+  .revision04 .controls,.review>summary::after {display:none}
+  .revision04 main {padding:1rem 0}
+  .revision04 h1 {font-size:28pt}
+  .revision04 .opening,.revision04 nav li,.analyses {grid-template-columns:6rem 1fr;gap:1rem}
+  .revision04 .opening {margin-bottom:1.4rem}
+  .revision04 nav li {padding:1.2rem 0}
+  .revision04 .record h2 {font-size:17pt}
+  .revision04 .opening p,.finding,.evidence {font-size:11pt}
+  .review {break-inside:avoid}
+  .review>summary {padding-right:0}
+}

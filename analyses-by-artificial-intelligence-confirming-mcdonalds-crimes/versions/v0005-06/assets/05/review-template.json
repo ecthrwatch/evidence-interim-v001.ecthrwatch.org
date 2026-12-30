@@ -1,0 +1,27 @@
+{
+  "issue": "US-2011-001",
+  "status": "blank template",
+  "review_id": null,
+  "started_at_with_offset": null,
+  "language": null,
+  "model": null,
+  "effort": null,
+  "setting_source": null,
+  "prior_context": null,
+  "materials_offered": [],
+  "materials_accessed": [],
+  "materials_unavailable": [],
+  "original_exchange": [],
+  "first_answer_turn": null,
+  "corrections": [],
+  "disagreements": [],
+  "final_answer_turn": null,
+  "redactions": [],
+  "evidence_checksums": {
+    "exhibit-A.mp4": "2dfe83ddfb8045547d76b5b297c0deb1fbc6dae07cd47c7b85ecc2ff46f0f7d4",
+    "frame-05.0s.png": "9f80c52e058010ec5f1a986069c22c196cab42d725f667a9b021f6941dc6e9d0",
+    "frame-08.3s.png": "b50f36e71fffeb178647e625a75abf588e9836fbd555217c0437003d896e1d2b",
+    "frame-18.5s.png": "c1542f6cc07358fe79eacb3957ee63e42eaba60ecd90042e784fd0593b7cf227",
+    "question.txt": "bb123c0dee19b6b1e00ce32ddcefbf77608df59a75d554bf3987064ba5f5abcc"
+  }
+}

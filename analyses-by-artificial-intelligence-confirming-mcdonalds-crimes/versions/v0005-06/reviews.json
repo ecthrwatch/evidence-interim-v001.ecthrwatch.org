@@ -1,0 +1,357 @@
+{
+  "archived_records": [
+    {
+      "attribution": "Model and effort from the author’s last stated setting. No independent runtime verification.",
+      "edition": "v0002",
+      "edition_date": "2026-12-29T13:46:13+08:00",
+      "effort": "Max",
+      "exhibit": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/assets/04/US-2011-08.3s.png",
+      "exhibit_key": "frame",
+      "formula": "2 × 2 = 4",
+      "id": "us-2011-ad",
+      "independent_review": false,
+      "kind": "archived AI-assisted study",
+      "local_finding_link": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/#us-2011-ad",
+      "local_report_link": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p314",
+      "manifest_url": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/release.json",
+      "model": "GPT-6.3 Astra",
+      "paragraphs": "4–8",
+      "report_paragraph": 314,
+      "report_range": "314–315",
+      "report_url": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0004/crime-report/#p314",
+      "reviewed_at": null,
+      "source_commit": "f21b69ac89f800f1a5e8675497cc1423bfd8e1c8",
+      "status": "rules-comparison-open",
+      "study": "index.html#p4",
+      "study_url": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/index.html#p4",
+      "text": {
+        "de": {
+          "finding": "Die Angabe „1 von 4“ beruht auf vier Spielstickern. Ob sie den Spielregeln widerspricht, ist noch offen.",
+          "scope": "Im Kleingedruckten stehen zwei Spielkarten mit je zwei Stickern. Für den Vergleich mit den Regeln von 2011 müssen Gewinnkategorie, Ereignis und Bezugsgröße übereinstimmen. Die verlinkte Analyse untersucht nur den Spot.",
+          "status_label": "Abgleich offen",
+          "subject": "Fernsehspot mit LeBron James · USA, 2011"
+        },
+        "en": {
+          "finding": "The “1 in 4” figure is based on four stamps. Whether it conflicts with the official rules remains open.",
+          "scope": "The small print refers to two game pieces with two stamps each. That identifies a group of four stamps. To test for a contradiction, compare the same prize category, event and unit in the 2011 rules. The review linked here examined the ad only.",
+          "status_label": "Comparison open",
+          "subject": "LeBron James TV commercial · US, 2011"
+        },
+        "es": {
+          "finding": "La cifra «1 de cada 4» se basa en cuatro adhesivos. Queda por comprobar si contradice las reglas oficiales.",
+          "scope": "La letra pequeña menciona dos piezas de juego con dos adhesivos cada una. Para comprobar si hay contradicción se deben comparar la misma categoría de premios, el mismo suceso y la misma unidad en las reglas de 2011. El análisis citado solo examinó el anuncio.",
+          "status_label": "Comparación pendiente",
+          "subject": "Anuncio con LeBron James · EE. UU., 2011"
+        },
+        "fr": {
+          "finding": "La mention « 1 chance sur 4 » repose sur quatre vignettes. Une éventuelle contradiction avec le règlement reste à vérifier.",
+          "scope": "Les petits caractères mentionnent deux supports de jeu comportant chacun deux vignettes. Pour vérifier s’il y a contradiction, il faut comparer la même catégorie de lots, le même événement et la même unité dans le règlement de 2011. L’analyse citée porte uniquement sur le spot.",
+          "status_label": "Comparaison à faire",
+          "subject": "Spot avec LeBron James · États-Unis, 2011"
+        },
+        "it": {
+          "finding": "La probabilità di «1 su 4» si basa su quattro bollini. Resta da verificare se sia in contrasto con il regolamento ufficiale.",
+          "scope": "Le diciture in piccolo indicano due schede con due bollini ciascuna. Il confronto con il regolamento del 2011 deve riguardare la stessa categoria di premi, lo stesso evento e la stessa unità. L’analisi citata riguarda soltanto lo spot.",
+          "status_label": "Confronto da completare",
+          "subject": "Spot con LeBron James · Stati Uniti, 2011"
+        },
+        "zh-Hans": {
+          "finding": "广告以四枚游戏贴纸为依据，标示中奖概率为“四分之一”。这是否与官方规则矛盾，尚待核实。",
+          "scope": "广告小字提到两张游戏卡，每张有两枚贴纸。要判断是否存在矛盾，须对照 2011 年官方规则，核实奖品类别、中奖事件和计算单位是否相同。此处引用的分析只审查了广告。",
+          "status_label": "尚待比对",
+          "subject": "勒布朗·詹姆斯电视广告 · 美国，2011 年"
+        }
+      },
+      "topic": "ad"
+    },
+    {
+      "attribution": "Model and effort from the author’s last stated setting. No independent runtime verification.",
+      "edition": "v0002",
+      "edition_date": "2026-12-29T13:46:13+08:00",
+      "effort": "Max",
+      "exhibit": "https://www.ecthrwatch.org/evidence/business-insider-erroneous-article-2013-07-17/evidence-McDonalds-criminal-RICO-case-2013-07-17-business-insider-article.pdf#page=2",
+      "exhibit_key": "article",
+      "formula": "151,379,724 ÷ 1,204,980,120 ≈ 12.56284%",
+      "id": "us-2013-press",
+      "independent_review": false,
+      "kind": "archived AI-assisted study",
+      "local_finding_link": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/#us-2013-press",
+      "local_report_link": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p334",
+      "manifest_url": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/release.json",
+      "model": "GPT-6.3 Astra",
+      "paragraphs": "3–6",
+      "report_paragraph": 334,
+      "report_range": "334–335",
+      "report_url": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0004/crime-report/#p334",
+      "reviewed_at": null,
+      "source_commit": "f21b69ac89f800f1a5e8675497cc1423bfd8e1c8",
+      "status": "conditional-estimate",
+      "study": "press/us/2013/business-insider/index.html#p3",
+      "study_url": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/press/us/2013/business-insider/index.html#p3",
+      "text": {
+        "de": {
+          "finding": "Unter den genannten Annahmen ergeben sich rund 12,56 % je Sticker. Der Artikel nennt 25 %, ohne die Bezugsgröße anzugeben.",
+          "scope": "Die Rechnung setzt voraus, dass vor Bekanntwerden der Ergebnisse ein Sticker gleichverteilt aus dem gesamten Bestand desselben Restaurantspiels gezogen wird. Jeder Preis muss einem eigenen Gewinnsticker entsprechen. Die Kategorien dürfen sich nicht überschneiden. Die Differenz allein belegt nicht, dass der Artikel 25 % je Sticker meinte.",
+          "status_label": "Bedingte Schätzung",
+          "subject": "Business Insider · USA, 2013"
+        },
+        "en": {
+          "finding": "The figures imply about 12.56% per stamp under the stated assumptions. The article gives 25% without specifying the unit.",
+          "scope": "The estimate assumes one stamp drawn uniformly from the same in-store pool before any result is known. Each listed prize must correspond to a distinct winning stamp, with no overlap between categories. The difference alone cannot establish that the article meant 25% per stamp.",
+          "status_label": "Conditional estimate",
+          "subject": "Business Insider · US, 2013"
+        },
+        "es": {
+          "finding": "Con los supuestos indicados, las cifras dan aproximadamente un 12,56 % por adhesivo. El artículo menciona un 25 % sin especificar la unidad.",
+          "scope": "El cálculo supone que se elige un adhesivo al azar, con igual probabilidad, entre todos los del mismo juego en restaurantes antes de conocer los resultados. Cada premio debe corresponder a un adhesivo ganador distinto, sin solapamiento entre categorías. La diferencia por sí sola no demuestra que el artículo se refiriera a un 25 % por adhesivo.",
+          "status_label": "Estimación condicional",
+          "subject": "Business Insider · EE. UU., 2013"
+        },
+        "fr": {
+          "finding": "Sous les hypothèses retenues, les chiffres donnent environ 12,56 % par vignette. L’article indique 25 % sans préciser l’unité.",
+          "scope": "Le calcul suppose que l’on choisit au hasard une vignette parmi toutes celles du même jeu en restaurant, à chances égales et avant de connaître les résultats. Chaque lot doit correspondre à une vignette gagnante distincte, sans double comptage. Cet écart ne suffit pas à prouver que les 25 % visaient une vignette.",
+          "status_label": "Estimation conditionnelle",
+          "subject": "Business Insider · États-Unis, 2013"
+        },
+        "it": {
+          "finding": "Alle condizioni indicate, la stima è di circa il 12,56% per bollino. L’articolo indica il 25% senza specificare l’unità di riferimento.",
+          "scope": "Si suppone di estrarre un bollino con probabilità uniforme tra tutti quelli della stessa promozione nei ristoranti prima di conoscere i risultati. Ogni premio deve corrispondere a un bollino vincente distinto, senza sovrapposizioni tra categorie. Lo scarto da solo non dimostra che l’articolo intendesse il 25% per bollino.",
+          "status_label": "Stima condizionata",
+          "subject": "Business Insider · Stati Uniti, 2013"
+        },
+        "zh-Hans": {
+          "finding": "在所列假设下，每枚贴纸的中奖概率约为 12.56%。文章给出 25%，但没有说明计算单位。",
+          "scope": "这一估算假设在任何结果揭晓前，从同一店内活动的全部贴纸中等概率抽取一枚。每份奖品须对应一枚不同的中奖贴纸，两个奖品类别不能重复计数。仅凭这一差距，无法断定文章的 25% 指每枚贴纸的中奖概率。",
+          "status_label": "有条件的估算",
+          "subject": "Business Insider · 美国，2013 年"
+        }
+      },
+      "topic": "press"
+    }
+  ],
+  "attribution": "Last setting reported by Vincent Le Corre for the presentation work. Runtime settings have not been independently verified.",
+  "date": "2026-12-30",
+  "draft": 27,
+  "effort": "Extra High",
+  "full_transcript": null,
+  "git_tag": "analyses-v0005-06",
+  "independent_review": false,
+  "independent_runs": [],
+  "index_version": "v0005-06",
+  "issue": "US-2011-001",
+  "languages": [
+    "en",
+    "fr",
+    "zh-Hans",
+    "de",
+    "es",
+    "it"
+  ],
+  "materials": [
+    "https://www.prnewswire.com/news-releases/peeling-lucky-monopoly-returns-to-mcdonalds-with-125-million-winning-game-pieces-130559578.html",
+    "https://www.ftc.gov/system/files/documents/public_statements/410531/831014deceptionstmt.pdf",
+    "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/index.html#p4",
+    "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/assets/05/US-2011.mp4",
+    "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/assets/05/US-2011-05.0s.png",
+    "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/assets/05/US-2011-08.3s.png",
+    "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/assets/05/US-2011-18.5s.png"
+  ],
+  "model": "GPT-6.3 Astra",
+  "open_questions": [
+    "Applicable authenticated 2011 United States rules",
+    "Exact event and eligible pool",
+    "Approval calculation and odds basis",
+    "Consumer understanding and purchasing impact"
+  ],
+  "packet": {
+    "exhibit-A.mp4": "2dfe83ddfb8045547d76b5b297c0deb1fbc6dae07cd47c7b85ecc2ff46f0f7d4",
+    "frame-05.0s.png": "9f80c52e058010ec5f1a986069c22c196cab42d725f667a9b021f6941dc6e9d0",
+    "frame-08.3s.png": "b50f36e71fffeb178647e625a75abf588e9836fbd555217c0437003d896e1d2b",
+    "frame-18.5s.png": "c1542f6cc07358fe79eacb3957ee63e42eaba60ecd90042e784fd0593b7cf227",
+    "question.txt": "bb123c0dee19b6b1e00ce32ddcefbf77608df59a75d554bf3987064ba5f5abcc"
+  },
+  "pending": [
+    {
+      "edition": "France 2011",
+      "finding": null,
+      "id": "FR-2011-IW",
+      "locales": {
+        "de": {
+          "index": "https://evidence-interim-v001.ecthrwatch.org/de/analysen-durch-ki-bestaetigen-mcdonalds-verbrechen/versionen/v0005-06/#fr-2011-instant-win",
+          "question": "Versprach die McDrive-Tafel für jeden Spielsticker eine Gewinnchance von 25 Prozent? Wie hoch war der tatsächliche Anteil der Sticker mit Sofortgewinn in Frankreich?",
+          "report": "https://evidence-interim-v001.ecthrwatch.org/de/analysen-durch-ki-bestaetigen-mcdonalds-verbrechen/versionen/v0005-06/strafanzeige/#p281",
+          "rules": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index.html#a3-1",
+          "title": "Sofortgewinn · „1 von 4“"
+        },
+        "en": {
+          "index": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/#fr-2011-instant-win",
+          "question": "Did the McDrive display promise a one-in-four chance on each game stamp? How did that compare with the actual proportion of instant-winning stamps in France?",
+          "report": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p281",
+          "rules": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index.html#a3-1",
+          "title": "Instant Win · The “1 in 4” claim"
+        },
+        "es": {
+          "index": "https://evidence-interim-v001.ecthrwatch.org/es/analisis-de-ia-que-confirman-los-delitos-de-mcdonalds/versiones/v0005-06/#fr-2011-instant-win",
+          "question": "¿Prometía el cartel del McDrive una probabilidad de ganar de una entre cuatro por pegatina? ¿Qué proporción de las pegatinas francesas daba realmente un premio instantáneo?",
+          "report": "https://evidence-interim-v001.ecthrwatch.org/es/analisis-de-ia-que-confirman-los-delitos-de-mcdonalds/versiones/v0005-06/denuncia-penal/#p281",
+          "rules": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index.html#a3-1",
+          "title": "Premio instantáneo · «1 de cada 4»"
+        },
+        "fr": {
+          "index": "https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0005-06/#fr-2011-instant-win",
+          "question": "Le panneau du McDrive promettait-il une chance sur quatre de gagner avec chaque vignette ? Quelle était la proportion réelle de vignettes gagnantes en France pour le gain instantané ?",
+          "report": "https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0005-06/signalement-penal/#p281",
+          "rules": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index-fr.html#a3-1",
+          "title": "Gain instantané · « 1 chance sur 4 »"
+        },
+        "it": {
+          "index": "https://evidence-interim-v001.ecthrwatch.org/analisi-di-intelligenza-artificiale-che-confermano-i-crimini-di-mcdonalds/versioni/v0005-06/#fr-2011-instant-win",
+          "question": "Il cartello del McDrive prometteva una possibilità di vincita su quattro per ogni bollino? Qual era la percentuale effettiva di bollini con vincita immediata in Francia?",
+          "report": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p281",
+          "rules": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index.html#a3-1",
+          "title": "Vincita immediata · «1 su 4»"
+        },
+        "zh-Hans": {
+          "index": "https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0005-06/#fr-2011-instant-win",
+          "question": "麦当劳得来速的广告牌是否承诺每张游戏贴纸都有四分之一的机会即时中奖？法国发行的贴纸中，即时中奖贴纸的实际占比是多少？",
+          "report": "https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0005-06/fanzui-jubao/#p281",
+          "rules": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index-zh.html#a3-1",
+          "title": "即开即中 · “四分之一”的宣传"
+        }
+      },
+      "paragraphs": [
+        281,
+        288
+      ],
+      "review_effort": null,
+      "review_id": null,
+      "review_model": null,
+      "rules_article": "3.1",
+      "status": "pending",
+      "transcript": null
+    },
+    {
+      "edition": "France 2011",
+      "finding": null,
+      "id": "FR-2011-CTW",
+      "locales": {
+        "de": {
+          "index": "https://evidence-interim-v001.ecthrwatch.org/de/analysen-durch-ki-bestaetigen-mcdonalds-verbrechen/versionen/v0005-06/#fr-2011-collect-to-win",
+          "question": "Erweckte die Werbung den Eindruck, dass alle Straßen und Bahnhöfe gleich häufig vorkamen? Was sagten die Spielregeln über die Seltenheit der für eine vollständige Serie erforderlichen Sticker?",
+          "report": "https://evidence-interim-v001.ecthrwatch.org/de/analysen-durch-ki-bestaetigen-mcdonalds-verbrechen/versionen/v0005-06/strafanzeige/#p419",
+          "rules": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index.html#a3-2",
+          "title": "Sammelspiel · Seltene Sticker"
+        },
+        "en": {
+          "index": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/#fr-2011-collect-to-win",
+          "question": "Did the promotion suggest that all property stamps were equally common? What did the rules disclose about the stamps needed to complete a set?",
+          "report": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p419",
+          "rules": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index.html#a3-2",
+          "title": "Collect to Win · Rare property stamps"
+        },
+        "es": {
+          "index": "https://evidence-interim-v001.ecthrwatch.org/es/analisis-de-ia-que-confirman-los-delitos-de-mcdonalds/versiones/v0005-06/#fr-2011-collect-to-win",
+          "question": "¿Daba la promoción a entender que todas las pegatinas de calles y estaciones eran igual de frecuentes? ¿Qué decían las bases sobre la escasez de las necesarias para completar una serie?",
+          "report": "https://evidence-interim-v001.ecthrwatch.org/es/analisis-de-ia-que-confirman-los-delitos-de-mcdonalds/versiones/v0005-06/denuncia-penal/#p419",
+          "rules": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index.html#a3-2",
+          "title": "Premio por colección · Pegatinas escasas"
+        },
+        "fr": {
+          "index": "https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0005-06/#fr-2011-collect-to-win",
+          "question": "La promotion laissait-elle entendre que toutes les vignettes de rues et de gares étaient aussi fréquentes les unes que les autres ? Que précisait le règlement sur la rareté des vignettes nécessaires pour compléter une série ?",
+          "report": "https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0005-06/signalement-penal/#p419",
+          "rules": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index-fr.html#a3-2",
+          "title": "Jeu de collection · Rareté des vignettes"
+        },
+        "it": {
+          "index": "https://evidence-interim-v001.ecthrwatch.org/analisi-di-intelligenza-artificiale-che-confermano-i-crimini-di-mcdonalds/versioni/v0005-06/#fr-2011-collect-to-win",
+          "question": "La promozione suggeriva che i bollini delle vie e delle stazioni fossero tutti altrettanto frequenti? Che cosa diceva il regolamento sulla rarità dei bollini necessari per completare una serie?",
+          "report": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p419",
+          "rules": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index.html#a3-2",
+          "title": "Premio per la raccolta · Bollini rari"
+        },
+        "zh-Hans": {
+          "index": "https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0005-06/#fr-2011-collect-to-win",
+          "question": "广告是否让人以为各种街道和车站贴纸出现的频率相同？游戏规则对集齐一组所需贴纸的稀缺程度作了哪些说明？",
+          "report": "https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0005-06/fanzui-jubao/#p419",
+          "rules": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index-zh.html#a3-2",
+          "title": "集齐中奖 · 稀有贴纸"
+        }
+      },
+      "paragraphs": [
+        419,
+        423
+      ],
+      "review_effort": null,
+      "review_id": null,
+      "review_model": null,
+      "rules_article": "3.2",
+      "status": "pending",
+      "transcript": null
+    }
+  ],
+  "prior_presentation": "v0005-05",
+  "published_report": "v0004",
+  "review_context": "AI-assisted. Prior analysis and author’s interpretation available.",
+  "studies": [
+    {
+      "category": "Factual and documentary analysis",
+      "finding": "The ad shows one peel. The fine print refers to two game pieces, each with two stamps.",
+      "id": "US-2011-FACT-001",
+      "question": "What does the commercial show?",
+      "report": [
+        "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p314",
+        "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p315",
+        "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p321",
+        "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p325"
+      ],
+      "revision": "v001",
+      "url": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/"
+    },
+    {
+      "category": "Mathematical analysis",
+      "finding": "Two pieces contain four stamps. That count alone cannot establish the chance of winning on one peel.",
+      "id": "US-2011-MATH-001",
+      "question": "What does the number four count?",
+      "report": [
+        "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p314",
+        "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p315",
+        "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p321",
+        "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p325"
+      ],
+      "revision": "v001",
+      "url": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/math/"
+    },
+    {
+      "category": "Legal analysis",
+      "finding": "The fine print qualifies the headline. Its visibility at normal speed matters to the ad’s overall impression.",
+      "id": "US-2011-LAW-001",
+      "question": "Could the presentation mislead viewers?",
+      "report": [
+        "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p314",
+        "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p315",
+        "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p321",
+        "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p325"
+      ],
+      "revision": "v001",
+      "url": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/law/"
+    },
+    {
+      "category": "Combined mathematical and legal analysis",
+      "finding": "The ad supports a per-stamp reading. A contradiction with the 2011 rules remains unverified.",
+      "id": "US-2011-MATH–LAW-001",
+      "question": "Do the commercial and the rules conflict?",
+      "report": [
+        "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p314",
+        "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p315",
+        "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p321",
+        "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p325"
+      ],
+      "revision": "v001",
+      "url": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/combined/"
+    }
+  ],
+  "study_language": "en",
+  "study_origin": "v0005-05",
+  "timezone": "Asia/Shanghai"
+}
