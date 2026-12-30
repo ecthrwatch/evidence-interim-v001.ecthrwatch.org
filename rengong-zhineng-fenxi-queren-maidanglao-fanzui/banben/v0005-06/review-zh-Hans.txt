@@ -1,0 +1,66 @@
+v0005-06 · zh-Hans · 2026-12-30T09:52:53+08:00
+https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0005-06/
+Git 79b36e77c6b672607bb9fc9f69e7b3080f3b62f2
+GPT-6.3 Astra · Extra High (author-reported, unverified)
+https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/reviews.json
+
+麦当劳案
+调查报告
+Vincent Le Corre 研究麦当劳如何宣传中奖概率，核查相关证据，并梳理该公司对其投诉的回应。
+阅读报告
+麦当劳促销活动涉嫌大规模欺诈
+[https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0005-06/fanzui-jubao/]
+第 27 稿
+已公开节选
+简体中文
+AI 辅助分析
+美国  ·  2011 年  ·  电视广告
+勒布朗·詹姆斯与“四分之一”的中奖说法 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/]
+观看广告  ·  0:31 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/#commercial]
+[https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/#commercial]
+事实与文件
+画面中有人揭开一张游戏贴纸。小字说明提到两张游戏卡，每张卡含两张贴纸。
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/]
+数学分析
+两张游戏卡共有四张贴纸。仅凭贴纸数量，无法确定揭开一张贴纸的中奖概率。
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/math/]
+法律分析
+判断广告给人的整体印象时，需考虑观众在正常播放速度下能否读清小字说明。
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/law/]
+数学与法律综合分析
+画面支持按单张贴纸解读中奖概率。广告是否与 2011 年的官方规则矛盾，仍有待核实。
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/combined/]
+对比分析 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/reviews/]
+对话记录 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/record/]
+使用自己的 AI 核查 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/check/]
+借助 AI 完成的分析可能有误。本案例的详细分析以英文提供。
+法国 · 2011 年
+McDonald’s Monopoly
+即开即中 · “四分之一”的宣传
+待分析
+麦当劳得来速的广告牌是否承诺每张游戏贴纸都有四分之一的机会即时中奖？法国发行的贴纸中，即时中奖贴纸的实际占比是多少？
+第 27 稿 · ¶¶281–288 [https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0005-06/fanzui-jubao/#p281]
+法文游戏规则 · Art. 3.1 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index-zh.html#a3-1]
+集齐中奖 · 稀有贴纸
+待分析
+广告是否让人以为各种街道和车站贴纸出现的频率相同？游戏规则对集齐一组所需贴纸的稀缺程度作了哪些说明？
+第 27 稿 · ¶¶419–423 [https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0005-06/fanzui-jubao/#p419]
+法文游戏规则 · Art. 3.2 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index-zh.html#a3-2]
+其他分析
+Business Insider · 美国，2013 年
+有条件的估算
+在所列假设下，每枚贴纸的中奖概率约为 12.56%。文章给出 25%，但没有说明计算单位。
+存档分析 · v0002 · 2026-12-29 · GPT-6.3 Astra · Max
+模型及推理强度由作者在该版本中注明。
+这一估算假设在任何结果揭晓前，从同一店内活动的全部贴纸中等概率抽取一枚。每份奖品须对应一枚不同的中奖贴纸，两个奖品类别不能重复计数。仅凭这一差距，无法断定文章的 25% 指每枚贴纸的中奖概率。
+每张卡有两枚贴纸
+602,490,060 × 2 = 1,204,980,120
+食品奖与即时奖
+135,540,995 + 15,838,729 = 151,379,724
+估算的中奖贴纸占比
+151,379,724 ÷ 1,204,980,120 ≈ 12.56284%
+来源
+分析原文 ¶¶3–6 ↗ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/press/us/2013/business-insider/index.html#p3]
+文章第 2 页 ↗ [https://www.ecthrwatch.org/evidence/business-insider-erroneous-article-2013-07-17/evidence-McDonalds-criminal-RICO-case-2013-07-17-business-insider-article.pdf#page=2]
+举报书 ¶¶334–335 [https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0005-06/fanzui-jubao/#p334]
+v0002 · JSON [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/release.json]

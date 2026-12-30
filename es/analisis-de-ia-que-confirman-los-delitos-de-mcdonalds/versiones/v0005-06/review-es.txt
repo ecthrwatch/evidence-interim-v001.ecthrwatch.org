@@ -1,0 +1,66 @@
+v0005-06 · es · 2026-12-30T09:52:53+08:00
+https://evidence-interim-v001.ecthrwatch.org/es/analisis-de-ia-que-confirman-los-delitos-de-mcdonalds/versiones/v0005-06/
+Git 79b36e77c6b672607bb9fc9f69e7b3080f3b62f2
+GPT-6.3 Astra · Extra High (author-reported, unverified)
+https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/reviews.json
+
+El caso McDonald’s
+Informe de investigación
+Vincent Le Corre examina cómo presentó McDonald’s las probabilidades de ganar, qué demuestran las pruebas y cómo respondió la empresa a sus reclamaciones.
+Leer el informe
+Presunto fraude a gran escala en las promociones de McDonald’s
+[https://evidence-interim-v001.ecthrwatch.org/es/analisis-de-ia-que-confirman-los-delitos-de-mcdonalds/versiones/v0005-06/denuncia-penal/]
+Borrador 27
+Extractos publicados
+Español
+Análisis con IA
+Estados Unidos  ·  2011  ·  Anuncio de televisión
+LeBron James y la afirmación «1 de cada 4» [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/]
+Ver el anuncio  ·  0:31 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/#commercial]
+[https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/#commercial]
+Hechos y documentos
+En el anuncio se despega una pegatina. La letra pequeña menciona dos fichas de juego con dos pegatinas cada una.
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/]
+Matemáticas
+Las dos fichas contienen cuatro pegatinas. Esa cantidad por sí sola no determina la probabilidad de ganar con una pegatina.
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/math/]
+Derecho
+La legibilidad de la aclaración a velocidad normal influye en la impresión de conjunto del anuncio.
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/law/]
+Matemáticas y derecho
+Las imágenes respaldan una interpretación por pegatina. Queda por comprobar si existe una contradicción con las bases de 2011.
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/combined/]
+Comparar análisis [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/reviews/]
+Registro de conversaciones [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/record/]
+Verificar con tu propia IA [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/check/]
+Los análisis realizados con ayuda de la IA pueden contener errores. El estudio detallado está en inglés.
+Francia · 2011
+McDonald’s Monopoly
+Premio instantáneo · «1 de cada 4»
+Análisis pendiente
+¿Prometía el cartel del McDrive una probabilidad de ganar de una entre cuatro por pegatina? ¿Qué proporción de las pegatinas francesas daba realmente un premio instantáneo?
+Borrador 27 · ¶¶281–288 [https://evidence-interim-v001.ecthrwatch.org/es/analisis-de-ia-que-confirman-los-delitos-de-mcdonalds/versiones/v0005-06/denuncia-penal/#p281]
+Reglamento en francés · Art. 3.1 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index.html#a3-1]
+Premio por colección · Pegatinas escasas
+Análisis pendiente
+¿Daba la promoción a entender que todas las pegatinas de calles y estaciones eran igual de frecuentes? ¿Qué decían las bases sobre la escasez de las necesarias para completar una serie?
+Borrador 27 · ¶¶419–423 [https://evidence-interim-v001.ecthrwatch.org/es/analisis-de-ia-que-confirman-los-delitos-de-mcdonalds/versiones/v0005-06/denuncia-penal/#p419]
+Reglamento en francés · Art. 3.2 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index.html#a3-2]
+Otros análisis
+Business Insider · EE. UU., 2013
+Estimación condicional
+Con los supuestos indicados, las cifras dan aproximadamente un 12,56 % por adhesivo. El artículo menciona un 25 % sin especificar la unidad.
+Análisis archivado · v0002 · 2026-12-29 · GPT-6.3 Astra · Max
+Modelo y nivel de razonamiento indicados por el autor para esta edición.
+El cálculo supone que se elige un adhesivo al azar, con igual probabilidad, entre todos los del mismo juego en restaurantes antes de conocer los resultados. Cada premio debe corresponder a un adhesivo ganador distinto, sin solapamiento entre categorías. La diferencia por sí sola no demuestra que el artículo se refiriera a un 25 % por adhesivo.
+Dos adhesivos por pieza
+602.490.060 × 2 = 1.204.980.120
+Premios de comida e instantáneos
+135.540.995 + 15.838.729 = 151.379.724
+Porcentaje estimado de adhesivos ganadores
+151.379.724 ÷ 1.204.980.120 ≈ 12,56284%
+Fuentes
+Análisis ¶¶3–6 ↗ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/press/us/2013/business-insider/index.html#p3]
+Artículo, página 2 ↗ [https://www.ecthrwatch.org/evidence/business-insider-erroneous-article-2013-07-17/evidence-McDonalds-criminal-RICO-case-2013-07-17-business-insider-article.pdf#page=2]
+Denuncia ¶¶334–335 [https://evidence-interim-v001.ecthrwatch.org/es/analisis-de-ia-que-confirman-los-delitos-de-mcdonalds/versiones/v0005-06/denuncia-penal/#p334]
+v0002 · JSON [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/release.json]

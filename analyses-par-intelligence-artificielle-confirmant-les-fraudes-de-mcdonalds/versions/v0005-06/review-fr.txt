@@ -1,0 +1,66 @@
+v0005-06 · fr · 2026-12-30T09:52:53+08:00
+https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0005-06/
+Git 79b36e77c6b672607bb9fc9f69e7b3080f3b62f2
+GPT-6.3 Astra · Extra High (author-reported, unverified)
+https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/reviews.json
+
+L’affaire McDonald’s
+Rapport d’enquête
+Vincent Le Corre examine la présentation des chances de gagner chez McDonald’s, les éléments de preuve et les réponses de l’entreprise à ses réclamations.
+Lire le rapport
+Soupçons de fraude à grande échelle dans les opérations promotionnelles de McDonald’s
+[https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0005-06/signalement-penal/]
+Projet nº 27
+Extraits publiés
+Français
+Analyses par IA
+États-Unis  ·  2011  ·  Publicité télévisée
+LeBron James et la promesse d’« une chance sur quatre » [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/]
+Voir le spot  ·  0:31 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/#commercial]
+[https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/#commercial]
+Faits et documents
+On voit une personne décoller une vignette. Les petits caractères mentionnent deux supports de deux vignettes chacun.
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/]
+Mathématiques
+Ces deux supports contiennent quatre vignettes. Ce décompte ne suffit pas à établir la probabilité de gagner avec une vignette.
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/math/]
+Droit
+La lisibilité de la précision à vitesse normale compte dans l’appréciation de l’impression d’ensemble.
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/law/]
+Mathématiques et droit
+Les images étayent une lecture par vignette. Une contradiction avec le règlement de 2011 reste à démontrer.
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/combined/]
+Comparer les analyses [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/reviews/]
+Historique des échanges [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/record/]
+Vérifier avec votre IA [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/check/]
+Les analyses réalisées avec l’aide de l’IA peuvent comporter des erreurs. Les pages détaillées de cette étude sont en anglais.
+France · 2011
+McDonald’s Monopoly
+Gain instantané · « 1 chance sur 4 »
+Analyse à venir
+Le panneau du McDrive promettait-il une chance sur quatre de gagner avec chaque vignette ? Quelle était la proportion réelle de vignettes gagnantes en France pour le gain instantané ?
+Projet nº 27 · ¶¶281–288 [https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0005-06/signalement-penal/#p281]
+Règlement français · Art. 3.1 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index-fr.html#a3-1]
+Jeu de collection · Rareté des vignettes
+Analyse à venir
+La promotion laissait-elle entendre que toutes les vignettes de rues et de gares étaient aussi fréquentes les unes que les autres ? Que précisait le règlement sur la rareté des vignettes nécessaires pour compléter une série ?
+Projet nº 27 · ¶¶419–423 [https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0005-06/signalement-penal/#p419]
+Règlement français · Art. 3.2 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index-fr.html#a3-2]
+Autres analyses
+Business Insider · États-Unis, 2013
+Estimation conditionnelle
+Sous les hypothèses retenues, les chiffres donnent environ 12,56 % par vignette. L’article indique 25 % sans préciser l’unité.
+Analyse archivée · v0002 · 2026-12-29 · GPT-6.3 Astra · Max
+Modèle et niveau d’effort indiqués par l’auteur pour cette édition.
+Le calcul suppose que l’on choisit au hasard une vignette parmi toutes celles du même jeu en restaurant, à chances égales et avant de connaître les résultats. Chaque lot doit correspondre à une vignette gagnante distincte, sans double comptage. Cet écart ne suffit pas à prouver que les 25 % visaient une vignette.
+Deux vignettes par support
+602 490 060 × 2 = 1 204 980 120
+Lots alimentaires et gains instantanés
+135 540 995 + 15 838 729 = 151 379 724
+Part estimée des vignettes gagnantes
+151 379 724 ÷ 1 204 980 120 ≈ 12,56284%
+Sources
+Analyse ¶¶3–6 ↗ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/press/us/2013/business-insider/index.html#p3]
+Article, page 2 ↗ [https://www.ecthrwatch.org/evidence/business-insider-erroneous-article-2013-07-17/evidence-McDonalds-criminal-RICO-case-2013-07-17-business-insider-article.pdf#page=2]
+Signalement ¶¶334–335 [https://evidence-interim-v001.ecthrwatch.org/analyses-par-intelligence-artificielle-confirmant-les-fraudes-de-mcdonalds/versions/v0005-06/signalement-penal/#p334]
+v0002 · JSON [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/release.json]

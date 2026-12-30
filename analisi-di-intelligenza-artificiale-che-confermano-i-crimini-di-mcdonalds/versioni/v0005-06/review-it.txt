@@ -1,0 +1,66 @@
+v0005-06 · it · 2026-12-30T09:52:53+08:00
+https://evidence-interim-v001.ecthrwatch.org/analisi-di-intelligenza-artificiale-che-confermano-i-crimini-di-mcdonalds/versioni/v0005-06/
+Git 79b36e77c6b672607bb9fc9f69e7b3080f3b62f2
+GPT-6.3 Astra · Extra High (author-reported, unverified)
+https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/reviews.json
+
+Il caso McDonald’s
+Rapporto d’indagine
+Vincent Le Corre esamina come McDonald’s ha presentato le probabilità di vincita, quali prove sono disponibili e come la società ha risposto ai suoi reclami.
+Leggi il rapporto
+Presunta frode su larga scala nelle promozioni di McDonald’s
+[https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/]
+Bozza 27
+Estratti pubblicati
+English
+Analisi con IA
+Stati Uniti  ·  2011  ·  Spot televisivo
+LeBron James e la promessa di «1 su 4» [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/]
+Guarda lo spot  ·  0:31 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/#commercial]
+[https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/#commercial]
+Fatti e documenti
+Nello spot si vede staccare un bollino. La nota in piccolo menziona due schede con due bollini ciascuna.
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/]
+Matematica
+Le due schede contengono quattro bollini. Il conteggio da solo non determina la probabilità di vincere con un bollino.
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/math/]
+Diritto
+La leggibilità della precisazione a velocità normale incide sull’impressione complessiva dello spot.
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/law/]
+Matematica e diritto
+Le immagini avvalorano una lettura per singolo bollino. Resta da verificare se vi sia una contraddizione con il regolamento del 2011.
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/combined/]
+Confronta le analisi [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/reviews/]
+Registro delle conversazioni [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/record/]
+Verifica con la tua IA [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/check/]
+Le analisi elaborate con l’aiuto dell’IA possono contenere errori. Lo studio dettagliato e il rapporto sono in inglese.
+Francia · 2011
+McDonald’s Monopoly
+Vincita immediata · «1 su 4»
+Analisi in attesa
+Il cartello del McDrive prometteva una possibilità di vincita su quattro per ogni bollino? Qual era la percentuale effettiva di bollini con vincita immediata in Francia?
+Bozza 27 (inglese) · ¶¶281–288 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p281]
+Regolamento in francese · Art. 3.1 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index.html#a3-1]
+Premio per la raccolta · Bollini rari
+Analisi in attesa
+La promozione suggeriva che i bollini delle vie e delle stazioni fossero tutti altrettanto frequenti? Che cosa diceva il regolamento sulla rarità dei bollini necessari per completare una serie?
+Bozza 27 (inglese) · ¶¶419–423 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p419]
+Regolamento in francese · Art. 3.2 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index.html#a3-2]
+Altre analisi
+Business Insider · Stati Uniti, 2013
+Stima condizionata
+Alle condizioni indicate, la stima è di circa il 12,56% per bollino. L’articolo indica il 25% senza specificare l’unità di riferimento.
+Analisi archiviata · v0002 · 2026-12-29 · GPT-6.3 Astra · Max
+Modello e livello di ragionamento indicati dall’autore per questa edizione.
+Si suppone di estrarre un bollino con probabilità uniforme tra tutti quelli della stessa promozione nei ristoranti prima di conoscere i risultati. Ogni premio deve corrispondere a un bollino vincente distinto, senza sovrapposizioni tra categorie. Lo scarto da solo non dimostra che l’articolo intendesse il 25% per bollino.
+Due bollini per scheda
+602.490.060 × 2 = 1.204.980.120
+Premi alimentari e istantanei
+135.540.995 + 15.838.729 = 151.379.724
+Quota stimata di bollini vincenti
+151.379.724 ÷ 1.204.980.120 ≈ 12,56284%
+Fonti
+Analisi ¶¶3–6 ↗ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/press/us/2013/business-insider/index.html#p3]
+Articolo, pagina 2 ↗ [https://www.ecthrwatch.org/evidence/business-insider-erroneous-article-2013-07-17/evidence-McDonalds-criminal-RICO-case-2013-07-17-business-insider-article.pdf#page=2]
+Denuncia ¶¶334–335 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p334]
+v0002 · JSON [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/release.json]

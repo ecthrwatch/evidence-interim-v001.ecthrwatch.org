@@ -1,0 +1,66 @@
+v0005-06 · de · 2026-12-30T09:52:53+08:00
+https://evidence-interim-v001.ecthrwatch.org/de/analysen-durch-ki-bestaetigen-mcdonalds-verbrechen/versionen/v0005-06/
+Git 79b36e77c6b672607bb9fc9f69e7b3080f3b62f2
+GPT-6.3 Astra · Extra High (author-reported, unverified)
+https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/reviews.json
+
+Der Fall McDonald’s
+Untersuchungsbericht
+Vincent Le Corre untersucht, wie McDonald’s die Gewinnchancen darstellte, welche Belege vorliegen und wie das Unternehmen auf seine Beschwerden reagierte.
+Bericht lesen
+Verdacht auf groß angelegten Betrug bei Werbeaktionen von McDonald’s
+[https://evidence-interim-v001.ecthrwatch.org/de/analysen-durch-ki-bestaetigen-mcdonalds-verbrechen/versionen/v0005-06/strafanzeige/]
+Entwurf 27
+Veröffentlichte Auszüge
+Deutsch
+KI-Analysen
+USA  ·  2011  ·  Fernsehwerbung
+LeBron James und die Gewinnchance von „1 zu 4“ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/]
+Werbespot ansehen  ·  0:31 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/#commercial]
+[https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/#commercial]
+Fakten und Dokumente
+Im Spot wird ein Spielsticker abgezogen. Das Kleingedruckte nennt zwei Spielkarten mit je zwei Stickern.
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/]
+Mathematik
+Zwei Karten enthalten vier Sticker. Daraus allein folgt keine Gewinnwahrscheinlichkeit pro Sticker.
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/math/]
+Recht
+Für den Gesamteindruck ist entscheidend, wie gut der Hinweis bei normaler Wiedergabe lesbar war.
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/law/]
+Mathematik und Recht
+Die Bilder legen eine Angabe pro Sticker nahe. Ein Widerspruch zu den Spielregeln von 2011 bleibt zu prüfen.
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/combined/]
+Analysen vergleichen [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/reviews/]
+Gesprächsprotokolle [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/record/]
+Mit eigener KI prüfen [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/check/]
+KI-gestützte Analysen können Fehler enthalten. Die ausführliche Fallstudie ist auf Englisch verfügbar.
+Frankreich · 2011
+McDonald’s Monopoly
+Sofortgewinn · „1 von 4“
+Analyse ausstehend
+Versprach die McDrive-Tafel für jeden Spielsticker eine Gewinnchance von 25 Prozent? Wie hoch war der tatsächliche Anteil der Sticker mit Sofortgewinn in Frankreich?
+Entwurf 27 · ¶¶281–288 [https://evidence-interim-v001.ecthrwatch.org/de/analysen-durch-ki-bestaetigen-mcdonalds-verbrechen/versionen/v0005-06/strafanzeige/#p281]
+Französische Spielregeln · Art. 3.1 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index.html#a3-1]
+Sammelspiel · Seltene Sticker
+Analyse ausstehend
+Erweckte die Werbung den Eindruck, dass alle Straßen und Bahnhöfe gleich häufig vorkamen? Was sagten die Spielregeln über die Seltenheit der für eine vollständige Serie erforderlichen Sticker?
+Entwurf 27 · ¶¶419–423 [https://evidence-interim-v001.ecthrwatch.org/de/analysen-durch-ki-bestaetigen-mcdonalds-verbrechen/versionen/v0005-06/strafanzeige/#p419]
+Französische Spielregeln · Art. 3.2 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index.html#a3-2]
+Weitere Analysen
+Business Insider · USA, 2013
+Bedingte Schätzung
+Unter den genannten Annahmen ergeben sich rund 12,56 % je Sticker. Der Artikel nennt 25 %, ohne die Bezugsgröße anzugeben.
+Archivierte Analyse · v0002 · 2026-12-29 · GPT-6.3 Astra · Max
+Modell und Denkaufwand laut Angaben des Autors zu dieser Ausgabe.
+Die Rechnung setzt voraus, dass vor Bekanntwerden der Ergebnisse ein Sticker gleichverteilt aus dem gesamten Bestand desselben Restaurantspiels gezogen wird. Jeder Preis muss einem eigenen Gewinnsticker entsprechen. Die Kategorien dürfen sich nicht überschneiden. Die Differenz allein belegt nicht, dass der Artikel 25 % je Sticker meinte.
+Zwei Sticker pro Spielkarte
+602.490.060 × 2 = 1.204.980.120
+Lebensmittel und Sofortgewinne
+135.540.995 + 15.838.729 = 151.379.724
+Geschätzter Anteil der Gewinnsticker
+151.379.724 ÷ 1.204.980.120 ≈ 12,56284%
+Quellen
+Analyse ¶¶3–6 ↗ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/press/us/2013/business-insider/index.html#p3]
+Artikel, Seite 2 ↗ [https://www.ecthrwatch.org/evidence/business-insider-erroneous-article-2013-07-17/evidence-McDonalds-criminal-RICO-case-2013-07-17-business-insider-article.pdf#page=2]
+Bericht ¶¶334–335 [https://evidence-interim-v001.ecthrwatch.org/de/analysen-durch-ki-bestaetigen-mcdonalds-verbrechen/versionen/v0005-06/strafanzeige/#p334]
+v0002 · JSON [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/release.json]

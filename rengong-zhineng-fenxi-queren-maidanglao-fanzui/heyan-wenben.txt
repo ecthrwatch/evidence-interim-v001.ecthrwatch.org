@@ -1,181 +1,66 @@
-v0004 · zh-Hans · 2026-12-30T00:11:24+08:00 · Vincent Le Corre
-
-https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0004/
-
-Git ac9ce055feda6002c634dd58e2916df8e3cdfabb
-
-针对麦当劳公司的刑事举报书
-
-第 27 稿 · 已公开节选
-
-https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0004/fanzui-jubao/
-
-本导读由人工智能辅助编写。人工智能可能出错，也可能受到资料偏见的影响。请核查原始证据和适用法律。举报书陈述的是作者的指控。
-
-陆圣乔（Vincent Le Corre）指称，涉及麦当劳的一系列行为涉嫌违反美国《反有组织犯罪法》（RICO）。两段录音有助于核对他的陈述。2017 年，他谈到了诉讼对生活的影响。2021 年，一名法国警察在通话中说了一番他认为带有威胁性的话。
-
-v0004 ¶1A · 张怀惠医生谈诉讼对当事人的影响
-
-https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0004/#a1
-
-2017 年 10 月，张怀惠医生用“心理上的折磨”来形容诉讼过程对陆圣乔的影响。同年 9 月，陆圣乔就曾谈到维权的开支和承受的痛苦。
-
-陆圣乔表示，至少从 2017 年起，这种痛苦一直持续至今。在第六次会谈的后半段，他谈到迟迟等不到程序启动的感受。续篇开头几秒钟与前一段录音结尾重叠，记录的是同一次对话。
-
-这里的说法描述个人感受。美国联邦法上的酷刑另有要件，包括以公权力名义行事、对当事人的拘押或实际身体控制及特定故意。录音本身不足以证明这些要件。
-
-2017 · Dr. 张怀惠 · https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/index-zh.html
-
-01 · 02:16–02:29 · https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-1/transcript-zh.html#t136
-
-06 · 03:23 · https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6/transcript-zh.html#t203
-
-06 b · 02:15 · https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6-end/transcript-zh.html#t135
-
-06 b · 03:05 · https://evidence-interim-v001.ecthrwatch.org/evidence/2017-zhang/session-6-end/transcript-zh.html#t185
-
-18 U.S.C. §§ 2340, 2340A · https://www.law.cornell.edu/uscode/text/18/2340
-
-§ 2340B · https://www.law.cornell.edu/uscode/text/18/2340B
-
-v0004 ¶1B · 陆圣乔认为带有威胁性的警告
-
-https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0004/#police-call
-
-2021 年 9 月 3 日，法国警员 Annie Dénommé 告诉陆圣乔，如果他大量发送邮件导致她的邮箱无法使用，她就会控告他。陆圣乔认为这是一种威胁。
-
-Annie Dénommé · 12:18–12:28 · 中文译文
-
-“我真希望您别也这么对待我的邮箱，要是您这么做，Le Corre 先生，我也会控告您。”
-
-陆圣乔回答：“可为什么？依据是什么？”此前，Dénommé 曾把 Valérie Bussone 指挥官的邮箱据称遭到堵塞一事归因于他。陆圣乔否认自己造成了堵塞。通话进行到 13:02 时，警员提到也可能是系统故障。仅凭通话无法确认邮箱是否遭到堵塞，也无法查明原因。
-
-后来，陆圣乔谈到针对麦当劳的指控时，Dénommé 说：“您对麦当劳的不满只关乎您自己。”先前的警告涉及她的邮箱。她是否有意阻止陆圣乔举报，仍需另行查证。
-
-观看通话视频 · 12:07 · https://evidence-interim-v001.ecthrwatch.org/evidence/20210903_phone_conversation_with_french_police/video-zh.html#t727720
-
-听警员的警告 · 12:18 · https://evidence-interim-v001.ecthrwatch.org/evidence/20210903_phone_conversation_with_french_police/video-zh.html#t738120
-
-通话文字记录 · 12:23 · https://evidence-interim-v001.ecthrwatch.org/evidence/20210903_phone_conversation_with_french_police/transcript-zh.html#t743760
-
-陆圣乔的澄清 · https://evidence-interim-v001.ecthrwatch.org/evidence/20210903_phone_conversation_with_french_police/index-zh.html#n4
-
-可能的系统故障 · 13:02 · https://evidence-interim-v001.ecthrwatch.org/evidence/20210903_phone_conversation_with_french_police/transcript-zh.html#t782080
-
-可能的系统故障 · 13:16 · https://evidence-interim-v001.ecthrwatch.org/evidence/20210903_phone_conversation_with_french_police/transcript-zh.html#t796160
-
-警员的回应 · 15:05 · https://evidence-interim-v001.ecthrwatch.org/evidence/20210903_phone_conversation_with_french_police/video-zh.html#t905000
-
-通话文字记录 · 15:16 · https://evidence-interim-v001.ecthrwatch.org/evidence/20210903_phone_conversation_with_french_police/transcript-zh.html#t916600
-
-法语原文 · 12:18 · https://evidence-interim-v001.ecthrwatch.org/evidence/20210903_phone_conversation_with_french_police/transcript.html#t738120
-
-v0004 ¶2 · 哪些损失可能获得赔偿？
-
-https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0004/#a2
-
-优先研究在伊利诺伊州提起诉讼的可能性，同时考虑纽约州及其他有管辖权的法院。联邦 RICO 民事诉讼通常适用优势证据标准，即每项要件成立的可能性大于不成立的可能性。须证明违反第 1962 条的行为直接造成了发生在美国境内的商业或财产损害。精神痛苦本身不够。根据 Horn 案，由人身损害引起的独立商业或财产损失仍有可能符合条件。
-
-伊利诺伊州的故意造成精神痛苦侵权要求行为极端恶劣，行为人有意造成严重精神痛苦或明知极有可能造成这种后果，且该行为确实造成严重痛苦。纽约州也要求证明因果关系和严重痛苦，并审查故意或对重大风险的漠视。须核查管辖权、适用法律及时效。联邦 RICO 民事诉讼时效通常为四年，仅有后果延续不会使时效重新起算。
-
-18 U.S.C. § 1964(c) · https://www.law.cornell.edu/uscode/text/18/1964
-
-Jennings · 7th Cir. 2007, p. 8 · https://media.ca7.uscourts.gov/cgi-bin/rssExec.pl?Path=Y2007%2FD07-25%2FC%3A06-2466%3AJ%3A_%3Aaut%3AT%3Aop%3AN%3A0%3AS%3A0&Submit=Display#page=8
-
-Smagin · 2023 · https://www.law.cornell.edu/supremecourt/text/22-381
-
-Horn · 2025 · https://www.law.cornell.edu/supremecourt/text/23-365
-
-Holmes · 1992 · https://www.law.cornell.edu/supremecourt/text/503/258
-
-Rotella · 2000 · https://www.law.cornell.edu/supremecourt/text/528/549
-
-Feltmeier · Illinois · https://law.justia.com/cases/illinois/supreme-court/2003/95019.html
-
-Howell · New York · https://www.law.cornell.edu/nyctap/081_0115.htm
-
-v0004 ¶3 · 有人试图阻止举报吗？
-
-https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0004/#a3
-
-区分阻止举报和事后报复。依第 1512(b)(3) 条，应查明是否有恐吓、威胁、不正当劝诱、相关未遂行为或误导，意图阻碍向美国联邦执法人员或法官通报可能涉及联邦犯罪的信息。第 1513(e) 条涉及为报复向执法人员如实提供可能涉及联邦犯罪的信息而明知地采取有害行动。
-
-逐项查明行为人、原话、接收者、日期、联邦联系和损害。对照原信、回复及之后的行动。仅有拖延或痛苦不足以证明意图。法国的诉讼本身不能证明存在美国联邦法上的妨碍司法罪。
-
-与法国警方的通话 · https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0004/#police-call
-
-18 U.S.C. § 1512(b)(3) · https://www.law.cornell.edu/uscode/text/18/1512
-
-18 U.S.C. § 1513(e) · https://www.law.cornell.edu/uscode/text/18/1513
-
-18 U.S.C. § 1961(1) · https://www.law.cornell.edu/uscode/text/18/1961
-
-v0004 ¶4 · 收到举报后发生了什么？
-
-https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0004/#a4
-
-2015 年 10 月 21 日，Gloria Santona 回信称已请法国团队核查。10 月 23 日，Malcolm Hicks 表示将委托一名法国外部律师。两封邮件均表明收到了投诉，均未说明核查结果。
-
-逐人追查其获悉的信息和采取的行动。若某人主观上认为某项事实极可能存在，又刻意避免证实该事实，可依故意视而不见原则推断其知情。仅收到警示不足以证明这一点。应查明委托内容、调查范围、结果、相反证据及后续决定。
-
-¶¶127–132 · https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0004/fanzui-jubao/#p127
-
-¶¶441–448 · https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0004/fanzui-jubao/#p441
-
-G. Santona · 2015-10-21 · https://www.ecthrwatch.org/timeline-of-events-and-open-letters/mcdonalds-general-counsel-confirms-taking-inquiry-seriously-2015-10-21/MCD--2-2015-10-21-23h47CN_Redacted.pdf
-
-M. Hicks · 2015-10-23 · https://www.ecthrwatch.org/timeline-of-events-and-open-letters/2015-10-23_email_received_from_malcolm_hicks_mcdonalds_corporate_vice_president/MCD-2--2015-10-23-05h34CN_Redacted.pdf
-
-Global-Tech · 2011 · https://www.law.cornell.edu/supct/html/10-6.ZO.html
-
-9th Cir. · 4.9 · https://cdn.ca9.uscourts.gov/datastore/jury-instructions/Criminal_Instructions_3_2026.pdf#page=112
-
-v0004 ¶5 · 四分之一指什么事件？
-
-https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0004/#a5
-
-2011 年法国点餐牌标明，Best Of 套餐有两枚游戏贴纸，Maxi Best Of 有四枚。陆圣乔认为四分之一指揭开一枚贴纸的中奖概率。先看广告，再对照规则和有关两枚贴纸一组的回信。v0002 区分了中奖贴纸比例与至少含一枚中奖贴纸的卡片比例。
-
-审查邮件或电信欺诈时，应查明实质性误导、获取钱财的计划、欺诈故意，以及执行该计划所用的邮寄或跨州、跨国电信通信。数字差异本身不能证明故意。应逐届、逐人审查。
-
-¶¶281–283 · https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0004/fanzui-jubao/#p281
-
-McDrive · 2011 · https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/exhibits/FR-2011-McDrive-original-French.jpg
-
-Règlement · Art. 3.1 · https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index-zh.html
-
-v0002 · ¶¶14–16 · https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/index-zh.html#p14
-
-v0002 · ¶21 · https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/index-zh.html#p21
-
-18 U.S.C. § 1341 · https://www.law.cornell.edu/uscode/text/18/1341
-
-18 U.S.C. § 1343 · https://www.law.cornell.edu/uscode/text/18/1343
-
-v0004 ¶6 · 各方应对哪些行为负责？
-
-https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0004/#a6
-
-刑事定罪须达到排除合理怀疑的标准。就第 1962(c) 条，应区分被告与所涉组织，核查对州际或对外贸易的影响、参与组织运作或管理的行为，以及具有关联性和持续性或持续威胁的法定基础犯罪。另查第 1962(d) 条下的合谋及相关法律的域外适用。
-
-区分有意协助实施犯罪（第 2 条）与明知特定联邦犯罪已经发生、事后为阻碍对犯罪者的逮捕、审判或处罚而提供帮助（第 3 条）。就营销、涉嫌妨碍司法及后续伤害分别审查每家公司、加盟经营者和个人的行为。餐厅数量不等于被告人数。
-
-18 U.S.C. § 1962(c), (d) · https://www.law.cornell.edu/uscode/text/18/1962
-
-18 U.S.C. § 2 · https://www.law.cornell.edu/uscode/text/18/2
-
-18 U.S.C. § 3 · https://www.law.cornell.edu/uscode/text/18/3
-
-Rosemond · 2014 · https://www.law.cornell.edu/supremecourt/text/12-895
-
-H.J. Inc. · 1989 · https://www.law.cornell.edu/supremecourt/text/492/229
-
-RJR Nabisco · 2016 · https://www.law.cornell.edu/supremecourt/text/15-138
-
-Cedric Kushner · 2001 · https://supreme.justia.com/cases/federal/us/533/158/
-
-Reves · 1993 · https://supreme.justia.com/cases/federal/us/507/170/
-
-逐一核对有日期的资料。每份资料证明了什么？哪一种不同的解释最有依据？还缺少什么证据？请引用具体段落并注明无法读取的资料，区分刑事证明、民事责任和有记录的痛苦。
-
-https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0004/sources.json
+v0005-06 · zh-Hans · 2026-12-30T09:52:53+08:00
+https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0005-06/
+Git 79b36e77c6b672607bb9fc9f69e7b3080f3b62f2
+GPT-6.3 Astra · Extra High (author-reported, unverified)
+https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/reviews.json
+
+麦当劳案
+调查报告
+Vincent Le Corre 研究麦当劳如何宣传中奖概率，核查相关证据，并梳理该公司对其投诉的回应。
+阅读报告
+麦当劳促销活动涉嫌大规模欺诈
+[https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0005-06/fanzui-jubao/]
+第 27 稿
+已公开节选
+简体中文
+AI 辅助分析
+美国  ·  2011 年  ·  电视广告
+勒布朗·詹姆斯与“四分之一”的中奖说法 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/]
+观看广告  ·  0:31 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/#commercial]
+[https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/#commercial]
+事实与文件
+画面中有人揭开一张游戏贴纸。小字说明提到两张游戏卡，每张卡含两张贴纸。
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/]
+数学分析
+两张游戏卡共有四张贴纸。仅凭贴纸数量，无法确定揭开一张贴纸的中奖概率。
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/math/]
+法律分析
+判断广告给人的整体印象时，需考虑观众在正常播放速度下能否读清小字说明。
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/law/]
+数学与法律综合分析
+画面支持按单张贴纸解读中奖概率。广告是否与 2011 年的官方规则矛盾，仍有待核实。
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/combined/]
+对比分析 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/reviews/]
+对话记录 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/record/]
+使用自己的 AI 核查 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/check/]
+借助 AI 完成的分析可能有误。本案例的详细分析以英文提供。
+法国 · 2011 年
+McDonald’s Monopoly
+即开即中 · “四分之一”的宣传
+待分析
+麦当劳得来速的广告牌是否承诺每张游戏贴纸都有四分之一的机会即时中奖？法国发行的贴纸中，即时中奖贴纸的实际占比是多少？
+第 27 稿 · ¶¶281–288 [https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0005-06/fanzui-jubao/#p281]
+法文游戏规则 · Art. 3.1 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index-zh.html#a3-1]
+集齐中奖 · 稀有贴纸
+待分析
+广告是否让人以为各种街道和车站贴纸出现的频率相同？游戏规则对集齐一组所需贴纸的稀缺程度作了哪些说明？
+第 27 稿 · ¶¶419–423 [https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0005-06/fanzui-jubao/#p419]
+法文游戏规则 · Art. 3.2 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index-zh.html#a3-2]
+其他分析
+Business Insider · 美国，2013 年
+有条件的估算
+在所列假设下，每枚贴纸的中奖概率约为 12.56%。文章给出 25%，但没有说明计算单位。
+存档分析 · v0002 · 2026-12-29 · GPT-6.3 Astra · Max
+模型及推理强度由作者在该版本中注明。
+这一估算假设在任何结果揭晓前，从同一店内活动的全部贴纸中等概率抽取一枚。每份奖品须对应一枚不同的中奖贴纸，两个奖品类别不能重复计数。仅凭这一差距，无法断定文章的 25% 指每枚贴纸的中奖概率。
+每张卡有两枚贴纸
+602,490,060 × 2 = 1,204,980,120
+食品奖与即时奖
+135,540,995 + 15,838,729 = 151,379,724
+估算的中奖贴纸占比
+151,379,724 ÷ 1,204,980,120 ≈ 12.56284%
+来源
+分析原文 ¶¶3–6 ↗ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/press/us/2013/business-insider/index.html#p3]
+文章第 2 页 ↗ [https://www.ecthrwatch.org/evidence/business-insider-erroneous-article-2013-07-17/evidence-McDonalds-criminal-RICO-case-2013-07-17-business-insider-article.pdf#page=2]
+举报书 ¶¶334–335 [https://evidence-interim-v001.ecthrwatch.org/rengong-zhineng-fenxi-queren-maidanglao-fanzui/banben/v0005-06/fanzui-jubao/#p334]
+v0002 · JSON [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/release.json]
