@@ -21,7 +21,7 @@ button{background:transparent;color:var(--teal);border:1px solid var(--teal);pad
 button:disabled{opacity:.6;cursor:progress}
 .actions a.primary:hover,button:hover,::file-selector-button:hover{background:#16484c;color:white}
 .block{padding:1.7rem 0 2rem;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:1fr 2.06fr;gap:1.8rem}
-ol{margin:0;padding:0;list-style:none}li{padding:.6rem 0;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:5.1rem 1fr;gap:.6rem}
+.captures time{font:600 .85rem/2.1 ui-monospace,monospace;color:var(--mute)}.captures a{display:inline}.captures li{align-items:baseline}ol{margin:0;padding:0;list-style:none}li{padding:.6rem 0;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:5.1rem 1fr;gap:.6rem}
 li:first-child{padding-top:0}li:last-child{border:0}li a{font:630 .95rem/1.82 var(--sans)}
 details{margin-top:1rem}summary{cursor:pointer;color:var(--teal);font-weight:650}code{font:500 .93rem/1.5 ui-monospace,monospace;overflow-wrap:anywhere}
 .hash{border:1px solid var(--rule);padding:.95rem 1rem;margin:.6rem 0 1rem;display:block;background:#fff;word-break:break-all}
@@ -68,9 +68,15 @@ footer{border:0;padding-bottom:2.5rem}footer span{flex:1 1 22rem}section p:first
 <div class="tools" id="tools" hidden><p class="small"><label for="check">Choose a PDF to compare. Your browser checks it locally. The file stays on your device.</label></p><input id="check" type="file" accept=".pdf,application/pdf"><output id="result" role="status" aria-live="polite"></output></div>
 <p class="small">A match confirms the exact bytes of this redacted version. It cannot establish when the complaint reached the prosecutor or authenticate the underlying posts.</p></div></section>
 <section class="block" id="archives"><div><div class="index">03 &nbsp; / &nbsp; Preserve</div><h2>Archives and copies</h2></div>
-<div><!-- confirmed captures -->
+<div><p>The Internet Archive captured the following files on 1 January 2027. Times are in UTC.</p>
+<ol class="captures">
+<li><time datetime="2027-01-01T13:19:37Z">13:19:37</time><span><a href="https://web.archive.org/web/20270101131937/https://evidence-interim-v001.ecthrwatch.org/evidence/2017-paris-complaint-review/complaint/v1/complaint-2017-01-27.pdf">Archived PDF</a> · <a href="https://web.archive.org/web/20270101131937id_/https://evidence-interim-v001.ecthrwatch.org/evidence/2017-paris-complaint-review/complaint/v1/complaint-2017-01-27.pdf">PDF without the Wayback toolbar</a></span></li>
+<li><time datetime="2027-01-01T13:22:05Z">13:22:05</time><span><a href="https://web.archive.org/web/20270101132205id_/https://evidence-interim-v001.ecthrwatch.org/evidence/2017-paris-complaint-review/complaint/v1/SHA256SUMS.txt">Archived checksum</a></span></li>
+<li><time datetime="2027-01-01T13:22:06Z">13:22:06</time><span><a href="https://web.archive.org/web/20270101132206/https://evidence-interim-v001.ecthrwatch.org/evidence/2017-paris-complaint-review/complaint/index.html">First verification page</a></span></li>
+</ol>
+<p class="small">The archived PDF matched the 1,800,763 bytes of public copy 01 on 1 January 2027. The archived page predates the addition of these links. A <a href="https://raw.githubusercontent.com/ecthrwatch/evidence-interim-v001.ecthrwatch.org/f2af8e881888d27c4d81fc54417153bf37b92a74/evidence/2017-paris-complaint-review/complaint/v1/complaint-2017-01-27.pdf">separate PDF copy</a> is pinned to <a href="https://github.com/ecthrwatch/evidence-interim-v001.ecthrwatch.org/commit/f2af8e881888d27c4d81fc54417153bf37b92a74">the publication commit</a>.</p>
 <p class="actions"><a href="https://web.archive.org/web/*/https://evidence-interim-v001.ecthrwatch.org/evidence/2017-paris-complaint-review/complaint/v1/complaint-2017-01-27.pdf">PDF capture history ↗</a><a href="https://web.archive.org/web/*/https://evidence-interim-v001.ecthrwatch.org/evidence/2017-paris-complaint-review/complaint/">Page capture history ↗</a></p>
-<p class="small">The Wayback Machine calendars list available captures. A calendar link alone does not confirm a capture. Compare any saved PDF with the checksum above.</p>
+<p class="small">To check a later capture, save the PDF from the Wayback Machine and select it under “Check your PDF” above.</p>
 <button type="button" id="offline" hidden>Save a Safari Web Archive</button><output id="saveinfo" role="status" aria-live="polite"></output>
 <details><summary>What does the offline archive contain?</summary><p>The Safari .webarchive file contains the PDF as a single resource. Your browser generates the file after checking its checksum. The Internet Archive maintains its own independent captures.</p></details>
 </div></section>
