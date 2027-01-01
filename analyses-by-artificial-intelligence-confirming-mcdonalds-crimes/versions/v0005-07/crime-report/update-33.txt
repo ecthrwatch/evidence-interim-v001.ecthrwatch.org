@@ -1,0 +1,97 @@
+(1149) ========================= what's below 👇 is from the January 1, 2027 update version 33
+
+(1150) Who examined my complaint on behalf of McDonald’s? On October 21, 2015, Gloria Santona told me she had asked the French team to review the matter and share its findings with her. On October 23, Malcolm Hicks told me he would instruct an outside French lawyer to examine it. His message did not name the lawyer. See paragraphs 128 and 441–448.
+
+(1151) In a statement dated October 24, 2022, I recorded that on January 4, 2016, I had noticed connections from Allen & Overy’s London network and had emailed Gloria Santona, Steve Easterbrook and Malcolm Hicks to ask for the name of their lawyer. I reported receiving no answer. I have since recovered two separate kinds of records bearing on what I described in paragraph 497.
+
+(1152) The first is a Google Analytics report for January 4, 2016, generated on June 14, 2018. The London row for the network domain allenovery.com shows one user, one new user and one session. The copy numbered 000485 reproduces that same observation.
+
+(1153) The second is the Subversion history of two of my websites. On January 4, 2016, at 23:51:23 Beijing time, revision 8 of White-Collar-Criminals.com added a line to the home page. At 23:52:18, revision 4 of Steve-Easterbrook.com added the same line. Both entries carry the log message “allen and overy law firm notice ask them to contact me”.
+
+(1154) Here is what I wrote, with only the email address omitted. “IMPORTANT NOTICE : Allen and Overy law firm : please contact me at [email address omitted] I hope I can to talk to you before I file my case in front of the ECHR.”
+
+(1155) The appeal is absent from the immediately preceding versions of both pages. It is also absent from the revisions dated August 1, 2016, Beijing time. It appears again in the November 22 revision of Steve-Easterbrook.com and the December 8 revision of White-Collar-Criminals.com. A screenshot saved under the date December 25, 2016, shows the appeal beneath the heading “White Collar Criminals”.
+
+(1156) The revision times tell me when the text was saved in Subversion. I cannot establish when the pages went live. The Analytics report gives no hour for the session, and I have yet to confirm its reporting time zone. I cannot say which happened first, whether the visitor saw either page or whether anyone at the firm read my appeal.
+
+(1157) My 2022 account also describes an August 17, 2016 warning about Ireland and another connection I attributed to Allen & Overy. A December screenshot shows “14 (33.33%)” beside the London domain without the column headings. A January 26, 2017 screenshot shows one session under England without the selected period. I cannot count these as separate visits or assign either to the August warning.
+
+(1158) In paragraph 677, “monitoring my activities” was my interpretation. The question I raised in paragraph 501 remains open. Who, if anyone, did Mr. Hicks instruct, for which company, on what date and with what result? Did more than one firm advise the companies concerned? I ask investigators to distinguish the review announced in 2015 from any subsequent representation in litigation and to establish who received the findings.
+
+(1159) I need to correct the quotation in paragraph 645. On January 27, 2017, I addressed a defamation complaint to the Paris public prosecutor concerning a publication of October 29, 2016. This was a separate matter from my complaints about the promotions.
+
+(1160) The reply bearing François Molins’s name displays January 27, 2017, at 22:00. It reads, “Bien reçu. Votre plainte est traitée par la section Presse et libertés AC4”. In English, “Received. Your complaint is being handled by the Press and Liberties section AC4.” The words “on 30/01/2017” in paragraph 645 do not appear in that reply.
+
+(1161) Paragraph 644 gives 20:39 China Standard Time. The original email quoted below the reply displays 13:46 GMT+01:00, or 20:46 in Beijing. The fax cover displays 12:52:03 GMT, or 20:52:03 in Beijing. The reply itself displays no time zone. None of those times establishes when the prosecutor’s office entered the complaint in its register.
+
+(1162) The notice closing the case states that the matter had been time-barred since January 29, 2017. The notice itself is dated February 1. The covering email forwarding it displays March 2, 2017, at 21:42. I have found no support in these documents for the February 2 communication or January 30 registration or acknowledgment described in paragraphs 648–649.
+
+(1163) My concern about the handling of the dates remains. I ask for the original receipt and registration entries, any history of changes, the referral to AC4, any investigative requisitions and the reasons for choosing January 29. What action, if any, took place between the acknowledgment and that date? The discrepancy in my published account cannot by itself establish that an official altered a record or that the limitation period was interrupted.
+
+(1164) Paragraph 666 leaves out the substance of my open letter to François Molins. I addressed him personally because I wanted him to examine a possible conflict of interest. The warning I added on October 4, 2019, says that I had written the text below it several months earlier. The amendment date alone cannot establish when he received the letter.
+
+(1165) I referred to two complaints alleging organized fraud targeting minors. I accused the McDonald’s group, executives, lawyers and a French judicial officer of involvement in fraud or unfair commercial practices. I specifically named Éric Andrieu. These were allegations I wanted the Paris prosecutor to examine.
+
+(1166) I asked Mr. Molins to explain precisely why, as I understood the position of the Paris prosecutor’s office, the conduct I had reported did not constitute an offense. I wrote that, in the absence of a reply before he left that office, I would file a complaint against him alleging passive corruption.
+
+(1167) I cited a press account describing a friendship between Éric Andrieu and Frédéric Péchenard and Philippe Bilger’s commentary on Mr. Molins’s career. I also wrote that I did not know how close Mr. Molins was to either man. The question is who handled my complaints and whether anyone intervened. Neither article answers that question.
+
+(1168) I stressed the trust consumers place in a well-known company and the consequences for minors. I referred to INTERPOL’s general discussion of lottery scams and asked for protected witness status. INTERPOL’s discussion did not address the merits of my case.
+
+(1169) Paragraph 667 does not accurately quote the introduction. I wrote, “Je respecte tous les magistrats intègres, vous inclus car je vous donne, bien entendu, le bénéfice du doute.” I gave Mr. Molins the benefit of the doubt. I also expressly warned him that, if he persisted in the view I described after reading my notice, I would consider him either dangerously incompetent or corrupt. The first statement and the conditional warning must be read together. I have no basis in that passage for attributing any irregularity to unnamed subordinates.
+
+(1170) The six-page notice dated October 24, 2016, records what I reported while the French promotion was under way. On page 5, I wrote that on October 23 only movie downloads remained and that the home page was still urging consumers on October 24 to collect game currency to win a computer. I demanded that the advertising stop immediately. I also raised the delay faced by people requesting game stamps by post.
+
+(1171) The October 28 notice summarized in paragraph 593 was a separate demand. Its opening sentence reads, “Nous vous mettons en demeure de cesser immédiatement vos entraves à la liberté d’expression et à la liberté de réunion.” I demanded that the recipients immediately stop interfering with freedom of expression and assembly.
+
+(1172) I wrote that Google had emailed us about a partial account suspension, that we had called Google and that, according to my account of the call, Google had confirmed McDonald’s involvement. I stated that Google had consented to recording the conversation. The notice establishes what I alleged at the time. The original recording and the platform’s decision records are important for checking that allegation.
+
+(1173) I referred back to the October 24 notice. I explained that our purpose was to warn consumers, including minors. I distinguished restrictions on McDonald’s France’s Facebook page from restrictions on a search engine that I said accounted for 90% of the French market.
+
+(1174) I said we would begin contacting political representatives on Twitter and by email. We had begun replying to UFC-Que Choisir and had contacted the Union Nationale Lycéenne. I quoted its president thanking us and saying the union would continue to denounce McDonald’s practices. I explained that adults were also affected and that some consumers did not know their rights.
+
+(1175) The October 28 notice names Nawfal Trabelsi, Steve Easterbrook, Gloria Santona, Malcolm Hicks, other executives and SCP Le Honsec among the addressees. It lists Cabinet Péchenard and Cabinet Blumberg & Janet for copies. For each recipient, I ask that the transmission, receipt and any instructions that followed be established separately.
+
+(1176) Paragraph 578 calls for a traffic screenshot. The image already follows at paragraph 579. The screen at paragraph 582 says “6 ads disapproved”. My earlier draft recorded a fall from 1,311 users on October 26 to 41 on October 30. The graph at paragraph 585 shows the decline. The daily export is needed to check the exact counts, and the graph cannot tell us who caused the decline.
+
+(1177) At paragraph 614 I summarized an email dated November 9, 2016, at 11:28 China Standard Time. I am quoting here from the passage preserved in my earlier draft. I have yet to locate the original sent email with its full headers. The salutation reads, “Ms. Santona, Mr. Easterbrook, Mr. Hicks,” and the next line reads, “Please make the ongoing Monopoly fraud in France cease now!”
+
+(1178) I complained that the official rules still failed to display after my earlier warnings. I described five lines followed by a blank area and asked how readers could know they had not seen the complete rules. I also recounted my offer to explain the problems to Jean-Noël Penichon and his response. The earlier draft includes an explanatory note of my own within the extract.
+
+(1179) The appeal ends with “Please act now!” The postscript says that I was sending a copy to Nawfal Trabelsi. The draft gives specific names. It does not establish the complete recipient list, whether any lawyer was copied, who opened the message or what action each person took.
+
+(1180) The five values in the last column of the table at paragraph 514 are 71,499,990, 120,000,000, 500,000,000, 800,000,000 and 2,000,000,000. Their sum is 3,491,499,990 M, as in paragraph 513. The figure in paragraph 512 is nine M too high. The table lists 35,149,999 game stamps. These are planned quantities. The table alone cannot establish how many reached consumers.
+
+(1181) The second table values the listed prizes at 59,190,000 M in total. Paragraphs 518–520 compare two amounts of game currency. Their ratio does not tell us how many people actually accumulated enough to claim a particular prize while it was available. I ask for the dated inventory, claim and redemption records for each prize.
+
+(1182) The display reproduced at paragraph 530 is dated October 23, 2016, and shows 96,099 movie downloads remaining. The date in the next image appears in an annotation. Three views saved on October 27 give context to the computer advertisement reproduced at paragraph 533. The date a screen was saved and the date an advertisement was served to a particular customer are separate questions.
+
+(1183) The Orléans post is dated October 20. Its artwork includes “POUR TENTER DE GAGNER UN CADEAU PARMI CEUX DISPONIBLES”, meaning “for a chance to win a gift from among those available”. That qualification belongs alongside the offer. The post is visible in later captures. The Le Petit Bordeaux post is dated October 21, despite a later date in the filename. Continued visibility alone does not establish a new publication or paid placement.
+
+(1184) A further screen dated November 18, 2016, shows zero remaining for FIFA 17 and Fujifilm and 11,738 movie downloads. It records availability on that date. To determine when each item ran out and what was subsequently advertised, I ask for the stock history and the corresponding versions of each advertisement, with their display times.
+
+(1185) At paragraph 548, I relied on my memory of asking Orane El’Khass about the figure of 98%. The November 17, 2016 screenshot preserves the actual question from the France-v-McDonalds.org page. It asks, “vous spéculez... sur quelles preuves concrètes basez-vous ce chiffre?” In English, “You’re speculating... what concrete evidence do you base that figure on?”
+
+(1186) The expanded reply says, “Donc le "98%" est une exagération pour imager .” The qualification is already translated in paragraph 550. The figure was an illustration. It cannot serve as a measured percentage of prizes claimed by employees. What warrants investigation is the account of what colleagues allegedly did after closing at the restaurant where the writer said she worked.
+
+(1187) The exchange also distinguishes cups used in the then-current promotion from rolls used in an earlier edition. It does not identify the distribution method for the French 2011 promotion. To evaluate the report of employee conduct, I ask for corroboration from witnesses and the relevant restaurant’s stock and redemption records.
+
+(1188) I also want to clarify the question left open in paragraph 729. Did I notify Allen & Overy directly about that comment, or did I write to executives and copy someone else? Do dated captures show when the comment became unavailable? My January appeal predates the November exchange. It cannot answer either question. The preserved exchange alone does not establish deletion, who caused it or why.
+
+(1189) The images accompanying paragraphs 598–618 need to be read in the following order. The LinkedIn recommendation is at paragraph 598. The public Twitter conversation dated October 8, 2013, is at paragraph 604. The direct message is at paragraph 607. The comparison of the two biographies appears at paragraph 609. The image at paragraph 610 shows the October 31, 2016 exchange with posts from a suspended account missing.
+
+(1190) The screenshots at paragraphs 625–626 preserve a statement by Mélodie Josset that she had reported my account and my question asking to whom. They leave open the recipient, the reason, any platform decision and any connection with restrictions elsewhere. I ask for the original reports, notices and appeals, with their dates.
+
+(1191) I also need to distinguish two accounts of what someone at SCP Le Honsec is said to have told me. My earlier note concerned whether there were more game stamps than prizes. Paragraph 685 instead discusses more prizes than winners and distribution of the remainder. Those are different propositions. I ask that the full recording, date, speaker and exact question be identified before either version is treated as an admission.
+
+(1192) A public notice dated April 22, 2016, lists 102 entries identified as members of GIE McDonald’s Force. On November 15, 2016, at 15:20, the service certificate records service on that group in Boulogne-Billancourt. The summons names the group and SARL Rosny Drive. It refers to a separate act for Rosny Drive. The April list cannot establish membership in November or service on every member.
+
+(1193) The summons sought €16,487,950 in damages, among other relief. This was a claim. I ask for the court registration, disposition and records showing when the French companies, McDonald’s Corporation, their respective lawyers and auditors learned of it and how each assessed the exposure.
+
+(1194) The November 24, 2016 Twitter notification records a follow by the account @GloriaSantona. I preserved screenshots of messages and a display saying I was blocked. I ask that these records be considered alongside paragraphs 503–504 and 695. They cannot establish who operated the account at the time, which messages were read or whether the summons was reviewed.
+
+(1195) With respect to paragraph 89, I ask investigators to trace particular receipts. Which sales resulted from the conduct I reported? Which restaurant operator received the money? What was subsequently transferred, to whom, through which accounts and on whose instructions? A corporate diagram or a mixed account cannot by itself identify the proceeds of a particular offense or the assets subject to a claim.
+
+(1196) I have also preserved a screenshot of a December 23, 2015 response from the SEC’s Office of the Whistleblower referring to a hotline message that day. The screenshot was saved under a November 30, 2016 filename. On September 20, 2021, an FBI representative in Beijing told me my September 10 contact had been forwarded to him and asked for further information. Those are two distinct contacts.
+
+(1197) For each warning or complaint, I ask the authorities to establish what was received, by whom, what was referred to another office, what records were sought and what decision followed. Where I have not been told the outcome, the absence of a disclosed response leaves the extent of any investigation open.
