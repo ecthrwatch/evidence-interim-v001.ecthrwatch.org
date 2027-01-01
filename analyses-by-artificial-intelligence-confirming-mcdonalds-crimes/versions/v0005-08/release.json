@@ -1,0 +1,51 @@
+{
+  "version": "v0005-08",
+  "previous": "v0005-07",
+  "author": "Vincent Le Corre",
+  "built": "2027-01-01T12:04:15+08:00",
+  "source_commit": "29099b0f7aaae979a95e5bdfab2ae12c1c13d9e6",
+  "base_commit": "2c2dee12edfbbe8027586075b564ae12c3e3900a",
+  "draft": 33,
+  "language": "en",
+  "entrypoints": {
+    "en": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-08/"
+  },
+  "report": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-08/crime-report/",
+  "previous_report": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-07/crime-report/",
+  "update": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-08/crime-report/#p1149",
+  "update_text": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-08/crime-report/update-33.txt",
+  "errata": "https://evidence-interim-v001.ecthrwatch.org/errata/",
+  "corrections": [
+    {
+      "id": "erratum-001",
+      "date": "2027-01-01",
+      "url": "https://evidence-interim-v001.ecthrwatch.org/errata/#erratum-001",
+      "subject": "The January 2017 defamation complaint",
+      "original": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p644",
+      "paragraphs": [
+        644,
+        650
+      ],
+      "corrected_account": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-07/crime-report/#p1159",
+      "corrected_paragraphs": [
+        1159,
+        1163
+      ],
+      "notice": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-08/crime-report/#correction-001",
+      "entry_page_sha256": "f68280d0b2a341638e4fb3e106edef055aae983de093de0d92280cfbc4e650fc"
+    }
+  ],
+  "paragraphs_added": [],
+  "added_count": 0,
+  "numbered_text_unchanged": true,
+  "digests_relative_to": "https://evidence-interim-v001.ecthrwatch.org/",
+  "files": {
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-08/assets/brief-02.css": "776b1edbf3add199d597d030305ba302d8ced5e83fc65396e0907a77f8aa5046",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-08/assets/brief-02.js": "a67f1d7b3db5d938686481fef4c8b42c2b9334f49e7ce5eebc0e8e602c2c3696",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-08/crime-report/index.html": "1c7af614d0a72b3e102218496a4474dba618075efcdd8619be7e1445674a0071",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-08/crime-report/report.txt": "c485d48df48a469a42b04df1d85b7a3b216af979da7b896eb9ac606a3697552e",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-08/crime-report/update-33.txt": "73baf01bcaa4b11069472fbe41dcbaf63266efb312b990953dadd657ee5baa39",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-08/index.html": "c7a7b5d8c44df1325ddb05ee514f4a55087de02bd822e3728ece2fec92ed435e",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-08/review-en.txt": "958a099ef95a104de417cb7118e3ecc367ee85ab000e8d5597403f7eeda54715"
+  }
+}

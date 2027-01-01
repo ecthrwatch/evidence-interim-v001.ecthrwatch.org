@@ -1,0 +1,67 @@
+v0005-08 · en · 2027-01-01T12:04:15+08:00
+https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-08/
+Git 29099b0f7aaae979a95e5bdfab2ae12c1c13d9e6
+Draft 33 · English report update
+https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/reviews.json
+
+The McDonald’s case
+Investigative Report
+Vincent Le Corre examines how McDonald’s presented the chances of winning, what the evidence shows and how the company responded to his complaints.
+Read the report
+Crimes Allegedly Committed by McDonald’s Corporation and Its Suspected Accomplices
+[https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-08/crime-report/]
+Draft 33
+January 1, 2027 update [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-08/crime-report/#p1149]
+Errata [https://evidence-interim-v001.ecthrwatch.org/errata/]
+English
+AI analyses
+United States  ·  2011  ·  Television commercial
+LeBron James and the “1 in 4” claim [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/]
+Watch the commercial  ·  0:31 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/#commercial]
+[https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/#commercial]
+Facts & documents
+The ad shows one peel. The fine print refers to two game pieces, each with two stamps.
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/facts/]
+Mathematics
+Two pieces contain four stamps. That count alone cannot establish the chance of winning on one peel.
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/math/]
+Law
+The fine print qualifies the headline. Its visibility at normal speed matters to the ad’s overall impression.
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/law/]
+Mathematics & law
+The ad supports a per-stamp reading. A contradiction with the 2011 rules remains unverified.
+→ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/combined/]
+Compare reviews [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/reviews/]
+Transcript record [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/record/]
+Verify with your own AI [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/us/2011/check/]
+AI-assisted working analyses can contain errors. Each finding links to its reasoning, sources and limits.
+France · 2011
+McDonald’s Monopoly
+Instant Win · The “1 in 4” claim
+Analysis pending
+Did the McDrive display promise a one-in-four chance on each game stamp? How did that compare with the actual proportion of instant-winning stamps in France?
+Draft 27 · ¶¶281–288 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p281]
+French rules · Art. 3.1 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index.html#a3-1]
+Collect to Win · Rare property stamps
+Analysis pending
+Did the promotion suggest that all property stamps were equally common? What did the rules disclose about the stamps needed to complete a set?
+Draft 27 · ¶¶419–423 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p419]
+French rules · Art. 3.2 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/monopoly/fr/2011/rules/index.html#a3-2]
+Other analyses
+Business Insider · US, 2013
+Conditional estimate
+The figures imply about 12.56% per stamp under the stated assumptions. The article gives 25% without specifying the unit.
+Archived analysis · v0002 · 2026-12-29 · GPT-6.3 Astra · Max
+Model and effort reported by the author for this edition.
+The estimate assumes one stamp drawn uniformly from the same in-store pool before any result is known. Each listed prize must correspond to a distinct winning stamp, with no overlap between categories. The difference alone cannot establish that the article meant 25% per stamp.
+Two stamps per piece
+602,490,060 × 2 = 1,204,980,120
+Food and instant prizes
+135,540,995 + 15,838,729 = 151,379,724
+Estimated share of winning stamps
+151,379,724 ÷ 1,204,980,120 ≈ 12.56284%
+Sources
+Analysis ¶¶3–6 ↗ [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/press/us/2013/business-insider/index.html#p3]
+Article, page 2 ↗ [https://www.ecthrwatch.org/evidence/business-insider-erroneous-article-2013-07-17/evidence-McDonalds-criminal-RICO-case-2013-07-17-business-insider-article.pdf#page=2]
+Report ¶¶334–335 [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p334]
+v0002 · JSON [https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0002/release.json]
