@@ -1,0 +1,91 @@
+{
+  "version": "v0005-09",
+  "previous": "v0005-08",
+  "author": "Vincent Le Corre",
+  "built": "2027-01-01T15:14:04+08:00",
+  "source_commit": "ff78428c6950ef0e461b110115c3f373783f2769",
+  "base_commit": "bcb3ff326adedf2141694b65f9596fff7d68c3b8",
+  "draft": 33,
+  "language": "en",
+  "entrypoints": {
+    "en": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-09/"
+  },
+  "report": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-09/crime-report/",
+  "previous_report": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-08/crime-report/",
+  "update": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-09/crime-report/#p1149",
+  "update_text": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-09/crime-report/update-33.txt",
+  "errata": "https://evidence-interim-v001.ecthrwatch.org/errata/",
+  "corrections": [
+    {
+      "id": "erratum-001",
+      "date": "2027-01-01",
+      "url": "https://evidence-interim-v001.ecthrwatch.org/errata/#erratum-001",
+      "subject": "The January 2017 defamation complaint",
+      "original": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/#p644",
+      "paragraphs": [
+        644,
+        650
+      ],
+      "corrected_account": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-09/crime-report/#p1159",
+      "corrected_paragraphs": [
+        1159,
+        1163
+      ],
+      "notice": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-09/crime-report/#correction-001",
+      "entry_page_sha256": "f8b0cc88f718bfcef8b0e5d1ae7e4a5aa12df72c183c46b410fb47367128671c",
+      "numbering_source": "https://evidence-interim-v001.ecthrwatch.org/evidence/2026-11-12-igj-iggn-lyhanna/index-en.html#note-114",
+      "revised_paragraphs": [
+        644,
+        645,
+        646,
+        647,
+        648,
+        649,
+        650,
+        651,
+        654,
+        1159,
+        1160,
+        1161,
+        1162,
+        1163
+      ]
+    }
+  ],
+  "paragraphs_added": [],
+  "added_count": 0,
+  "numbered_text_unchanged": false,
+  "digests_relative_to": "https://evidence-interim-v001.ecthrwatch.org/",
+  "files": {
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-09/assets/brief-02.css": "776b1edbf3add199d597d030305ba302d8ced5e83fc65396e0907a77f8aa5046",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-09/assets/brief-02.js": "a67f1d7b3db5d938686481fef4c8b42c2b9334f49e7ce5eebc0e8e602c2c3696",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-09/crime-report/index.html": "dfabb7be8b7dbd14972afe36ee65a7dbd17c05e89f7ab5e6f58aa83e96eb0930",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-09/crime-report/report.txt": "e82d1264fb193f59015c53075a1545d32eb1b6aeda227bf5a942e74711d8d9f5",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-09/crime-report/update-33.txt": "df3b2202fe4c1efd73050588da1dc6b30f58d07c048623037cd5c4a4967024c5",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-09/index.html": "ff3f42bd51d4f559b189cbf7bde34abad2851a5c8aa4ada94647da1316bb832c",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-09/review-en.txt": "4ce6f0ce904f4a378941bec6d40f8a5737ee00379cd8cde2f035af786753a051"
+  },
+  "paragraphs_revised": [
+    644,
+    645,
+    646,
+    647,
+    648,
+    649,
+    650,
+    651,
+    654,
+    1159,
+    1160,
+    1161,
+    1162,
+    1163
+  ],
+  "supporting_files": {
+    "evidence/2026-11-12-igj-iggn-lyhanna/IGJ-IGGN-2026-p46.jpg": "05f05cdf8c5798ce27490c551a1a1279dbf6354e9033419e1741efd58427556f",
+    "evidence/2026-11-12-igj-iggn-lyhanna/index-en.html": "45fcd42f034336533e0cb897413f20e98c432bbc68474d692aa4f0f0de5733ee",
+    "evidence/2026-11-12-igj-iggn-lyhanna/index-zh.html": "5f05f58a3041ddf49efa36c727b5cd526f1fa8fdb8e4a2e7621f62928746d848",
+    "evidence/2026-11-12-igj-iggn-lyhanna/index.html": "72a30253517756215826bf166886e1a55af728c7c33bb0eb892caf23cfe5cc63",
+    "evidence/2026-11-12-igj-iggn-lyhanna/rapport_lyhanna.pdf": "2e2445d7d7cf477fc39514b8022f8ec770148b97dc8c59b47766b63aa7292a5e"
+  }
+}
