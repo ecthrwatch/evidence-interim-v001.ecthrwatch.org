@@ -1,0 +1,32 @@
+{
+  "version": "v0005-07",
+  "previous": "v0005-06",
+  "author": "Vincent Le Corre",
+  "built": "2027-01-01T11:27:27+08:00",
+  "source_commit": "d9673eb3568a8ed4bba346214a964205eebe4549",
+  "base_commit": "b6d4a7322504ef1ed1c24b1658d7b1ec4e1f734d",
+  "draft": 33,
+  "language": "en",
+  "entrypoints": {
+    "en": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-07/"
+  },
+  "report": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-07/crime-report/",
+  "previous_report": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-06/crime-report/",
+  "update": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-07/crime-report/#p1149",
+  "update_text": "https://evidence-interim-v001.ecthrwatch.org/analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-07/crime-report/update-33.txt",
+  "paragraphs_added": [
+    1149,
+    1197
+  ],
+  "added_count": 49,
+  "digests_relative_to": "https://evidence-interim-v001.ecthrwatch.org/",
+  "files": {
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-07/assets/brief-02.css": "776b1edbf3add199d597d030305ba302d8ced5e83fc65396e0907a77f8aa5046",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-07/assets/brief-02.js": "a67f1d7b3db5d938686481fef4c8b42c2b9334f49e7ce5eebc0e8e602c2c3696",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-07/crime-report/index.html": "b4a96915eab657c8ef10e3810decdcbc33d70f4a1b8b03ce4c7eca5071e93a07",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-07/crime-report/report.txt": "48b539d0b69ff7dbd180b5005b66b73ed0a0c2d1d36ff513dcf341bc268e9ba7",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-07/crime-report/update-33.txt": "73baf01bcaa4b11069472fbe41dcbaf63266efb312b990953dadd657ee5baa39",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-07/index.html": "c5125bbb4771fdd31f24e848427c738f19451e53348c98968432ceb3fdf0357d",
+    "analyses-by-artificial-intelligence-confirming-mcdonalds-crimes/versions/v0005-07/review-en.txt": "2c58a427b844bce6a2ec7ffbc1127c668e0b6f6e9d4a1683bb0ab063f69d454d"
+  }
+}

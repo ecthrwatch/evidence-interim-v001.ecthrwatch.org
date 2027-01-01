@@ -96,6 +96,11 @@ function reportEditionTools(language = 'en') {
       replace('<meta name="description" content="' + former + '">',
         '<meta name="description" content="' + approved.heading + '">');
     }
+    // A newly frozen report can already use the current investigative title.
+    if (h1 && h1[2] === reportTitles[language].heading &&
+        originalTitle === reportTitles[language].title + ' · ' + version + ' · ECTHRwatch') {
+      title = reportTitles[language].title;
+    }
     const description = html.match(/<meta name="description" content="([^"]+)">/)[1];
     const attr = s => s.replace(/"/g, '&quot;');
     replace(canonical, '<link rel="canonical" href="' + current + '">\n' +
@@ -105,7 +110,14 @@ function reportEditionTools(language = 'en') {
       '"><meta name="twitter:description" content="' + attr(description) + '">');
     // Switch languages between latest reports. The text and numbered citations stay fixed.
     for (const [tag, entry] of Object.entries(reportRoutes)) {
-      const from = edition(entry, version) + entry.report;
+      // An English-only update still offers the last released translations.
+      const prefix = '<link rel="alternate" hreflang="' + tag + '" href="';
+      const from = source.split(prefix)[1]?.split('"')[0];
+      const root = base + entry.section + entry.versions;
+      const sibling = from?.slice(root.length).split('/')[0];
+      check(/^v[0-9]{4,}(?:-[0-9]+)*$/.test(sibling) &&
+        from === edition(entry, sibling) + entry.report &&
+        (tag !== language || sibling === version), 'Fixed report language link');
       const to = base + entry.slug;
       replace('hreflang="' + tag + '" href="' + from + '"', 'hreflang="' + tag + '" href="' + to + '"');
       const attrs = ' hreflang="' + tag + '" lang="' + tag + '"';
