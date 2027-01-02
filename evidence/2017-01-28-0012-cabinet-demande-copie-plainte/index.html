@@ -102,58 +102,112 @@ article,.message.thread{break-inside:auto}
 .message .part{orphans:2;widows:2}
 .message,.signature,.mask,.rouge{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
-</style><link rel="canonical" href="https://evidence-interim-v001.ecthrwatch.org/evidence/2017-01-28-0012-cabinet-demande-copie-plainte/index.html"><link rel="alternate" hreflang="fr" href="https://evidence-interim-v001.ecthrwatch.org/evidence/2017-01-28-0012-cabinet-demande-copie-plainte/index.html"><link rel="alternate" hreflang="en" href="https://evidence-interim-v001.ecthrwatch.org/evidence/2017-01-28-0012-cabinet-demande-copie-plainte/index-en.html"><link rel="alternate" hreflang="zh-Hans" href="https://evidence-interim-v001.ecthrwatch.org/evidence/2017-01-28-0012-cabinet-demande-copie-plainte/index-zh.html"><style>.reader-tools,.downloads{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.7rem 1rem;margin:.95rem 0 1.25rem}
-.reader-tools+ .eyebrow{margin-top:2.15rem}
-.reader-options{display:inline-flex;align-items:center;border-radius:2rem;background:var(--pale);padding:3px;border:1px solid var(--rule);gap:1px;max-width:100%}
-.reader-options :is(a,button),.downloads a{display:inline-flex;align-items:center;justify-content:center;gap:.4em;margin:0;min-height:2.25rem;color:var(--teal);background:transparent;font:600 .89rem/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;text-decoration:none;cursor:pointer;padding:.45rem .86rem;border:0;border-radius:2rem;white-space:nowrap}
-.reader-options :is(a,button):hover,.downloads a:hover{text-decoration:underline;text-underline-offset:.22em}
-.reader-options button:focus-visible{outline:3px solid var(--rust);outline-offset:.17rem}
-.reader-options :is([aria-current=page],[aria-pressed=true]),.downloads .save{color:var(--paper);background:var(--teal)}
-.reader-options svg,.downloads svg{height:1.05rem;width:1.05rem;flex:none;stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
-.reader-options[hidden]{display:none}
-.downloads{justify-content:flex-start;gap:.7rem;margin:1.2rem 0 .6rem}
-.downloads a{border-radius:.5rem;border:1px solid var(--rule);min-height:2.75rem;padding:.56rem .92rem}
-.downloads a.save{border-color:var(--teal)}
-.pdf-details{color:var(--muted);font-size:.9rem;line-height:1.5;margin:.15rem 0 1.7rem;overflow-wrap:anywhere}
-.pdf-details summary{cursor:pointer;color:var(--teal);font-weight:600}
-.pdf-details code{display:block;margin-top:.5rem}
-.pdf-details p{margin:.2rem 0}
-@media(max-width:43rem){.reader-tools{gap:.55rem}.reader-options :is(a,button){font-size:.88rem;min-height:2.35rem;padding:.5rem .68rem}.downloads{gap:.45rem}.downloads a{font-size:.88rem;padding-inline:.72rem}}
-@media(max-width:22rem){.reader-options :is(a,button){padding:.4rem .58rem}.reader-options svg{display:none}}
-@media print{.reader-tools,.downloads,.pdf-details{display:none!important}}
-</style><script>(() => {
- const key='ecthrwatch.appearance', local=location.protocol==='file:';
- const valid=x=>['light','dark','auto'].includes(x)?x:'auto';
- const media='screen and (prefers-color-scheme: dark)';
- let selected='auto';
- try {selected=valid(localStorage.getItem(key))} catch {}
- if(local){const p=new URLSearchParams(location.search);if(p.has('appearance')) selected=valid(p.get('appearance'))}
- function apply(mode){
-  selected=valid(mode);
-  document.documentElement.dataset.theme=selected;
-  for(const el of document.querySelectorAll('style.dark-rules')) el.media=selected==='auto'?media:selected==='dark'?'screen':'not all';
-  for(const el of document.querySelectorAll('[data-mode]')) el.setAttribute('aria-pressed',String(el.dataset.mode===selected));
-  if(local) for(const a of document.querySelectorAll('a[hreflang]')){
-   const url=new URL(a.href,location.href);
-   if(url.protocol==='file:'){url.searchParams.set('appearance',selected);a.href=url.href}
+</style><link rel="canonical" href="https://evidence-interim-v001.ecthrwatch.org/evidence/2017-01-28-0012-cabinet-demande-copie-plainte/index.html"><link rel="alternate" hreflang="fr" href="https://evidence-interim-v001.ecthrwatch.org/evidence/2017-01-28-0012-cabinet-demande-copie-plainte/index.html"><link rel="alternate" hreflang="en" href="https://evidence-interim-v001.ecthrwatch.org/evidence/2017-01-28-0012-cabinet-demande-copie-plainte/index-en.html"><link rel="alternate" hreflang="zh-Hans" href="https://evidence-interim-v001.ecthrwatch.org/evidence/2017-01-28-0012-cabinet-demande-copie-plainte/index-zh.html">
+<link rel="stylesheet" href="../../assets/correspondence-report-01.css">
+<script>
+(() => {
+  'use strict';
+  const key = 'ecthrwatch.appearance';
+  const root = document.documentElement;
+  const local = location.protocol === 'file:';
+  const valid = value => ['light', 'dark'].includes(value) ? value : 'auto';
+  function apply(value) {
+    const mode = valid(value);
+    root.dataset.theme = mode;
+    for (const rules of document.querySelectorAll('style.dark-rules')) {
+      rules.media = mode === 'auto' ? 'screen and (prefers-color-scheme: dark)' : mode === 'dark' ? 'screen' : 'not all';
+    }
+    for (const button of document.querySelectorAll('#theme button')) {
+      button.setAttribute('aria-pressed', String(button.dataset.theme === mode));
+    }
+    if (local) {
+      for (const a of document.querySelectorAll('a[hreflang]')) {
+        const url = new URL(a.href, location.href);
+        if (url.protocol === 'file:') {
+          url.searchParams.set('appearance',mode);
+          a.href = url.href;
+        }
+      }
+    }
   }
- }
- apply(selected);
- document.addEventListener('DOMContentLoaded',()=>{
-  const group=document.querySelector('#appearance');
-  for(const el of group.querySelectorAll('button')) el.addEventListener('click',()=>{
-    apply(el.dataset.mode);
-    try{localStorage.setItem(key,selected)}catch{}
-    if(local)try{const u=new URL(location.href);u.searchParams.set('appearance',selected);history.replaceState(null,'',u)}catch{}
+  function restore() {
+    let saved = root.dataset.theme;
+    try { saved = localStorage.getItem(key); } catch {}
+    if (local) saved = new URL(location.href).searchParams.get('appearance') || saved;
+    apply(saved);
+  }
+  restore();
+  document.addEventListener('DOMContentLoaded', () => {
+    const menu = document.querySelector('.languages');
+    const theme = document.getElementById('theme');
+    for (const button of theme.querySelectorAll('button')) {
+      button.addEventListener('click', () => {
+        const mode = button.dataset.theme;
+        apply(mode);
+        try { localStorage.setItem(key, mode); } catch {}
+        if (local) try {
+          const url = new URL(location.href);
+          url.searchParams.set('appearance', mode);
+          history.replaceState(null, '', url);
+        } catch {}
+      });
+    }
+    apply(root.dataset.theme);
+    theme.hidden = false;
+    document.addEventListener('click', e => { if (!menu.contains(e.target)) menu.open = false; });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && menu.open) { menu.open = false; menu.querySelector('summary').focus(); }
+    });
+    menu.addEventListener('focusout', e => { if (e.relatedTarget && !menu.contains(e.relatedTarget)) menu.open = false; });
   });
-  apply(selected);group.hidden=false;
- });
- window.addEventListener('storage',e=>{if(e.key===key||e.key===null)apply(e.newValue)});
+  window.addEventListener('pageshow', restore);
+  window.addEventListener('storage', e => { if (e.key === key || e.key === null) apply(e.newValue); });
 })();
-</script></head>
-<body><main><header><strong>ECTHRwatch</strong><a href="../../fr/index.html#cabinet-demande-copie-plainte-2017-01-28">← Chronologie des faits et lettres ouvertes</a></header><div class="reader-tools"><nav class="reader-options" aria-label="Langue"><a href="index.html" lang="fr" hreflang="fr" aria-current="page">Français</a><a href="index-en.html" lang="en" hreflang="en">English</a><a href="index-zh.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></nav><div class="reader-options" id="appearance" role="group" hidden aria-label="Apparence"><button type="button" data-mode="auto" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12a7 7 0 1 1-14 0 7 7 0 0 1 14 0M12 5v14M12 5a7 7 0 0 1 0 14Z" fill="currentColor" fill-rule="evenodd"/></svg>Auto</button><button type="button" data-mode="light" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>Clair</button><button type="button" data-mode="dark" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14a9 9 0 0 1-10.6-11 9 9 0 1 0 10.6 11Z"/></svg>Sombre</button></div></div>
-<p class="eyebrow">27 janvier à Paris · 28 janvier 2017 à Shanghai · Cabinet Blumberg &amp; Janet</p>
-<h1>Le cabinet Blumberg &amp; Janet demande une copie de la plainte</h1><p class="intro">Le cabinet indique ne pas avoir été mis en copie de la plainte adressée au procureur et demande à Vincent Le Corre de la lui transmettre.</p>
+</script>
+</head>
+<body class="index revision04 v05 correspondence">
+<header class="masthead"><div class="page bar">
+    <a class="brand" href="../../fr/index.html" aria-label="Accueil ECTHRwatch" title="Accueil ECTHRwatch">ECTHR<span>watch</span></a>
+    <div class="controls"><details class="languages"><summary>Français</summary><div><a href="index-en.html" hreflang="en" lang="en">English</a><a href="index.html" hreflang="fr" lang="fr" aria-current="page">Français</a><a href="index-zh.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></div></details>
+    <fieldset id="theme" hidden><legend>Apparence</legend><button type="button" data-theme="light">Clair</button><button type="button" data-theme="dark">Sombre</button><button type="button" data-theme="auto">Auto</button></fieldset></div>
+    </div></header>
+<main class="page">
+<div class="opening"><svg class="engraving" viewBox="0 0 210 202" fill="none" stroke="currentColor"
+         stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="white"/>
+          <stop offset=".62" stop-color="white"/>
+          <stop offset="1" stop-color="black"/>
+        </linearGradient>
+        <mask id="shaft"><rect width="210" height="202" fill="url(#fade)"/></mask>
+        <g id="flute">
+          <path d="M0 201V98a6 6 0 0 1 12 0v103"/>
+          <path d="M2.5 201V99q0-5 4.5-5" stroke-width=".85"/>
+        </g>
+        <g id="side">
+          <path d="M48 80C28 86 12 71 12 54c0-16 12-28 28-28h65M105 30H41C26 30 16 40 16 54a24 24 0 0 0 30 23"/>
+          <path d="M40 26c14 0 29 11 29 28 0 13-10 23-23 23a21 21 0 1 1 0-42c12 0 20 9 20 18 0 11-9 20-20 20a17 17 0 0 1 0-34c9 0 16 6 16 14a14 14 0 1 1-28 0 12 12 0 0 1 24 0 10 10 0 1 1-20 0 8 8 0 1 1 16 0"/>
+          <circle cx="49" cy="53" r="4.5"/>
+          <circle cx="49" cy="53" r="1" fill="currentColor"/>
+          <path d="M20 54q0-19 20-21M23 54q0-12 11-17M16 61l-3-2m4 6-3-1m6 5-4-1m7 4-4-1m7 3-3 1m8 1-3 2m8-1-3 2m8-1-2 2" stroke-width=".8"/>
+          <path d="M56 30q6 7 13 7h36m-44-7q3 4 10 4h34M67 43h38M69 48h36M69 51h36M69 60h36M66 64h39M60 70h45M55 75h50"/>
+          <path d="M72 52q5 13 10 0m2 0q5 13 10 0m2 0q5 13 9 0M71 39l2 2m3-2 2 2m3-2 2 2m3-2 2 2m3-2 2 2m3-2 2 2m3-2 2 2M68 67h37" stroke-width=".92"/>
+        </g>
+      </defs>
+      <g mask="url(#shaft)">
+        <path d="M55 87l-4 114m104-114 4 114M58 91l-3 110m97-110 3 110"/>
+        <use href="#flute" x="60"/><use href="#flute" x="73"/><use href="#flute" x="86"/>
+        <use href="#flute" x="99"/><use href="#flute" x="112"/><use href="#flute" x="125"/><use href="#flute" x="138"/>
+      </g>
+      <path d="M4 8h202v6H4zM7 11h196M9 14l6 7h180l6-7M15 21v5h180v-5M17 18h176M20 23.5h170"/>
+      <use href="#side"/><use href="#side" transform="translate(210 0) scale(-1 1)"/>
+      <path d="M49 79q-5 2 0 5h112q5-3 0-5H49zM53 84v4h104v-4M51 81.5h108M58 86h94"/>
+    </svg>
+<div><div class="eyebrow">27 janvier à Paris · 28 janvier 2017 à Shanghai · Cabinet Blumberg &amp; Janet</div>
+<h1>Le cabinet Blumberg &amp; Janet demande une copie de la plainte</h1>
+<p class="intro">Le cabinet indique ne pas avoir été mis en copie de la plainte adressée au procureur et demande à Vincent Le Corre de la lui transmettre.</p></div></div>
+<div class="pathway"><a href="../../fr/index.html#cabinet-demande-copie-plainte-2017-01-28">← Chronologie des faits et lettres ouvertes</a></div>
 <div class="horaires"><table aria-describedby="repere"><caption>Horaires du courriel</caption><thead><tr><th scope="col">Étape</th><th scope="col">Paris<small>UTC+01:00</small></th><th scope="col">Shanghai<small>UTC+08:00</small></th></tr></thead>
 <tbody><tr><th scope="row">Envoi indiqué par le champ « Date »</th><td><time datetime="2017-01-27T17:12:46+01:00"><span class="when">27 janvier</span>17:12:46</time></td><td><time datetime="2017-01-28T00:12:46+08:00"><span class="when">28 janvier</span>00:12:46</time></td></tr>
 <tr><th scope="row">Réception par le serveur de Gmail</th><td><time datetime="2017-01-27T17:12:47+01:00"><span class="when">27 janvier</span>17:12:47</time></td><td><time datetime="2017-01-28T00:12:47+08:00"><span class="when">28 janvier</span>00:12:47</time></td></tr></tbody></table><p id="repere">Le message porte la date du vendredi 27 janvier à Paris. À Shanghai, où vivait Vincent Le Corre, il était déjà samedi. Le serveur de réception a enregistré le courriel une seconde après l’heure indiquée pour l’envoi.</p></div>
