@@ -88,12 +88,12 @@ nav.suite{display:flex;gap:1rem;justify-content:space-between;margin:2rem 0 1rem
 .thread .partners{grid-template-columns:minmax(0,1fr)}
 .horaires td,.horaires th,.message,.tools,.piece,.suite a{overflow-wrap:anywhere}
 }
-@media screen and (prefers-color-scheme:dark){
+</style><style class="dark-rules" media="screen and (prefers-color-scheme: dark)">
 :root{color-scheme:dark;--paper:#101a20;--corps:#17282f;--ink:#f1f5f5;--teal:#8cddd1;--muted:#bccdd3;--rust:#ffb291;--rule:#48636a;--pale:#20373b;--rouge:#ff9283;--bleu:#9ec5ff;--cabinet:#9fded9;--citation:#7ca4b0}
 article,.piece,.pj,.feuille,.lettre,.texte{background:var(--corps)}
 .addr,.message blockquote{color:#d1dee5}
 .mask{outline:1px solid #8b9a9f;outline-offset:0}
-}
+</style><style>
 @media print{
 body,article,.message{background:white;color:#111}
 article,.message.thread{break-inside:auto}
@@ -102,14 +102,62 @@ article,.message.thread{break-inside:auto}
 .message .part{orphans:2;widows:2}
 .message,.signature,.mask,.rouge{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
-</style></head>
-<body><main><header><strong>ECTHRwatch</strong><a href="../../fr/index.html#cabinet-demande-copie-plainte-2017-01-28">← Chronologie des faits et lettres ouvertes</a></header>
+</style><link rel="canonical" href="https://evidence-interim-v001.ecthrwatch.org/evidence/2017-01-28-0012-cabinet-demande-copie-plainte/index.html"><link rel="alternate" hreflang="fr" href="https://evidence-interim-v001.ecthrwatch.org/evidence/2017-01-28-0012-cabinet-demande-copie-plainte/index.html"><link rel="alternate" hreflang="en" href="https://evidence-interim-v001.ecthrwatch.org/evidence/2017-01-28-0012-cabinet-demande-copie-plainte/index-en.html"><link rel="alternate" hreflang="zh-Hans" href="https://evidence-interim-v001.ecthrwatch.org/evidence/2017-01-28-0012-cabinet-demande-copie-plainte/index-zh.html"><style>.reader-tools,.downloads{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.7rem 1rem;margin:.95rem 0 1.25rem}
+.reader-tools+ .eyebrow{margin-top:2.15rem}
+.reader-options{display:inline-flex;align-items:center;border-radius:2rem;background:var(--pale);padding:3px;border:1px solid var(--rule);gap:1px;max-width:100%}
+.reader-options :is(a,button),.downloads a{display:inline-flex;align-items:center;justify-content:center;gap:.4em;margin:0;min-height:2.25rem;color:var(--teal);background:transparent;font:600 .89rem/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;text-decoration:none;cursor:pointer;padding:.45rem .86rem;border:0;border-radius:2rem;white-space:nowrap}
+.reader-options :is(a,button):hover,.downloads a:hover{text-decoration:underline;text-underline-offset:.22em}
+.reader-options button:focus-visible{outline:3px solid var(--rust);outline-offset:.17rem}
+.reader-options :is([aria-current=page],[aria-pressed=true]),.downloads .save{color:var(--paper);background:var(--teal)}
+.reader-options svg,.downloads svg{height:1.05rem;width:1.05rem;flex:none;stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+.reader-options[hidden]{display:none}
+.downloads{justify-content:flex-start;gap:.7rem;margin:1.2rem 0 .6rem}
+.downloads a{border-radius:.5rem;border:1px solid var(--rule);min-height:2.75rem;padding:.56rem .92rem}
+.downloads a.save{border-color:var(--teal)}
+.pdf-details{color:var(--muted);font-size:.9rem;line-height:1.5;margin:.15rem 0 1.7rem;overflow-wrap:anywhere}
+.pdf-details summary{cursor:pointer;color:var(--teal);font-weight:600}
+.pdf-details code{display:block;margin-top:.5rem}
+.pdf-details p{margin:.2rem 0}
+@media(max-width:43rem){.reader-tools{gap:.55rem}.reader-options :is(a,button){font-size:.88rem;min-height:2.35rem;padding:.5rem .68rem}.downloads{gap:.45rem}.downloads a{font-size:.88rem;padding-inline:.72rem}}
+@media(max-width:22rem){.reader-options :is(a,button){padding:.4rem .58rem}.reader-options svg{display:none}}
+@media print{.reader-tools,.downloads,.pdf-details{display:none!important}}
+</style><script>(() => {
+ const key='ecthrwatch.appearance', local=location.protocol==='file:';
+ const valid=x=>['light','dark','auto'].includes(x)?x:'auto';
+ const media='screen and (prefers-color-scheme: dark)';
+ let selected='auto';
+ try {selected=valid(localStorage.getItem(key))} catch {}
+ if(local){const p=new URLSearchParams(location.search);if(p.has('appearance')) selected=valid(p.get('appearance'))}
+ function apply(mode){
+  selected=valid(mode);
+  document.documentElement.dataset.theme=selected;
+  for(const el of document.querySelectorAll('style.dark-rules')) el.media=selected==='auto'?media:selected==='dark'?'screen':'not all';
+  for(const el of document.querySelectorAll('[data-mode]')) el.setAttribute('aria-pressed',String(el.dataset.mode===selected));
+  if(local) for(const a of document.querySelectorAll('a[hreflang]')){
+   const url=new URL(a.href,location.href);
+   if(url.protocol==='file:'){url.searchParams.set('appearance',selected);a.href=url.href}
+  }
+ }
+ apply(selected);
+ document.addEventListener('DOMContentLoaded',()=>{
+  const group=document.querySelector('#appearance');
+  for(const el of group.querySelectorAll('button')) el.addEventListener('click',()=>{
+    apply(el.dataset.mode);
+    try{localStorage.setItem(key,selected)}catch{}
+    if(local)try{const u=new URL(location.href);u.searchParams.set('appearance',selected);history.replaceState(null,'',u)}catch{}
+  });
+  apply(selected);group.hidden=false;
+ });
+ window.addEventListener('storage',e=>{if(e.key===key||e.key===null)apply(e.newValue)});
+})();
+</script></head>
+<body><main><header><strong>ECTHRwatch</strong><a href="../../fr/index.html#cabinet-demande-copie-plainte-2017-01-28">← Chronologie des faits et lettres ouvertes</a></header><div class="reader-tools"><nav class="reader-options" aria-label="Langue"><a href="index.html" lang="fr" hreflang="fr" aria-current="page">Français</a><a href="index-en.html" lang="en" hreflang="en">English</a><a href="index-zh.html" lang="zh-Hans" hreflang="zh-Hans">简体中文</a></nav><div class="reader-options" id="appearance" role="group" hidden aria-label="Apparence"><button type="button" data-mode="auto" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12a7 7 0 1 1-14 0 7 7 0 0 1 14 0M12 5v14M12 5a7 7 0 0 1 0 14Z" fill="currentColor" fill-rule="evenodd"/></svg>Auto</button><button type="button" data-mode="light" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 12a4 4 0 1 1-8 0 4 4 0 0 1 8 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>Clair</button><button type="button" data-mode="dark" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14a9 9 0 0 1-10.6-11 9 9 0 1 0 10.6 11Z"/></svg>Sombre</button></div></div>
 <p class="eyebrow">27 janvier à Paris · 28 janvier 2017 à Shanghai · Cabinet Blumberg &amp; Janet</p>
 <h1>Le cabinet Blumberg &amp; Janet demande une copie de la plainte</h1><p class="intro">Le cabinet indique ne pas avoir été mis en copie de la plainte adressée au procureur et demande à Vincent Le Corre de la lui transmettre.</p>
 <div class="horaires"><table aria-describedby="repere"><caption>Horaires du courriel</caption><thead><tr><th scope="col">Étape</th><th scope="col">Paris<small>UTC+01:00</small></th><th scope="col">Shanghai<small>UTC+08:00</small></th></tr></thead>
 <tbody><tr><th scope="row">Envoi indiqué par le champ « Date »</th><td><time datetime="2017-01-27T17:12:46+01:00"><span class="when">27 janvier</span>17:12:46</time></td><td><time datetime="2017-01-28T00:12:46+08:00"><span class="when">28 janvier</span>00:12:46</time></td></tr>
 <tr><th scope="row">Réception par le serveur de Gmail</th><td><time datetime="2017-01-27T17:12:47+01:00"><span class="when">27 janvier</span>17:12:47</time></td><td><time datetime="2017-01-28T00:12:47+08:00"><span class="when">28 janvier</span>00:12:47</time></td></tr></tbody></table><p id="repere">Le message porte la date du vendredi 27 janvier à Paris. À Shanghai, où vivait Vincent Le Corre, il était déjà samedi. Le serveur de réception a enregistré le courriel une seconde après l’heure indiquée pour l’envoi.</p></div>
-<nav class="tools" aria-label="Copie du courriel"><span><a href="01-courriel-caviarde.pdf" type="application/pdf">Voir le courriel en PDF</a> <small>· Copie caviardée, 2 pages</small></span></nav>
+<nav class="downloads" aria-label="Courriel en PDF"><a class="save" href="2017-01-28_0012_plus0800_blumberg-janet-request-for-complaint-copy_fr.pdf" download="2017-01-28_0012_plus0800_blumberg-janet-request-for-complaint-copy_fr.pdf" type="application/pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Télécharger le PDF</a><a href="2017-01-28_0012_plus0800_blumberg-janet-request-for-complaint-copy_fr.pdf" type="application/pdf" target="_blank" rel="noopener">Ouvrir le PDF<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 4h7v7M20 4 10 14M9 5H4v15h15v-5"/></svg></a></nav><details class="pdf-details"><summary>Copie caviardée · 2 pages · Détails du fichier</summary><code>2017-01-28_0012_plus0800_blumberg-janet-request-for-complaint-copy_fr.pdf</code><p>Le champ « Date » du message indique le 27 janvier 2017 à 17:12:46 +0100.</p><p>PDF créé le 2027-01-02 17:31:56 (UTC+08:00). La date du courriel figure dans l’en-tête.</p><p>Les horaires de transmission ne permettent pas de dater la lecture du courriel.</p></details>
 <article aria-labelledby="courriel"><div class="heading"><h2 id="courriel">Courriel du 27 janvier 2017</h2><span>Transcription · Copie caviardée</span></div>
 <dl><div><dt>De</dt><dd>Cabinet BLUMBERG &amp; JANET &lt;<span class="mask" role="img" aria-label="Identifiant de messagerie masqué"></span>@gmail.com&gt;</dd></div>
 <div><dt>Objet</dt><dd>Re: Plainte auprès du Procureur de la République</dd></div>
@@ -170,4 +218,4 @@ Spécialisée en Procédure d'appel</i><br>
 <p>Le champ « Date » indique le 27 janvier 2017 à 17:12:46 +0100. L’en-tête « Received » du serveur mx.google.com indique le 27 janvier à 08:12:47 -0800.</p>
 <p class="source">Ces horaires ne permettent pas de dater la lecture du courriel. Les deux dates du tableau sont exprimées dans les fuseaux locaux de Paris et de Shanghai.</p></aside>
 <nav class="suite" aria-label="Courriels liés"><a href="../2017-01-27-2318-transfert-reponse-molins/index.html">← Courriel auquel répond le cabinet</a><a href="../2017-01-28-2154-envoi-copie-plainte-au-cabinet/index.html">Réponse de Vincent Le Corre →</a></nav>
-<footer><a href="../../fr/index.html#cabinet-demande-copie-plainte-2017-01-28">Retour à la chronologie</a><a href="SHA256SUMS.txt">Empreinte SHA-256 du courriel en PDF</a></footer></main></body></html>
+<footer><a href="../../fr/index.html#cabinet-demande-copie-plainte-2017-01-28">Retour à la chronologie</a><a href="SHA256-v2.txt">Empreintes SHA-256 des pages et des PDF</a></footer></main></body></html>
