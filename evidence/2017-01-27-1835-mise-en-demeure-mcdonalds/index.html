@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="format-detection" content="telephone=no,email=no,address=no">
 <title>27 janvier 2017 · Mise en demeure avant dépôt de plainte | ECTHRwatch</title>
-<meta name="description" content="Courriel de Vincent Le Corre à McDonald’s et autres, lettre de cinq pages et vérification de la date du message.">
+<meta name="description" content="Courriel de Vincent Le Corre à McDonald’s et autres, lettre de cinq pages avec neuf captures d’écran, horaires de Paris et de Shanghai.">
 <style>
 :root{--paper:#fbfaf6;--ink:#172f35;--teal:#075754;--muted:#485f63;--rust:#8a3a21;--rule:#cad5d0;--pale:#ecf3ef;--serif:Georgia,'Times New Roman',serif}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:1.05rem/1.55 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}
@@ -24,14 +24,69 @@ aside{padding:clamp(1.12rem,4vw,2.15rem);border-left:3px solid var(--teal);backg
 @media(max-width:54em){.party{grid-template-columns:100%}li+li{margin-top:.68rem}.addr{display:block}}
 @media(max-width:37em){main{width:calc(100% - 1.8rem)}header{padding-top:1rem}.eyebrow{margin-top:2rem;font-size:.72rem}dl>div{grid-template-columns:minmax(0,1fr);gap:.12rem;margin:.95rem 0}dt{font-size:.87rem}.tools{display:grid}.time{white-space:normal}.intro{font-size:1.15rem}.addr{font-size:.89rem}footer{font-size:.9rem}}
 @media print{body,article,aside{background:white;color:black}body{font-size:10.5pt}main{width:100%;padding:0}header{padding:.3rem 0}h1{font-size:25pt;max-width:none}.eyebrow{margin:.8rem 0 .4rem}.tools{padding:.2rem 0 .7rem}article,aside{padding:.85rem}a{color:inherit}li,.message,aside,.notes{break-inside:avoid}h1,h2{break-after:avoid}.party{grid-template-columns:12.75rem minmax(0,1fr)}.addr{font-size:.8rem}.message,.intro{font-size:12pt}.notes{margin:.6rem 0}footer{padding-top:.6rem}}
+
+.horaires{margin:1.3rem 0 1rem;border-block:1px solid var(--rule);padding:.7rem 0 .9rem}
+.horaires table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:1rem;font-variant-numeric:tabular-nums}
+.horaires th,.horaires td{text-align:center;padding:.56rem .4rem;line-height:1.38}
+.horaires th:first-child{width:44%;text-align:left;padding-left:.45rem}
+.horaires th[scope=row]{font-weight:500}.horaires thead{color:var(--teal)}.horaires thead th:first-child{font-size:.92em;color:var(--muted)}
+.horaires small{display:block;font-size:.8em;color:var(--muted);font-weight:400}
+.horaires td{font-weight:650}.horaires tbody tr:first-child{background:var(--pale)}
+.horaires p{color:var(--muted);font-size:.94rem;line-height:1.45;margin:.55rem .45rem 0;max-width:82ch}
+.horaires caption{font:1.42rem/1.25 var(--serif);text-align:left;margin:.18rem 0 .6rem .45rem}
+@media(max-width:32rem){.horaires table{font-size:clamp(.8rem,3.9vw,1rem)}.horaires th:first-child{width:40%;padding-left:.22rem}.horaires th,.horaires td{padding:.52rem .1rem}.horaires small{font-size:.82em}.horaires p{margin-left:.22rem}}
+@media print{.horaires{break-inside:avoid}.horaires table,.horaires p{font-size:10pt}}
+
+#lettre{margin:2.3rem 0 2rem;scroll-margin-top:1.2rem}
+#lettre .eyebrow{margin-top:0}#lettre>h2{font-size:clamp(1.8rem,4vw,2.4rem)}
+#lettre>.notes{max-width:79ch;margin:1rem 0}
+.sommaire{display:flex;align-items:center;flex-wrap:wrap;gap:.35rem .55rem;margin:1.25rem 0}
+.sommaire a{display:inline-flex;align-items:center;justify-content:center;height:2.45rem;min-width:2.45rem;border:1px solid var(--rule);background:white;text-decoration:none;font-weight:650}
+.sommaire a:last-child{margin-left:auto;background:transparent;border:0;text-decoration:underline;font-size:.95rem}
+.sommaire a:hover{background:var(--pale)}
+.feuillet{scroll-margin-top:.75rem;padding:0 clamp(.95rem,4vw,2.2rem) 1.35rem;background:white;margin:1rem 0 1.5rem;border-top:3px solid var(--teal);border-bottom:1px solid var(--rule)}
+.feuillet .heading{padding:.85rem 0;align-items:center}.feuillet h3{font-weight:600;line-height:1.5;letter-spacing:.015em;margin:0;color:var(--teal);font-size:1rem}
+.feuillet .heading a,.facsimile,.lecture{font-size:.92rem}
+.feuillet summary{cursor:pointer;color:var(--teal);font-weight:550;line-height:1.4;padding:.7rem 0;text-underline-offset:.2em}
+.feuillet summary:hover{text-decoration:underline}.feuillet summary:focus-visible{outline:2px solid var(--rust)}
+.feuillet img{display:block;max-width:100%;height:auto;margin:auto}
+.facsimile{border-bottom:1px solid var(--rule)}.facsimile[open]{padding-bottom:.75rem}
+.facsimile img{border:1px solid var(--rule)}
+.texte{margin:1.6rem auto .5rem;max-width:66ch;overflow-wrap:anywhere;font:1.19rem/1.58 var(--serif)}
+.texte p{margin:1.08em 0}.texte h4{font:700 1.12em/1.35 Arial,sans-serif;text-align:center;margin:1.25em auto 1em}
+.entete-lettre{font:1rem/1.6 Arial,sans-serif;margin-bottom:1.8rem}
+.entete-lettre>div{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;align-items:end}.lieu{text-align:right}
+.entete-lettre p{margin:.45em 0}.entete-lettre .rue{width:10.5em}.entete-lettre .commune{width:4.3em}.entete-lettre .fin{width:3.2em}.entete-lettre .ident{width:2.1em}
+.texte .signature{width:8em;border-bottom-width:2.2em;height:2.2em;margin-top:.2em}
+.rouge{color:#a22017}.point{padding-left:1.75em;text-indent:-1.45em}.texte .point{margin:.42em 0}
+.texte figure{margin:1.6rem auto 1.9rem;width:100%;font:1rem/1.52 -apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif;break-inside:avoid}
+.texte figure>a{display:block;background:#fff;padding:.75rem .15rem;border:1px solid #dae3df}
+.texte figcaption{padding:.6rem .7rem 0;font-size:.91rem;color:var(--muted)}
+.texte figcaption strong{color:var(--rust);font-size:.86rem}
+.lecture{padding:0 .7rem;border-bottom:1px solid var(--rule)}.lecture summary{padding:.5rem 0 .65rem}
+.lecture p{margin:.25rem 0 .55rem}.lecture[open]{padding-bottom:.45rem}
+#lettre .pied{display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;font-size:.94rem}
+@media(max-width:44rem){.entete-lettre>div{grid-template-columns:1fr;gap:.5rem}.texte{font-size:1.1rem}.texte figure>a{padding:.25rem 0}.sommaire{gap:.4rem}.sommaire a:last-child{margin-left:0}.lieu{text-align:left}.texte figure{margin-block:1.2rem}.entete-lettre{font-size:.92rem}}
+@media print{.sommaire,.facsimile,.lecture,.pied,.feuillet .heading a{display:none}.texte{font-size:11pt;max-width:none}.feuillet{padding:0;break-before:page}.feuillet:first-of-type{break-before:auto}.texte figure img{max-height:15rem;width:auto}.texte figure{margin:.7rem auto}.texte figcaption{font-size:9pt}#lettre{break-before:page}}
 </style>
 </head>
 <body><main>
 <header><strong>ECTHRwatch</strong><a href="../../fr/index.html#mise-en-demeure-2017-01-27">← Chronologie des faits et lettres ouvertes</a></header>
 <p class="eyebrow"><time datetime="2017-01-27">27 janvier 2017</time> · McDonald’s et autres</p>
 <h1>Mise en demeure avant dépôt de plainte</h1>
-<p class="intro">Vincent Le Corre adresse à sept destinataires une lettre de cinq pages concernant notamment une publication sur Twitter du 29 octobre 2016. Le courriel qui accompagne cette lettre est reproduit ci-dessous.</p>
+<p class="intro">Vincent Le Corre adresse à sept destinataires une lettre de cinq pages concernant notamment une publication sur Twitter du 29 octobre 2016. Le courriel et la lettre sont reproduits ci-dessous dans leur version caviardée.</p>
+<div class="horaires" id="horaires">
+<table aria-describedby="repere">
+<caption>Vendredi 27 janvier 2017</caption>
+<thead><tr><th scope="col">Étape du courriel</th><th scope="col">Paris<small>UTC+01:00</small></th><th scope="col">Shanghai<small>UTC+08:00</small></th></tr></thead>
+<tbody>
+<tr><th scope="row">Envoi indiqué par le champ « Date »</th><td><time datetime="2017-01-27T11:35:35+01:00">11:35:35</time></td><td><time datetime="2017-01-27T18:35:35+08:00">18:35:35</time></td></tr>
+<tr><th scope="row">Prise en charge par Gmail pour l’envoi</th><td><time datetime="2017-01-27T11:36:00+01:00">11:36:00</time></td><td><time datetime="2017-01-27T18:36:00+08:00">18:36:00</time></td></tr>
+</tbody></table>
+<p id="repere">Vincent Le Corre vivait alors à Shanghai. Lorsqu’il a envoyé la lettre en début de soirée, il était encore 11 h 35 à Paris. Gmail a pris en charge le courriel 25 secondes après l’heure indiquée dans le champ « Date ». La copie de l’expéditeur ne donne pas l’heure de réception chez les sept destinataires.</p>
+</div>
 <nav class="tools" aria-label="Copies caviardées">
+<a href="#lettre">Lire la lettre sur cette page ↓</a>
 <span><a href="01-courriel-caviarde.pdf" type="application/pdf">Voir le courriel en PDF</a> <small>· 1 page</small></span>
 <span><a href="02-mise-en-demeure-caviardee.pdf" type="application/pdf">Lire la lettre jointe en PDF</a> <small>· 5 pages</small></span>
 </nav>
@@ -59,15 +114,194 @@ aside{padding:clamp(1.12rem,4vw,2.15rem);border-left:3px solid var(--teal);backg
 <p>La lettre distingue cinq destinataires et deux cabinets en copie. Dans le courriel, les sept adresses figurent dans le champ « À ».</p>
 <p>Les bandes noires masquent les identifiants de messagerie de Vincent Le Corre et du cabinet Blumberg &amp; Janet. Seuls la ville et le pays restent visibles dans l’adresse personnelle de l’expéditeur. La zone de signature est masquée.</p>
 </div>
+<section id="lettre" aria-labelledby="titre-lettre">
+<p class="eyebrow">Pièce jointe · 27 janvier 2017</p>
+<h2 id="titre-lettre">La lettre adressée à McDonald’s et autres</h2>
+<p class="notes">Cette transcription reprend les cinq pages de la copie caviardée. Les propos à la première personne et les accusations sont ceux de l’auteur de la lettre, Vincent Le Corre. ECTHRwatch a ajouté les légendes, la numérotation et les descriptions des captures d’écran. Sélectionnez une image pour l’agrandir.</p>
+<nav class="sommaire" aria-label="Pages de la lettre"><strong>Pages</strong><a href="#page-1" aria-label="Page 1">1</a><a href="#page-2" aria-label="Page 2">2</a><a href="#page-3" aria-label="Page 3">3</a><a href="#page-4" aria-label="Page 4">4</a><a href="#page-5" aria-label="Page 5">5</a><a href="02-mise-en-demeure-caviardee.pdf" type="application/pdf">Ouvrir le PDF de cinq pages</a></nav>
+<section id="page-1" class="feuillet" aria-labelledby="titre-page-1">
+<div class="heading"><h3 id="titre-page-1">Page 1 sur 5</h3><a href="02-mise-en-demeure-caviardee.pdf#page=1">Page 1 du PDF</a></div>
+<details class="facsimile"><summary>Voir la page 1 telle qu’elle apparaît dans la lettre</summary>
+<a href="lettre/page-1.png" title="Agrandir l’image"><img loading="lazy" decoding="async" src="lettre/page-1.png" width="1224" height="1584" alt="Page 1 de la lettre datée de Shanghai, le 27 janvier 2017. L’expéditeur et les destinataires figurent au-dessus du tweet du 29 octobre 2016 et de l’avis de blocage. Des bandes noires masquent des coordonnées de l’expéditeur."></a>
+</details>
+<div class="texte"><h4>MISE EN DEMEURE AVANT DÉPÔT DE PLAINTE</h4>
+<div class="entete-lettre"><p class="lieu">Shanghai, le 27 janvier 2017</p>
+<div><p>France-v-McDonalds.org<br>Vincent LE CORRE<br>
+<span class="mask rue" role="img" aria-label="Adresse personnelle masquée"></span><br>
+<span class="mask commune" role="img" aria-label="Coordonnées masquées"></span> SHANGHAI <span class="mask fin" role="img" aria-label="Coordonnées masquées"></span><br>
+CHINE<br>Email : <span class="mask ident" role="img" aria-label="Identifiant masqué"></span>@france-v-mcdonalds.org</p>
+<p>McDonald’s et autres<br>9 rue Henri-Martin<br>92100 Boulogne Billancourt<br>Courriels : Nawfal.TRABELSI@fr.mcd.com et autres</p></div></div>
+
+<p>Madame, Monsieur,</p>
+<p>Un post sur Twitter en date du 29 octobre 2016 dit que le compte Twitter que j’utilise dans le but d’avertir le public des escroqueries et autres arnaques commises par le groupe McDonald’s et ses franchisés est je cite, « une supercherie » :</p>
+<figure id="capture-1">
+<a href="lettre/extrait-1.png" title="Agrandir l’image"><img loading="lazy" decoding="async" src="lettre/extrait-1.png" width="844" height="783" alt="ARNAUD qualifie le compte @McDoEscroc de « supercherie ». Une capture du profil France-v-McDonalds indique qu’il est interdit à la personne qui consulte ce profil de suivre le compte et de voir ses tweets." style="width:min(100%,508px)"></a>
+<figcaption><strong>Capture 1</strong> · Twitter · 29 octobre 2016</figcaption>
+<details class="lecture"><summary>Lire le texte principal de la capture 1</summary>
+<p>ARNAUD (@Arnaudlfa) · 29 Oct 2016</p>
+<p>Et voilà la preuve que ce compte est une supercherie. Incapable de trouver les bons arguments alors On bloque . @McDoEscroc</p>
+<p>France-v-McDonalds · @McDoEscroc</p>
+<p>Vous avez été interdit de suivre @McDoEscroc et de voir les Tweets de @McDoEscroc. En savoir plus</p>
+</details>
+</figure>
+
+<p><strong class="rouge">Je suis également traité de <span style="color:var(--ink);font-weight:400">« décérébré »</span> :</strong></p></div>
+</section>
+<section id="page-2" class="feuillet" aria-labelledby="titre-page-2">
+<div class="heading"><h3 id="titre-page-2">Page 2 sur 5</h3><a href="02-mise-en-demeure-caviardee.pdf#page=2">Page 2 du PDF</a></div>
+<details class="facsimile"><summary>Voir la page 2 telle qu’elle apparaît dans la lettre</summary>
+<a href="lettre/page-2.png" title="Agrandir l’image"><img loading="lazy" decoding="async" src="lettre/page-2.png" width="1224" height="1584" alt="Page 2. Deux réponses de Twitter sans date visible, un profil au nom d’Arnaud Le Faucheur et un tweet du 31 octobre 2016 accompagnent les observations de l’auteur."></a>
+</details>
+<div class="texte">
+<figure id="capture-2">
+<a href="lettre/extrait-2.png" title="Agrandir l’image"><img loading="lazy" decoding="async" src="lettre/extrait-2.png" width="1440" height="408" alt="ARNAUD répond à @McDoEscroc qu’il bloque rarement les utilisateurs. Il emploie le mot « décérébrés » et mentionne les « 40 followers » de son interlocuteur." style="width:min(100%,680px)"></a>
+<figcaption><strong>Capture 2</strong> · Twitter · Date non visible</figcaption>
+<details class="lecture"><summary>Lire le texte principal de la capture 2</summary>
+<p>ARNAUD (@Arnaudlfa)</p>
+<p>@McDoEscroc Je bloque rarement sauf les décérébrés dont vous faites partie. Continuez à faire vibrer vos 40 followers</p>
+</details>
+</figure>
+
+<p>Et de « pauvre type sans vie » :</p>
+<figure id="capture-3">
+<a href="lettre/extrait-3.png" title="Agrandir l’image"><img loading="lazy" decoding="async" src="lettre/extrait-3.png" width="1404" height="484" alt="Dans une autre réponse à @McDoEscroc, ARNAUD écrit « pauvre type sans vie » et lui reproche de chercher « uniquement le buzz »." style="width:min(100%,680px)"></a>
+<figcaption><strong>Capture 3</strong> · Twitter · Date non visible</figcaption>
+<details class="lecture"><summary>Lire le texte principal de la capture 3</summary>
+<p>ARNAUD (@Arnaudlfa)</p>
+<p>@McDoEscroc Et ne mènent jamais à rien Vous êtes TOUT simplement un pauvre type sans vie qui cherche uniquement le buzz. Sur ce continuez de vous amuser</p>
+</details>
+</figure>
+
+<p><strong class="rouge">Or, vous savez parfaitement bien que tous les faits que je dénonce sont véridiques.</strong></p>
+<p>Ce compte Twitter semble appartenir à Arnaud Le Faucheur, « Directeur chez McDonald’s » :</p>
+<figure id="capture-4">
+<a href="lettre/extrait-4.png" title="Agrandir l’image"><img loading="lazy" decoding="async" src="lettre/extrait-4.png" width="794" height="301" alt="L’extrait présente Arnaud Le Faucheur comme « Directeur chez Mcdonald's » dans la région de Quimper, dans le secteur de la restauration. Aucun identifiant Twitter n’y est visible." style="width:min(100%,445px)"></a>
+<figcaption><strong>Capture 4</strong> · Profil professionnel · Arnaud Le Faucheur</figcaption>
+<details class="lecture"><summary>Lire le texte principal de la capture 4</summary>
+<p>Arnaud Le Faucheur</p>
+<p>Directeur chez Mcdonald's</p>
+<p>Quimper Area, France | Restaurants</p>
+<p>Current     Mcdonald's</p>
+</details>
+</figure>
+
+<p>Arnaud Le Faucheur prétend avoir enquêté. Il existe un lien clairement établi entre Jean-Noël Penichon (vice-président chez McDonald's) et Arnaud Le Faucheur. Il existe également un lien clairement établi entre Jean-Noël Penichon et Mélodie Josset ancienne employée de chez McDonald’s France et qui prétendait bien connaître les personnes du siège.</p>
+<figure id="capture-5">
+<a href="lettre/extrait-5.png" title="Agrandir l’image"><img loading="lazy" decoding="async" src="lettre/extrait-5.png" width="1635" height="192" alt="ARNAUD dit à @McDoEscroc qu’il a enquêté. Il évoque la répétition annuelle de la même démarche dans les pays qui organisent le Monopoly et qualifie les arguments juridiques de « bidons ». La capture se termine par « 1/2 »." style="width:min(100%,698px)"></a>
+<figcaption><strong>Capture 5</strong> · Twitter · 31 octobre 2016</figcaption>
+<details class="lecture"><summary>Lire le texte principal de la capture 5</summary>
+<p>ARNAUD (@Arnaudlfa) · 31 Oct 2016</p>
+<p>@McDoEscroc J'ai enquêté vous faites la même chose tous les ans dans tous les pays qui font le Monopoly vos arguments juridiques sont bidons 1/2</p>
+</details>
+</figure>
+</div>
+</section>
+<section id="page-3" class="feuillet" aria-labelledby="titre-page-3">
+<div class="heading"><h3 id="titre-page-3">Page 3 sur 5</h3><a href="02-mise-en-demeure-caviardee.pdf#page=3">Page 3 du PDF</a></div>
+<details class="facsimile"><summary>Voir la page 3 telle qu’elle apparaît dans la lettre</summary>
+<a href="lettre/page-3.png" title="Agrandir l’image"><img loading="lazy" decoding="async" src="lettre/page-3.png" width="1224" height="1584" alt="Page 3. Un tweet de Jean-Noël Penichon, le profil de Mélodie JOSSET, un extrait de recommandation et un échange sur Twitter précèdent les affirmations de l’auteur sur de possibles conversations privées."></a>
+</details>
+<div class="texte">
+<figure id="capture-6">
+<a href="lettre/extrait-6.png" title="Agrandir l’image"><img loading="lazy" decoding="async" src="lettre/extrait-6.png" width="1134" height="582" alt="Un tweet de Jean-Noël Penichon (@JnoFrance) s’affiche par-dessus le profil ARNAUD. Il mentionne @arnaudlfa et renvoie vers Instagram. Le tweet porte la date du 26 janvier 2017 et la mention « Oak Brook, IL »." style="width:min(100%,620px)"></a>
+<figcaption><strong>Capture 6</strong> · Twitter · 26 janvier 2017</figcaption>
+<details class="lecture"><summary>Lire le texte principal de la capture 6</summary>
+<p>Jean-Noël Penichon (@JnoFrance)</p>
+<p>Who know why it is? Special though for @arnaudlfa @ Hamburger…</p>
+<p>9:47 AM - 26 Jan 2017 from Oak Brook, IL</p>
+<p>RETWEET 1 · LIKE 1</p>
+</details>
+</figure>
+
+<figure id="capture-7">
+<a href="lettre/extrait-7.png" title="Agrandir l’image"><img loading="lazy" decoding="async" src="lettre/extrait-7.png" width="1044" height="338" alt="À côté d’un portrait, le profil de Mélodie JOSSET indique « Junior Digital Project Manager » chez Lagardère Travel Retail en région parisienne. McDonald’s France figure parmi ses anciens employeurs." style="width:min(100%,620px)"></a>
+<figcaption><strong>Capture 7</strong> · Profil professionnel · Mélodie JOSSET</figcaption>
+<details class="lecture"><summary>Lire le texte principal de la capture 7</summary>
+<p>Mélodie JOSSET</p>
+<p>Junior Digital Project Manager</p>
+<p>Paris Area, France | Marketing and Advertising</p>
+<p>Current     Lagardère Travel Retail</p>
+<p>Previous     McDonald's France, Quick, Dauphine Junior Conseil</p>
+<p>Education     Université Paris Dauphine</p>
+<p>500+ connections</p>
+</details>
+</figure>
+
+<figure id="capture-8">
+<a href="lettre/extrait-8.png" title="Agrandir l’image"><img loading="lazy" decoding="async" src="lettre/extrait-8.png" width="1294" height="396" alt="L’extrait indique un poste de « Chef de Projet Digital &amp; E-Merchandising » chez McDonald’s France à Guyancourt de juin 2014 à février 2015. Une recommandation attribuée à Jean-Noel PENICHON cite Mélodie et ses compétences numériques. La fin du texte est coupée." style="width:min(100%,680px)"></a>
+<figcaption><strong>Capture 8</strong> · Parcours professionnel · McDonald’s France</figcaption>
+<details class="lecture"><summary>Lire le texte principal de la capture 8</summary>
+<p>Chef de Projet Digital &amp; E-Merchandising</p>
+<p>McDonald's France</p>
+<p>June 2014 – February 2015 (9 months) | Guyancourt</p>
+<p>1 recommendation</p>
+<p>Jean-Noel PENICHON</p>
+<p>VP Information Technology (IS &amp; Digital) for France at McDonald's</p>
+<p>Mélodie est un élément précieux au sein d’une équipe grâce à sa culture en digital et sa constante envie d’apprendre, d'aller de l'avant et de faire évoluer les choses. Son empathie, sa grande capacité d’écoute ont aussi contribué à faciliter...</p>
+</details>
+</figure>
+
+<p><strong class="rouge">Pire, Arnaud Le Faucheur avoue se foutre totalement des arguments que j’ai à faire valoir. Le but était donc bien de me diffamer.</strong></p>
+<figure id="capture-9">
+<a href="lettre/extrait-9.png" title="Agrandir l’image"><img loading="lazy" decoding="async" src="lettre/extrait-9.png" width="1268" height="533" alt="Deux tweets superposés. McDoEscroc.com reproche à ARNAUD de l’avoir critiqué sans le laisser répondre. ARNAUD écrit qu’il se fiche des arguments de son interlocuteur et termine par « vous n’êtes que du vent »." style="width:min(100%,664px)"></a>
+<figcaption><strong>Capture 9</strong> · Twitter · 31 octobre 2016</figcaption>
+<details class="lecture"><summary>Lire le texte principal de la capture 9</summary>
+<p>McDoEscroc.com (@McDoEscroc) · 31 Oct 2016</p>
+<p>@Arnaudlfa maintenant, vous nous avez tellement critiqué gratuitement sans nous laisser répondre, vous avez peut-être peur d'avoir tort.</p>
+<p>ARNAUD (@Arnaudlfa) · 31 Oct 2016</p>
+<p>@McDoEscroc Lâchez moi je m'en fiche totalement de vos arguments des personnes comme vous j'en ai côtoyé des centaines et vous n'êtes que du vent</p>
+</details>
+</figure>
+
+<p>Je précise ne pas attacher à cette mise en demeure toutes les preuves que je détiens.</p>
+<p>Ceci étant dit, il est évident qu’il y a eu des conversations privées entre Arnaud Le Faucheur et Jean-Noel Penichon et il se pourrait très certainement que ce soit sur la base de ces</p></div>
+</section>
+<section id="page-4" class="feuillet" aria-labelledby="titre-page-4">
+<div class="heading"><h3 id="titre-page-4">Page 4 sur 5</h3><a href="02-mise-en-demeure-caviardee.pdf#page=4">Page 4 du PDF</a></div>
+<details class="facsimile"><summary>Voir la page 4 telle qu’elle apparaît dans la lettre</summary>
+<a href="lettre/page-4.png" title="Agrandir l’image"><img loading="lazy" decoding="async" src="lettre/page-4.png" width="1224" height="1584" alt="Page 4. L’auteur évoque sa liberté d’expression et de réunion. Il demande sous vingt-quatre heures la communication puis la suppression de propos qu’il estime diffamatoires et une intervention auprès de Google pour rétablir les fonctionnalités de ses comptes."></a>
+</details>
+<div class="texte">
+<p>conversations privées que Monsieur Arnaud Le Faucheur ait décidé de me diffamer publiquement.</p>
+<p>Il semblerait également que Madame Mélodie Josset ait pris part, directement et/ou indirectement, à ces diffamations.</p>
+<p><strong class="rouge"><em><u>Qui plus est, j’ai été victime d’une entrave à ma liberté d’expression complètement inacceptable. (voir les emails en date du 28 octobre 2016 dans lesquels je vous rappelais, je cite :</u></em></strong></p>
+<p>« Et plutôt que de tenter de nous censurer, je vous rappelle que les tribunaux sont à votre disposition.</p><p><strong><em><u>Je vous propose même que nous fassions une comparution volontaire en référé afin de faciliter et d’accélérer les démarches.</u></em></strong> […]»</p>
+<div class="rouge">
+<p>C'est pourquoi je vous mets en demeure de prendre, dans les vingt-quatre heures de la présente, les mesures requises pour faire cesser le trouble subi du fait des atteintes portées à mes droits et, notamment de :</p>
+<p class="point">1) Me fournir l’intégralité des propos diffamatoires émis par vos employés et/ou vos dirigeants et/ou vos anciens employés et/ou vos anciens dirigeants et/ou d’autres personnes dont je n’aurais pas encore eu connaissance.</p>
+<p class="point">2) Puis de supprimer l’intégralité des propos diffamatoires émis par vos employés et/ou vos dirigeants et/ou vos anciens employés et/ou vos anciens dirigeants et/ou d’autres personnes dont je n’aurais pas encore eu connaissance.</p>
+<p class="point">3) Contacter le groupe Google afin de rétablir l’intégralité des fonctionnalités de mes comptes afin que je puisse continuer à avertir le public des escroqueries et autres pratiques commerciales trompeuses et agressives commises par le groupe McDonald’s. Je rappelle que vos agissements sont une violation de la Convention Européenne des Droits de l’Homme et plus précisément une violation de ma liberté d’expression et une violation de ma liberté de réunion.</p>
+</div>
+<p>Je vous indique que, dans le cas où cette mise en demeure ne serait pas suivie d'effet, je me réserve, dès à présent, toute voie de droit et d'action quant à la défense de mes droits et à l'indemnisation de mon préjudice.</p>
+<p>Vous devez de ce fait considérer la présente comme une mise en demeure de nature à faire courir tous délais, intérêts et autres conséquences que la loi et les tribunaux attachent aux mises en demeure.</p></div>
+</section>
+<section id="page-5" class="feuillet" aria-labelledby="titre-page-5">
+<div class="heading"><h3 id="titre-page-5">Page 5 sur 5</h3><a href="02-mise-en-demeure-caviardee.pdf#page=5">Page 5 du PDF</a></div>
+<details class="facsimile"><summary>Voir la page 5 telle qu’elle apparaît dans la lettre</summary>
+<a href="lettre/page-5.png" title="Agrandir l’image"><img loading="lazy" decoding="async" src="lettre/page-5.png" width="1224" height="1584" alt="Page 5. Sous la formule de politesse et le nom de Vincent Le Corre, une bande noire recouvre la signature. La lettre énumère cinq destinataires puis deux cabinets d’avocats en copie."></a>
+</details>
+<div class="texte">
+<p>Je vous prie d'agréer, Madame, Monsieur, l'expression de mes salutations distinguées.</p>
+<p>France-v-McDonalds.org</p>
+<p>Vincent Le Corre</p>
+<p>Signature :<br><span class="mask signature" role="img" aria-label="Signature masquée"></span></p>
+<p>Cette mise en demeure est adressée aux personnes suivantes :</p><p>Nawfal TRABELSI (PDG de McDonald’s France)<br>Steve Easterbrook (CEO – McDonald’s États-Unis)<br>Gloria Santona (directrice juridique McDonald’s États-Unis)<br>Malcolm Hicks (vice-président et directeur juridique McDonald’s Europe)<br>Françoise de BORDA</p>
+<p>Une copie est envoyée aux avocats :<br>Cabinet Allen &amp; Overy<br>Cabinet Blumberg &amp; Janet</p></div>
+</section>
+<nav class="pied" aria-label="Retour"><a href="#lettre">↑ Début de la lettre</a><a href="#courriel">↑ Courriel d’accompagnement</a></nav>
+</section>
 <nav class="tools" aria-label="Consulter les pièces">
 <a href="01-courriel-caviarde.pdf" type="application/pdf">Revoir le courriel en PDF</a><a href="02-mise-en-demeure-caviardee.pdf" type="application/pdf">Lire la mise en demeure en PDF</a>
 </nav>
 <aside aria-labelledby="controle">
 <h2 id="controle">Vérification du courriel par ChatGPT</h2>
 <p>Le <time datetime="2027-01-02T08:20:49+08:00">2 janvier 2027 à 08 h 20 min 49 s</time> (heure de Pékin, UTC+08:00), j’ai comparé le fichier original du courriel et l’extrait du message source conservé en PDF.</p>
-<p>Je confirme que le champ « Date » des deux fichiers indique le <strong>27 janvier 2017 à <span class="time">18 h 35 min 35 s +0800</span></strong>. À Paris, il était alors <time datetime="2017-01-27T11:35:35+01:00" class="time">11 h 35 min 35 s +0100</time> le même jour. L’impression du courriel affiche l’heure à la minute près, sans indiquer le fuseau horaire.</p>
+<p>Je confirme que le champ « Date » des deux fichiers indique le <strong>27 janvier 2017 à <span class="time">18 h 35 min 35 s +0800</span></strong>. C’est l’heure de Shanghai. À Paris, il était alors <time datetime="2017-01-27T11:35:35+01:00" class="time">11 h 35 min 35 s +0100</time> le même jour. L’impression du courriel affiche l’heure à la minute près, sans indiquer le fuseau horaire.</p>
 <p>J’ai également vérifié qu’avant caviardage, le PDF extrait du courriel était identique, octet par octet, à la lettre fournie séparément. Ces vérifications ne permettent pas d’établir qui a reçu ou lu le courriel.</p>
 <p class="source">Vincent Le Corre indique avoir sélectionné le modèle GPT-6.3 Astra et réglé l’effort de raisonnement sur « Max ». Je n’ai pas pu vérifier ces réglages de manière indépendante.</p>
 </aside>
+<section class="notes" aria-label="Lecture des en-têtes du 27 janvier 2017">
+<p><strong>Envoi de la lettre.</strong> Dans le fichier du courriel envoyé, l’unique champ « Received » indique <span class="time">02:36:00 −0800</span> le 27 janvier 2017. C’est l’heure à laquelle le serveur d’envoi de Gmail a accepté le message, soit <time datetime="2017-01-27T11:36:00+01:00">11:36:00</time> à Paris et <time datetime="2017-01-27T18:36:00+08:00">18:36:00</time> à Shanghai.</p>
+</section>
 <footer><a href="../../fr/index.html#mise-en-demeure-2017-01-27">← Retour à la chronologie</a><a href="SHA256SUMS.txt">Empreintes SHA-256 des deux PDF</a></footer>
 </main></body></html>
