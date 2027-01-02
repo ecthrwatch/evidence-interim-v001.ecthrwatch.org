@@ -62,6 +62,47 @@ nav.suite{display:flex;gap:1rem;justify-content:space-between;margin:2rem 0 1rem
 #pieces{padding:1.5rem 0 1.8rem}#pieces h2{font-size:1.85rem}#pieces p{max-width:72ch}
 .piece{display:flex;gap:.3rem 1rem;align-items:baseline;flex-wrap:wrap;justify-content:space-between;padding:.9rem 1rem;border-top:1px solid var(--rule);background:#fff;text-decoration:none}.piece:last-child{border-bottom:1px solid var(--rule)}.piece strong{text-decoration:underline;text-underline-offset:.2em}.piece small{font-variant-numeric:tabular-nums;color:var(--muted)}.piece:hover{background:var(--pale)}
 .message,.message p,.adresses span{overflow-wrap:anywhere}
+
+:root{--corps:#fff;--rouge:#b62212;--bleu:#164fc0;--cabinet:#134f5c;--citation:#7c919e}
+.message.thread{font:1.1rem/1.48 Arial,Helvetica,sans-serif;overflow-wrap:anywhere;--pas:clamp(.38rem,1.5vw,1.2rem)}
+.thread .part{max-width:100%;margin:0;padding:0;line-height:inherit}
+.thread .gap,.thread .sig{margin-top:1em}
+.thread .head{margin-top:1.6em;break-after:avoid}
+.thread .attr{margin-top:0;break-after:avoid}
+.thread .mobile{color:var(--muted);font-size:.94em;margin:2em 0}
+.thread .part:first-child{margin-top:0}
+.thread .part:not(.depth0){padding-left:var(--pas);border-left:2px solid var(--citation)}
+.thread .depth2{margin-left:var(--pas)}
+.thread .depth3{margin-left:calc(2 * var(--pas))}
+.thread .depth4{margin-left:calc(3 * var(--pas))}
+.thread .signature{margin:1rem 0;font-size:.94em;line-height:1.38}
+.thread .signature p{margin:.3em 0;max-width:100%}
+.signature,.thread .signature,.ink-g{color:var(--cabinet)}
+.message .ink-r,.message .rouge,.rouge{color:var(--rouge)}
+.message .ink-l,.message a{color:var(--bleu)}
+.message a:hover{color:var(--rust)}
+.message .ink-s,.signature .conf{color:var(--muted)}
+.message .mask,.signature .mask{border-bottom-color:black;background:black}
+.message u{text-underline-offset:.12em}
+@media screen and (max-width:37em){
+.thread .number{white-space:normal;max-width:100%}
+.thread .partners{grid-template-columns:minmax(0,1fr)}
+.horaires td,.horaires th,.message,.tools,.piece,.suite a{overflow-wrap:anywhere}
+}
+@media screen and (prefers-color-scheme:dark){
+:root{color-scheme:dark;--paper:#101a20;--corps:#17282f;--ink:#f1f5f5;--teal:#8cddd1;--muted:#bccdd3;--rust:#ffb291;--rule:#48636a;--pale:#20373b;--rouge:#ff9283;--bleu:#9ec5ff;--cabinet:#9fded9;--citation:#7ca4b0}
+article,.piece,.pj,.feuille,.lettre,.texte{background:var(--corps)}
+.addr,.message blockquote{color:#d1dee5}
+.mask{outline:1px solid #8b9a9f;outline-offset:0}
+}
+@media print{
+body,article,.message{background:white;color:#111}
+article,.message.thread{break-inside:auto}
+.message.thread{font:10.6pt/1.32 Arial,Helvetica,sans-serif;--pas:10pt}
+.message.thread .signature{font-size:9pt;break-inside:avoid}
+.message .part{orphans:2;widows:2}
+.message,.signature,.mask,.rouge{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
 </style></head>
 <body><main>
 <header><strong>ECTHRwatch</strong><a href="../../fr/index.html#plainte-procureur-2017-01-27">← Chronologie des faits et lettres ouvertes</a></header>
@@ -81,14 +122,14 @@ nav.suite{display:flex;gap:1rem;justify-content:space-between;margin:2rem 0 1rem
 <div><dt>Date</dt><dd><time datetime="2017-01-27T20:39:06+08:00">Vendredi 27 janvier 2017 à 20 h 39 min 06 s +0800</time></dd></div>
 <div><dt>À</dt><dd><div class="adresses"><span>Francois.Molins@justice.fr</span></div></dd></div>
 </dl>
-<div class="message" lang="fr"><p>À TRANSFÉRER AUPRÈS DU BUREAU D’ORDRE PÉNAL : Plainte contre X (voir pièce jointe)</p>
-<p>Cet email est une saisine par voie électronique (ma pièce d’identité est jointe à cet email). N’ayant pas pu obtenir l’adresse email du service compétent, cet email est envoyé à l’adresse email du Procureur de la République Francois.Molins@justice.fr. Par mesure de prudence, la plainte est également envoyée par fax au <span class="mask" role="img" aria-label="Numéro de télécopie masqué"></span>.</p>
-<p>Monsieur Molins, JE VOUS PRIE DE BIEN VOULOIR ACCEPTER MES SINCÈRES EXCUSES MAIS IL S’AGIT D’UNE AFFAIRE POTENTIELLEMENT D’ENVERGURE NATIONALE ( =&gt; voir France-v-McDonalds.org) MÉLANT ESCROQUERIE EN BANDE ORGANISÉE VISANT LES MINEURS ET POTENTIELLEMENT DES FAITS DE TRAFIC D’INFLUENCE AU PLUS HAUT NIVEAU DE L’ÉTAT (MINISTRES =&gt; voir section “Corruption ?” sur le site France-v-McDonalds.org).</p>
-<p>JE RÉSIDE À L’ÉTRANGER ET MES MOYENS DE COMMUNICATIONS SONT TRÈS LIMITÉS.</p>
-<p>Vincent Le Corre<br>
-France-v-McDonalds.org</p>
+<div class="message thread" lang="fr">
+<p class="part text depth0 close"><span class="ink-r"><i><b><u>À TRANSFÉRER AUPRÈS DU BUREAU D’ORDRE PÉNAL : Plainte contre X (voir pièce jointe)</u></b></i></span></p>
+<p class="part text depth0 gap"><i><b><u>Cet email est une saisine par voie électronique (ma pièce d’identité est jointe à cet email). N’ayant pas pu obtenir l’adresse email du service compétent, cet email est envoyé à l’adresse email du Procureur de la République </u></b></i><span class="ink-l"><i><b><u>Francois.Molins@justice.fr</u></b></i></span><i><b><u>. Par mesure de prudence, la plainte est également envoyée par fax au </u></b></i><span class="mask" role="img" aria-label="Numéro de télécopie masqué"></span><i><b><u>.</u></b></i></p>
+<p class="part text depth0 gap">Monsieur Molins, JE VOUS PRIE DE BIEN VOULOIR ACCEPTER MES SINCÈRES EXCUSES MAIS IL S’AGIT D’UNE AFFAIRE POTENTIELLEMENT D’ENVERGURE NATIONALE ( =&gt; voir <span class="ink-l"><u>France-v-McDonalds.org</u></span>) MÉLANT ESCROQUERIE EN BANDE ORGANISÉE VISANT LES MINEURS ET POTENTIELLEMENT DES FAITS DE TRAFIC D’INFLUENCE AU PLUS HAUT NIVEAU DE L’ÉTAT (MINISTRES =&gt; voir section “Corruption ?” sur le site <span class="ink-l"><u>France-v-McDonalds.org</u></span>).</p>
+<p class="part text depth0 gap">JE RÉSIDE À L’ÉTRANGER ET MES MOYENS DE COMMUNICATIONS SONT TRÈS LIMITÉS.</p>
+<p class="part text depth0 gap">Vincent Le Corre</p>
+<p class="part text depth0 close"><span class="ink-l"><u>France-v-McDonalds.org</u></span></p>
 </div>
-
 </article>
 <section id="pieces" aria-labelledby="pieces-titre"><h2 id="pieces-titre">Pièces jointes</h2><p>La plainte reproduit les publications contestées. Sa sixième page présente le recto et le verso de la carte nationale d’identité après caviardage.</p><a class="piece" href="02-plainte-caviardee.pdf" type="application/pdf"><strong>Plainte pour diffamation contre X</strong><small>PDF caviardé · 6 pages · 5,7 Mo</small></a><a class="piece" href="03-carte-identite-caviardee.pdf" type="application/pdf"><strong>Carte nationale d’identité</strong><small>PDF caviardé · 1 page · 3,5 Mo</small></a></section>
 <div class="notes"><p>Le champ « Date » précède de 7 min 06 s la prise en charge par Gmail. La <a href="../2017-01-27-2200-reponse-molins-ac4/index.html">réponse de François Molins</a> cite le message avec l’heure de 13:46 à Paris. Les allégations du courriel et de la plainte sont celles de leur auteur.</p><p>Les bandes noires du courriel masquent les identifiants de messagerie privés et le numéro de télécopie. ECTHRwatch a adapté la mise en page et conservé l’orthographe du texte reproduit.</p></div>

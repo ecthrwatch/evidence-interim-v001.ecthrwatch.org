@@ -58,6 +58,47 @@ nav.suite{display:flex;gap:1rem;justify-content:space-between;margin:2rem 0 1rem
 .suite b{display:block;font-size:.8rem;letter-spacing:.04em;margin-bottom:.17rem}
 @media(max-width:37em){nav.suite{display:grid}.suite a{max-width:none}.suite a:last-child{text-align:left;margin:0}}
 @media print{nav.suite{display:none}.message .rouge{color:#b0201d}.mask{print-color-adjust:exact}}
+
+:root{--corps:#fff;--rouge:#b62212;--bleu:#164fc0;--cabinet:#134f5c;--citation:#7c919e}
+.message.thread{font:1.1rem/1.48 Arial,Helvetica,sans-serif;overflow-wrap:anywhere;--pas:clamp(.38rem,1.5vw,1.2rem)}
+.thread .part{max-width:100%;margin:0;padding:0;line-height:inherit}
+.thread .gap,.thread .sig{margin-top:1em}
+.thread .head{margin-top:1.6em;break-after:avoid}
+.thread .attr{margin-top:0;break-after:avoid}
+.thread .mobile{color:var(--muted);font-size:.94em;margin:2em 0}
+.thread .part:first-child{margin-top:0}
+.thread .part:not(.depth0){padding-left:var(--pas);border-left:2px solid var(--citation)}
+.thread .depth2{margin-left:var(--pas)}
+.thread .depth3{margin-left:calc(2 * var(--pas))}
+.thread .depth4{margin-left:calc(3 * var(--pas))}
+.thread .signature{margin:1rem 0;font-size:.94em;line-height:1.38}
+.thread .signature p{margin:.3em 0;max-width:100%}
+.signature,.thread .signature,.ink-g{color:var(--cabinet)}
+.message .ink-r,.message .rouge,.rouge{color:var(--rouge)}
+.message .ink-l,.message a{color:var(--bleu)}
+.message a:hover{color:var(--rust)}
+.message .ink-s,.signature .conf{color:var(--muted)}
+.message .mask,.signature .mask{border-bottom-color:black;background:black}
+.message u{text-underline-offset:.12em}
+@media screen and (max-width:37em){
+.thread .number{white-space:normal;max-width:100%}
+.thread .partners{grid-template-columns:minmax(0,1fr)}
+.horaires td,.horaires th,.message,.tools,.piece,.suite a{overflow-wrap:anywhere}
+}
+@media screen and (prefers-color-scheme:dark){
+:root{color-scheme:dark;--paper:#101a20;--corps:#17282f;--ink:#f1f5f5;--teal:#8cddd1;--muted:#bccdd3;--rust:#ffb291;--rule:#48636a;--pale:#20373b;--rouge:#ff9283;--bleu:#9ec5ff;--cabinet:#9fded9;--citation:#7ca4b0}
+article,.piece,.pj,.feuille,.lettre,.texte{background:var(--corps)}
+.addr,.message blockquote{color:#d1dee5}
+.mask{outline:1px solid #8b9a9f;outline-offset:0}
+}
+@media print{
+body,article,.message{background:white;color:#111}
+article,.message.thread{break-inside:auto}
+.message.thread{font:10.6pt/1.32 Arial,Helvetica,sans-serif;--pas:10pt}
+.message.thread .signature{font-size:9pt;break-inside:avoid}
+.message .part{orphans:2;widows:2}
+.message,.signature,.mask,.rouge{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
 </style></head>
 <body><main>
 <header><strong>ECTHRwatch</strong><a href="../../fr/index.html#delai-trois-mois-2017-01-27">← Chronologie des faits et lettres ouvertes</a></header>
@@ -69,7 +110,7 @@ nav.suite{display:flex;gap:1rem;justify-content:space-between;margin:2rem 0 1rem
 <tbody><tr><th scope="row">Envoi indiqué par le champ « Date »</th><td><time datetime="2017-01-27T12:17:45+01:00">12:17:45</time></td><td><time datetime="2017-01-27T19:17:45+08:00">19:17:45</time></td></tr>
 <tr><th scope="row">Réception par le serveur de Gmail</th><td><time datetime="2017-01-27T12:17:45+01:00">12:17:45</time></td><td><time datetime="2017-01-27T19:17:45+08:00">19:17:45</time></td></tr></tbody></table>
 <p id="repere">Le 27 janvier, Shanghai, où vivait Vincent Le Corre, avait sept heures d’avance sur Paris. La réception par le serveur ne permet pas de dater la lecture du message.</p></div>
-<nav class="tools" aria-label="Copie du courriel"><span><a href="01-courriel-caviarde.pdf" type="application/pdf">Voir le courriel en PDF</a> <small>· Copie caviardée, 1 page</small></span></nav>
+<nav class="tools" aria-label="Copie du courriel"><span><a href="01-courriel-caviarde.pdf" type="application/pdf">Voir le courriel en PDF</a> <small>· Copie caviardée, 2 pages</small></span></nav>
 <article aria-labelledby="courriel">
 <div class="heading"><h2 id="courriel">Courriel du 27 janvier 2017</h2><span>Transcription · Copie caviardée</span></div>
 <dl><div><dt>De</dt><dd>Cabinet BLUMBERG &amp; JANET &lt;<span class="mask" role="img" aria-label="Identifiant de messagerie masqué"></span>@gmail.com&gt;</dd></div>
@@ -77,11 +118,11 @@ nav.suite{display:flex;gap:1rem;justify-content:space-between;margin:2rem 0 1rem
 <div><dt>Date</dt><dd><time datetime="2017-01-27T12:17:45+01:00">Vendredi 27 janvier 2017 à 12 h 17 min 45 s +0100</time></dd></div>
 <div><dt>À</dt><dd><div class="adresses"><span>Vincent Le Corre &lt;<span class="mask" role="img" aria-label="Identifiant de messagerie masqué"></span>@gmail.com&gt;</span></div></dd></div>
 </dl>
-<div class="message" lang="fr"><p>Cher Monsieur,</p>
-<p>Il s'agit de 3 mois de date à date.<br>
-Cordialement</p>
-</div>
-<div class="signature">
+<div class="message thread" lang="fr">
+<p class="part text depth0 close">Cher Monsieur,</p>
+<p class="part text depth0 gap">Il s'agit de 3 mois de date à date.</p>
+<p class="part text depth0 close">Cordialement</p>
+<div class="part sig depth0 close"><div class="signature">
 <div class="partners"><div><strong>Myriam BLUMBERG</strong><br>
 <i>Avocat associée - Docteur en Droit<br>
 DEA Procédure pénale</i><br>
@@ -98,9 +139,29 @@ Spécialisée en Procédure d'appel</i><br>
 <p>www.blumberg-janet-avocats.com</p>
 <p class="conf"><i>Le présent courriel et son contenu sont protégés par les règles de confidentialité et du secret professionnel de la profession d'Avocat. Toute communication, copie ou révélation de son contenu à d'autres que le(s)destinataire(s) est strictement interdite. Au cas où ce courriel ne vous serait pas destiné, nous vous remercions de le supprimer de votre système informatique et de nous aviser immédiatement par téléphone ou retour de courriel.</i></p>
 </div>
-
+</div>
+<p class="part head depth0 gap">Le 27 janvier 2017 à 12:00, Vincent Le Corre &lt;<span class="mask" role="img" aria-label="Identifiant de messagerie masqué"></span><span class="ink-l"><u>@gmail.com</u></span>&gt; a écrit :</p>
+<p class="part text depth1 gap">Me Blumberg, Me Janet,</p>
+<p class="part text depth1 gap"><span class="ink-r">En rouge, ce qu’il y a d’urgent (sous les tirets rouges, ce n’est plus urgent) :</span></p>
+<p class="part text depth1 gap"><span class="ink-r">Dans l’hypothèse où j’aurais été diffamé le 29 octobre 2016, jusqu’à quand ai-je pour porter plainte pour diffamation? 27 janvier 2017? 28 janvier 2017? 29 janvier 2017? ou 30 janvier 2017?</span></p>
+<p class="part text depth1 gap"><span class="ink-r">Selon cette page</span></p>
+<p class="part text depth1 gap"><a rel="noreferrer" href="https://www.service-public.fr/particuliers/vosdroits/F31111"><span class="ink-r"><u>https://www.service-public.fr/particuliers/vosdroits/F31111</u></span></a></p>
+<p class="part text depth1 gap"><span class="ink-r"><i><b><u>POUR UNE PROCÉDURE CIVILE</u></b></i></span><span class="ink-r">, j’aurais jusqu’au 30 janvier 2017, 23h59. </span><span class="ink-r"><i><b><u>Le décompte se fait-il de la même manière pour une procédure pénale?</u></b></i></span></p>
+<p class="part text depth1 gap"><span class="ink-r">Ci-dessous, le reste n’est plus urgent et vous pouvez l’ignorer jusqu’à ce que vous ayez plus de temps...</span></p>
+<p class="part text depth1 gap"><span class="ink-r">——————————</span></p>
+<p class="part text depth2 gap">Pour vous être agréable, nous pourrons transmettre une proposition de transaction à l'avocat de MC DONALD'S à condition que nous puissions la relire préalablement et la reformuler selon les usages des avocats. Nous vous adresserons naturellement les termes de notre proposition à la partie adverse.</p>
+<p class="part text depth2 gap">Vous pourrez nous joindre uniquement demain vendredi 27 janvier dans l'après-midi (heure française).</p>
+<p class="part text depth1 gap">Me Blumberg, Me Janet, merci beaucoup pour les efforts que vous avez faits jusqu’à présent.</p>
+<p class="part text depth1 gap">Je sais que je ne suis pas le client le plus facile que vous ayez eu, loin de là.</p>
+<p class="part text depth1 gap">Je ne veux pas philosopher et je souhaite aller directement au but.</p>
+<p class="part text depth1 gap"><i><b><u>Je vous expliquerai plus de choses en détails très prochainement.</u></b></i></p>
+<p class="part text depth1 gap">1) Nouvel an chinois. Je respecte les traditions de chaque personne. Il est en ce moment 19 heures heure de Pékin, je ne veux pas frustrer mon épouse. Je vais faire vite.</p>
+<p class="part text depth1 gap">2) La nuit porte conseil. Ma stratégie n’a pas changé. Quand j’utilise le mot “stratégie”, aucune connotation péjorative. Nouvel an chinois, je respecte les traditions de chaque personne et je suis contraint par le temps aujourd’hui. En toute franchise, vous auriez du mal à accepter toutes les difficultés que j’ai rencontrées pour saisir la justice de notre pays. Encore une fois, je ne souhaite pas philosopher sur ce point</p>
+<p class="part text depth1 gap"><span class="ink-r"><i><b><u>Je viens de recevoir votre email…</u></b></i></span></p>
+<p class="part text depth1 gap"><span class="ink-r"><i><b><u>Je crois que je vais vous appeler...</u></b></i></span></p>
+</div>
 </article>
-<div class="notes"><p>Réponse seule. Les échanges antérieurs cités en dessous sont omis.</p><p>Les bandes noires masquent les identifiants de messagerie privés, les lignes directes, le standard et la télécopie du cabinet. ECTHRwatch a adapté la mise en page et conservé l’orthographe du texte reproduit.</p></div>
+<div class="notes"><p>Les échanges cités dans le courriel figurent sous la réponse.</p><p>Les bandes noires masquent les identifiants de messagerie privés et les numéros de téléphone et de télécopie, y compris dans les passages cités. ECTHRwatch a adapté la mise en page et conservé l’orthographe du texte reproduit.</p></div>
 <aside aria-labelledby="controle"><h2 id="controle">Vérification du courriel par ChatGPT</h2>
 <p>Le <time datetime="2027-01-02T12:57:36+08:00">2 janvier 2027 à 12 h 57 min 36 s</time> (heure de Pékin, UTC+08:00), ChatGPT a comparé les horodatages du fichier de messagerie original. Le champ « Date » indique 12:17:45 +0100. L’en-tête « Received » du serveur mx.google.com indique 03:17:45 -0800. Le champ « In-Reply-To » renvoie au <a href="../2017-01-27-1900-question-delai-diffamation/index.html">courriel de 12:00:54 (heure de Paris)</a>.</p>
 <p class="source">Cette vérification porte sur les mentions du fichier fourni. Elle ne permet pas d’authentifier à elle seule l’identité de l’expéditeur ni d’établir les suites judiciaires du courriel.</p></aside>

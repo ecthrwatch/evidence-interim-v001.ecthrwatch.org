@@ -58,6 +58,47 @@ nav.suite{display:flex;gap:1rem;justify-content:space-between;margin:2rem 0 1rem
 .suite b{display:block;font-size:.8rem;letter-spacing:.04em;margin-bottom:.17rem}
 @media(max-width:37em){nav.suite{display:grid}.suite a{max-width:none}.suite a:last-child{text-align:left;margin:0}}
 @media print{nav.suite{display:none}.message .rouge{color:#b0201d}.mask{print-color-adjust:exact}}
+
+:root{--corps:#fff;--rouge:#b62212;--bleu:#164fc0;--cabinet:#134f5c;--citation:#7c919e}
+.message.thread{font:1.1rem/1.48 Arial,Helvetica,sans-serif;overflow-wrap:anywhere;--pas:clamp(.38rem,1.5vw,1.2rem)}
+.thread .part{max-width:100%;margin:0;padding:0;line-height:inherit}
+.thread .gap,.thread .sig{margin-top:1em}
+.thread .head{margin-top:1.6em;break-after:avoid}
+.thread .attr{margin-top:0;break-after:avoid}
+.thread .mobile{color:var(--muted);font-size:.94em;margin:2em 0}
+.thread .part:first-child{margin-top:0}
+.thread .part:not(.depth0){padding-left:var(--pas);border-left:2px solid var(--citation)}
+.thread .depth2{margin-left:var(--pas)}
+.thread .depth3{margin-left:calc(2 * var(--pas))}
+.thread .depth4{margin-left:calc(3 * var(--pas))}
+.thread .signature{margin:1rem 0;font-size:.94em;line-height:1.38}
+.thread .signature p{margin:.3em 0;max-width:100%}
+.signature,.thread .signature,.ink-g{color:var(--cabinet)}
+.message .ink-r,.message .rouge,.rouge{color:var(--rouge)}
+.message .ink-l,.message a{color:var(--bleu)}
+.message a:hover{color:var(--rust)}
+.message .ink-s,.signature .conf{color:var(--muted)}
+.message .mask,.signature .mask{border-bottom-color:black;background:black}
+.message u{text-underline-offset:.12em}
+@media screen and (max-width:37em){
+.thread .number{white-space:normal;max-width:100%}
+.thread .partners{grid-template-columns:minmax(0,1fr)}
+.horaires td,.horaires th,.message,.tools,.piece,.suite a{overflow-wrap:anywhere}
+}
+@media screen and (prefers-color-scheme:dark){
+:root{color-scheme:dark;--paper:#101a20;--corps:#17282f;--ink:#f1f5f5;--teal:#8cddd1;--muted:#bccdd3;--rust:#ffb291;--rule:#48636a;--pale:#20373b;--rouge:#ff9283;--bleu:#9ec5ff;--cabinet:#9fded9;--citation:#7ca4b0}
+article,.piece,.pj,.feuille,.lettre,.texte{background:var(--corps)}
+.addr,.message blockquote{color:#d1dee5}
+.mask{outline:1px solid #8b9a9f;outline-offset:0}
+}
+@media print{
+body,article,.message{background:white;color:#111}
+article,.message.thread{break-inside:auto}
+.message.thread{font:10.6pt/1.32 Arial,Helvetica,sans-serif;--pas:10pt}
+.message.thread .signature{font-size:9pt;break-inside:avoid}
+.message .part{orphans:2;widows:2}
+.message,.signature,.mask,.rouge{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
 </style></head>
 <body><main>
 <header><strong>ECTHRwatch</strong><a href="../../fr/index.html#avis-echec-distribution-2017-01-27">← Chronologie des faits et lettres ouvertes</a></header>
@@ -84,7 +125,7 @@ nav.suite{display:flex;gap:1rem;justify-content:space-between;margin:2rem 0 1rem
 </div>
 
 </article>
-<div class="notes"><p>Avis de non-distribution seul. Message renvoyé et données techniques omis. L’avis est en anglais. Le code 550 5.1.1 signifie ici que le serveur ne reconnaît pas le destinataire. Le champ « In-Reply-To » correspond au courriel adressé à quatre destinataires à 14:08:23, heure de Paris. Dans les treize courriels examinés, un seul avis d’échec se rapporte à cet envoi. Il ne vise qu’une adresse.</p><p><strong>Hypothèse de Vincent Le Corre</strong></p><p>En l’absence d’autre avis d’échec dans les pièces examinées, Vincent Le Corre suppose que le message a été remis aux trois autres adresses. Ces pièces ne contiennent aucune confirmation de remise à ces adresses ni de réponse émanant de l’une d’elles. La lecture du courriel reste également à établir.</p><p>Les bandes noires masquent les identifiants de messagerie privés. ECTHRwatch a adapté la mise en page et conservé l’orthographe du texte reproduit.</p></div>
+<div class="notes"><p>Le <a href="../2017-01-27-2108-plainte-procureurs-adjoints/index.html">courriel adressé aux quatre destinataires</a> est reproduit séparément. Cette copie de l’avis ne reprend pas les données techniques du message renvoyé. L’avis est en anglais. Le code 550 5.1.1 signifie ici que le serveur ne reconnaît pas le destinataire. Le champ « In-Reply-To » correspond au courriel adressé à quatre destinataires à 14:08:23, heure de Paris. Dans les treize courriels examinés, un seul avis d’échec se rapporte à cet envoi. Il ne vise qu’une adresse.</p><p><strong>Hypothèse de Vincent Le Corre</strong></p><p>En l’absence d’autre avis d’échec dans les pièces examinées, Vincent Le Corre suppose que le message a été remis aux trois autres adresses. Ces pièces ne contiennent aucune confirmation de remise à ces adresses ni de réponse émanant de l’une d’elles. La lecture du courriel reste également à établir.</p><p>Les bandes noires masquent les identifiants de messagerie privés. ECTHRwatch a adapté la mise en page et conservé l’orthographe du texte reproduit.</p></div>
 <aside aria-labelledby="controle"><h2 id="controle">Vérification du courriel par ChatGPT</h2>
 <p>Le <time datetime="2027-01-02T12:57:36+08:00">2 janvier 2027 à 12 h 57 min 36 s</time> (heure de Pékin, UTC+08:00), ChatGPT a comparé les horodatages du fichier de messagerie original. Le champ « Date » indique 05:08:53 -0800. L’en-tête « Received » du serveur mx.google.com indique 05:08:54 -0800.</p>
 <p class="source">Cette vérification porte sur les mentions du fichier fourni. Elle ne permet pas d’authentifier à elle seule l’identité de l’expéditeur ni d’établir les suites judiciaires du courriel.</p></aside>

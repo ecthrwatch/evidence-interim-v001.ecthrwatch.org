@@ -58,6 +58,47 @@ nav.suite{display:flex;gap:1rem;justify-content:space-between;margin:2rem 0 1rem
 .suite b{display:block;font-size:.8rem;letter-spacing:.04em;margin-bottom:.17rem}
 @media(max-width:37em){nav.suite{display:grid}.suite a{max-width:none}.suite a:last-child{text-align:left;margin:0}}
 @media print{nav.suite{display:none}.message .rouge{color:#b0201d}.mask{print-color-adjust:exact}}
+
+:root{--corps:#fff;--rouge:#b62212;--bleu:#164fc0;--cabinet:#134f5c;--citation:#7c919e}
+.message.thread{font:1.1rem/1.48 Arial,Helvetica,sans-serif;overflow-wrap:anywhere;--pas:clamp(.38rem,1.5vw,1.2rem)}
+.thread .part{max-width:100%;margin:0;padding:0;line-height:inherit}
+.thread .gap,.thread .sig{margin-top:1em}
+.thread .head{margin-top:1.6em;break-after:avoid}
+.thread .attr{margin-top:0;break-after:avoid}
+.thread .mobile{color:var(--muted);font-size:.94em;margin:2em 0}
+.thread .part:first-child{margin-top:0}
+.thread .part:not(.depth0){padding-left:var(--pas);border-left:2px solid var(--citation)}
+.thread .depth2{margin-left:var(--pas)}
+.thread .depth3{margin-left:calc(2 * var(--pas))}
+.thread .depth4{margin-left:calc(3 * var(--pas))}
+.thread .signature{margin:1rem 0;font-size:.94em;line-height:1.38}
+.thread .signature p{margin:.3em 0;max-width:100%}
+.signature,.thread .signature,.ink-g{color:var(--cabinet)}
+.message .ink-r,.message .rouge,.rouge{color:var(--rouge)}
+.message .ink-l,.message a{color:var(--bleu)}
+.message a:hover{color:var(--rust)}
+.message .ink-s,.signature .conf{color:var(--muted)}
+.message .mask,.signature .mask{border-bottom-color:black;background:black}
+.message u{text-underline-offset:.12em}
+@media screen and (max-width:37em){
+.thread .number{white-space:normal;max-width:100%}
+.thread .partners{grid-template-columns:minmax(0,1fr)}
+.horaires td,.horaires th,.message,.tools,.piece,.suite a{overflow-wrap:anywhere}
+}
+@media screen and (prefers-color-scheme:dark){
+:root{color-scheme:dark;--paper:#101a20;--corps:#17282f;--ink:#f1f5f5;--teal:#8cddd1;--muted:#bccdd3;--rust:#ffb291;--rule:#48636a;--pale:#20373b;--rouge:#ff9283;--bleu:#9ec5ff;--cabinet:#9fded9;--citation:#7ca4b0}
+article,.piece,.pj,.feuille,.lettre,.texte{background:var(--corps)}
+.addr,.message blockquote{color:#d1dee5}
+.mask{outline:1px solid #8b9a9f;outline-offset:0}
+}
+@media print{
+body,article,.message{background:white;color:#111}
+article,.message.thread{break-inside:auto}
+.message.thread{font:10.6pt/1.32 Arial,Helvetica,sans-serif;--pas:10pt}
+.message.thread .signature{font-size:9pt;break-inside:avoid}
+.message .part{orphans:2;widows:2}
+.message,.signature,.mask,.rouge{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
 </style></head>
 <body><main>
 <header><strong>ECTHRwatch</strong><a href="../../fr/index.html#reponse-molins-ac4-2017-01-27">← Chronologie des faits et lettres ouvertes</a></header>
@@ -77,12 +118,23 @@ nav.suite{display:flex;gap:1rem;justify-content:space-between;margin:2rem 0 1rem
 <div><dt>Date</dt><dd><time datetime="2017-01-27T15:00:38+01:00">Vendredi 27 janvier 2017 à 15 h 00 min 38 s +0100</time></dd></div>
 <div><dt>À</dt><dd><div class="adresses"><span>Vincent Le Corre &lt;<span class="mask" role="img" aria-label="Identifiant de messagerie masqué"></span>@gmail.com&gt;</span></div></dd></div>
 </dl>
-<div class="message" lang="fr"><p>Bien reçu.  Votre plainte est traitée par la section Presse et libertés AC4</p>
-<p>Envoyé depuis mon appareil Samsung</p>
+<div class="message thread" lang="fr">
+<p class="part text depth0 close">Bien reçu. Votre plainte est traitée par la section Presse et libertés AC4</p>
+<p class="part mobile depth0 gap"><span class="ink-s">Envoyé depuis mon appareil Samsung</span></p>
+<p class="part head depth0 gap">-------- Message d'origine --------</p>
+<p class="part attr depth0 gap">De : Vincent Le Corre &lt;<span class="mask" role="img" aria-label="Identifiant de messagerie masqué"></span>@gmail.com&gt;</p>
+<p class="part attr depth0 gap">Date : 27/01/2017 13:46 (GMT+01:00)</p>
+<p class="part attr depth0 gap">À : Francois.Molins@justice.fr</p>
+<p class="part attr depth0 gap">Objet : Plainte auprès du Procureur de la République</p>
+<p class="part text depth0 gap"><span class="ink-r"><i><b><u>À TRANSFÉRER AUPRÈS DU BUREAU D’ORDRE PÉNAL : Plainte contre X (voir pièce jointe)</u></b></i></span></p>
+<p class="part text depth0 gap"><i><b><u>Cet email est une saisine par voie électronique (ma pièce d’identité est jointe à cet email). N’ayant pas pu obtenir l’adresse email du service compétent, cet email est envoyé à l’adresse email du Procureur de la République </u></b></i><span class="ink-l"><i><b><u>Francois.Molins@justice.fr</u></b></i></span><i><b><u>. Par mesure de prudence, la plainte est également envoyée par fax au </u></b></i><span class="mask" role="img" aria-label="Numéro de télécopie masqué"></span><i><b><u>.</u></b></i></p>
+<p class="part text depth0 gap">Monsieur Molins, JE VOUS PRIE DE BIEN VOULOIR ACCEPTER MES SINCÈRES EXCUSES MAIS IL S’AGIT D’UNE AFFAIRE POTENTIELLEMENT D’ENVERGURE NATIONALE ( =&gt; voir <span class="ink-l"><u>France-v-McDonalds.org</u></span>) MÉLANT ESCROQUERIE EN BANDE ORGANISÉE VISANT LES MINEURS ET POTENTIELLEMENT DES FAITS DE TRAFIC D’INFLUENCE AU PLUS HAUT NIVEAU DE L’ÉTAT (MINISTRES =&gt; voir section “Corruption ?” sur le site <span class="ink-l"><u>France-v-McDonalds.org</u></span>).</p>
+<p class="part text depth0 gap">JE RÉSIDE À L’ÉTRANGER ET MES MOYENS DE COMMUNICATIONS SONT TRÈS LIMITÉS.</p>
+<p class="part text depth0 gap">Vincent Le Corre</p>
+<p class="part text depth0 close"><span class="ink-l"><u>France-v-McDonalds.org</u></span></p>
 </div>
-
 </article>
-<div class="notes"><p>Réponse seule. Le message initial cité en dessous est omis. La réponse affiche « 27/01/2017  13:46  (GMT+01:00) » au-dessus du message cité. Cette indication est distincte de l’heure de la réponse.</p><p>Les bandes noires masquent les identifiants de messagerie privés. ECTHRwatch a adapté la mise en page et conservé l’orthographe du texte reproduit.</p></div>
+<div class="notes"><p>La réponse de François Molins cite le message auquel il répond. L’heure indiquée dans la citation est « 13:46 » (GMT+01:00). Dans le <a href="../2017-01-27-2039-plainte-procureur/index.html">courriel adressé au procureur</a>, le champ « Date » correspond à 13:39:06 à Paris. Le serveur d’envoi a enregistré le message à 13:46:12, heure de Paris.</p><p>Les bandes noires masquent les identifiants de messagerie privés et le numéro de télécopie, y compris dans les passages cités. ECTHRwatch a adapté la mise en page et conservé l’orthographe du texte reproduit.</p></div>
 <aside aria-labelledby="controle"><h2 id="controle">Vérification du courriel par ChatGPT</h2>
 <p>Le <time datetime="2027-01-02T12:57:36+08:00">2 janvier 2027 à 12 h 57 min 36 s</time> (heure de Pékin, UTC+08:00), ChatGPT a comparé les horodatages du fichier de messagerie original. Le champ « Date » indique 15:00:38 +0100. L’en-tête « Received » du serveur mx.google.com indique 06:00:44 -0800.</p>
 <p class="source">Cette vérification porte sur les mentions du fichier fourni. Elle ne permet pas d’authentifier à elle seule l’identité de l’expéditeur ni d’établir les suites judiciaires du courriel.</p></aside>

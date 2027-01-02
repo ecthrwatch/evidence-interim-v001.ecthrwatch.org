@@ -52,6 +52,47 @@ h1{max-width:30ch}
 .cite blockquote p{margin:.55em 0}.notes{margin-bottom:1.45rem}
 @media(max-width:43rem){.partners{grid-template-columns:minmax(0,1fr)}.signature,.cite{font-size:.96rem}}
 @media print{.signature,.cite{font-size:9pt}.signature,.cite blockquote{break-inside:avoid}.message{break-inside:auto}}
+
+:root{--corps:#fff;--rouge:#b62212;--bleu:#164fc0;--cabinet:#134f5c;--citation:#7c919e}
+.message.thread{font:1.1rem/1.48 Arial,Helvetica,sans-serif;overflow-wrap:anywhere;--pas:clamp(.38rem,1.5vw,1.2rem)}
+.thread .part{max-width:100%;margin:0;padding:0;line-height:inherit}
+.thread .gap,.thread .sig{margin-top:1em}
+.thread .head{margin-top:1.6em;break-after:avoid}
+.thread .attr{margin-top:0;break-after:avoid}
+.thread .mobile{color:var(--muted);font-size:.94em;margin:2em 0}
+.thread .part:first-child{margin-top:0}
+.thread .part:not(.depth0){padding-left:var(--pas);border-left:2px solid var(--citation)}
+.thread .depth2{margin-left:var(--pas)}
+.thread .depth3{margin-left:calc(2 * var(--pas))}
+.thread .depth4{margin-left:calc(3 * var(--pas))}
+.thread .signature{margin:1rem 0;font-size:.94em;line-height:1.38}
+.thread .signature p{margin:.3em 0;max-width:100%}
+.signature,.thread .signature,.ink-g{color:var(--cabinet)}
+.message .ink-r,.message .rouge,.rouge{color:var(--rouge)}
+.message .ink-l,.message a{color:var(--bleu)}
+.message a:hover{color:var(--rust)}
+.message .ink-s,.signature .conf{color:var(--muted)}
+.message .mask,.signature .mask{border-bottom-color:black;background:black}
+.message u{text-underline-offset:.12em}
+@media screen and (max-width:37em){
+.thread .number{white-space:normal;max-width:100%}
+.thread .partners{grid-template-columns:minmax(0,1fr)}
+.horaires td,.horaires th,.message,.tools,.piece,.suite a{overflow-wrap:anywhere}
+}
+@media screen and (prefers-color-scheme:dark){
+:root{color-scheme:dark;--paper:#101a20;--corps:#17282f;--ink:#f1f5f5;--teal:#8cddd1;--muted:#bccdd3;--rust:#ffb291;--rule:#48636a;--pale:#20373b;--rouge:#ff9283;--bleu:#9ec5ff;--cabinet:#9fded9;--citation:#7ca4b0}
+article,.piece,.pj,.feuille,.lettre,.texte{background:var(--corps)}
+.addr,.message blockquote{color:#d1dee5}
+.mask{outline:1px solid #8b9a9f;outline-offset:0}
+}
+@media print{
+body,article,.message{background:white;color:#111}
+article,.message.thread{break-inside:auto}
+.message.thread{font:10.6pt/1.32 Arial,Helvetica,sans-serif;--pas:10pt}
+.message.thread .signature{font-size:9pt;break-inside:avoid}
+.message .part{orphans:2;widows:2}
+.message,.signature,.mask,.rouge{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
 </style>
 </head>
 <body><main>
@@ -77,13 +118,13 @@ h1{max-width:30ch}
 <div><dt>Date</dt><dd><time datetime="2017-01-27T11:58:39+01:00">Vendredi 27 janvier 2017 à <span class="time">11 h 58 min 39 s +0100</span></time></dd></div>
 <div><dt>À</dt><dd><span class="party"><span class="person">Vincent Le Corre</span><span class="addr">&lt;<span class="mask" role="img" aria-label="Identifiant de messagerie masqué"></span>@gmail.com&gt;</span></span></dd></div>
 </dl>
-<div class="message"><p>Cher Monsieur,</p>
-<p>Nous avons prie connaissance de la mise en demeure par votre mail de ce jour que vous avez souhaité adresser à la société MC DONALD'S.</p>
-<p>Je me permets simplement de vous mettre en garde quant aux délais de la prescription de l'infraction de diffamation que vous invoquez, délais qui sont très courts de 3 mois.</p>
-<p>L’action en diffamation commise sur Internet court à compter de la première mise en ligne de l'écrit jugé diffamatoire, donc de sa mise à disposition du public autrement dit dans votre cas le 29 en octobre 2016. L'action est selon moi prescrite aujourd'hui et je vous recommande d'adresser une plainte au Procureur de la République par recommandé international dans les heures à venir pour <u><strong>tenter</strong></u> de sauver votre action.</p>
-<p>Cordialement</p>
-</div>
-<div class="signature">
+<div class="message thread" lang="fr">
+<p class="part text depth0 close">Cher Monsieur,</p>
+<p class="part text depth0 gap">Nous avons prie connaissance de la mise en demeure par votre mail de ce jour que vous avez souhaité adresser à la société MC DONALD'S.</p>
+<p class="part text depth0 gap">Je me permets simplement de vous mettre en garde quant aux délais de la prescription de l'infraction de diffamation que vous invoquez, délais qui sont très courts de 3 mois.</p>
+<p class="part text depth0 gap">L’action en diffamation commise sur Internet<b> </b>court à compter de la première mise en ligne de l'écrit jugé diffamatoire, donc de sa mise à disposition du public autrement dit dans votre cas le 29 en octobre 2016. L'action est selon moi prescrite aujourd'hui et je vous recommande d'adresser une plainte au Procureur de la République par recommandé international dans les heures à venir pour <b><u>tenter </u></b>de sauver votre action.</p>
+<p class="part text depth0 close">Cordialement</p>
+<div class="part sig depth0 close"><div class="signature">
 <div class="partners"><div><strong>Myriam BLUMBERG</strong><br>
 <i>Avocat associée - Docteur en Droit<br>
 DEA Procédure pénale</i><br>
@@ -100,7 +141,12 @@ Spécialisée en Procédure d'appel</i><br>
 <p>www.blumberg-janet-avocats.com</p>
 <p class="conf"><i>Le présent courriel et son contenu sont protégés par les règles de confidentialité et du secret professionnel de la profession d'Avocat. Toute communication, copie ou révélation de son contenu à d'autres que le(s)destinataire(s) est strictement interdite. Au cas où ce courriel ne vous serait pas destiné, nous vous remercions de le supprimer de votre système informatique et de nous aviser immédiatement par téléphone ou retour de courriel.</i></p>
 </div>
-<div class="cite"><p>Le 27 janvier 2017 à 11:35, Vincent Le Corre &lt;<span class="mask" role="img" aria-label="Identifiant de messagerie masqué"></span>@gmail.com&gt; a écrit :</p><blockquote><p>Madame, Monsieur,</p><p>Je vous prie de bien vouloir prendre connaissance du courrier joint.</p><p>Vincent Le Corre</p></blockquote></div>
+</div>
+<p class="part head depth0 gap">Le 27 janvier 2017 à 11:35, Vincent Le Corre &lt;<span class="mask" role="img" aria-label="Identifiant de messagerie masqué"></span><span class="ink-l"><u>@gmail.com</u></span>&gt; a écrit :</p>
+<p class="part text depth1 gap">Madame, Monsieur,</p>
+<p class="part text depth1 gap">Je vous prie de bien vouloir prendre connaissance du courrier joint.</p>
+<p class="part text depth1 gap">Vincent Le Corre</p>
+</div>
 </article>
 <div class="notes"><p>Le texte conserve l’orthographe du courriel, notamment « Nous avons prie connaissance » et « le 29 en octobre 2016 ». Le mot « tenter » est en gras et souligné dans le message. L’avis sur la prescription est celui qu’exprime le cabinet dans sa réponse.</p>
 <p>ECTHRwatch a mis en page cette copie. Les bandes noires masquent les deux lignes directes, le standard, la télécopie et les identifiants de messagerie, y compris dans le message cité.</p></div>
